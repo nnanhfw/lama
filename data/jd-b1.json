@@ -1,0 +1,1121 @@
+{
+ "level": "B1",
+ "units": [
+  {
+   "id": "jb1u1",
+   "lv": "B1",
+   "t": "Kể chuyện trong quá khứ",
+   "e": "📜",
+   "d": "Bối cảnh và hành động, nối sự việc theo thứ tự thời gian.",
+   "tde": "Erzählen",
+   "tja": "むかし の はなし",
+   "tro": "mukashi no hanashi",
+   "items": [
+    {
+     "e": "🌧️",
+     "de": "Es regnete, als ich hinausging.",
+     "ja": "出かけた とき、 雨 が 降って いました",
+     "kana": "でかけた とき、 あめ が ふって いました",
+     "ro": "dekaketa toki, ame ga futte imashita",
+     "en": "It was raining when I went out.",
+     "g": "Văn kể chuyện tiếng Đức dùng Präteritum (regnete). als mở mệnh đề phụ nên động từ hinausging xuống cuối. Nhật: ～たとき = khi đã …, ～ていました = bối cảnh đang diễn ra."
+    },
+    {
+     "e": "📱",
+     "de": "Während ich schlief, klingelte das Telefon.",
+     "ja": "寝て いる 間 に、 電話 が 鳴りました",
+     "kana": "ねて いる あいだ に、 でんわ が なりました",
+     "ro": "nete iru aida ni, denwa ga narimashita",
+     "en": "While I was sleeping, the phone rang.",
+     "g": "Mệnh đề phụ đứng đầu thì mệnh đề chính mở bằng động từ (klingelte). ～ている間に = trong lúc đang …"
+    },
+    {
+     "e": "🌾",
+     "de": "Als ich klein war, wohnte ich auf dem Land.",
+     "ja": "子ども の とき、 田舎 に 住んで いました",
+     "kana": "こども の とき、 いなか に すんで いました",
+     "ro": "kodomo no toki, inaka ni sunde imashita",
+     "en": "When I was little, I lived in the countryside.",
+     "g": "als dùng cho một lần hoặc một giai đoạn trong quá khứ; việc lặp lại nhiều lần dùng wenn. 田舎 = nông thôn."
+    },
+    {
+     "e": "👵",
+     "de": "Jeden Sonntag besuchten wir meine Oma.",
+     "ja": "毎週 日曜日 に 祖母 の 家 へ 行って いました",
+     "kana": "まいしゅう にちようび に そぼ の いえ へ いって いました",
+     "ro": "maishū nichiyōbi ni sobo no ie e itte imashita",
+     "en": "Every Sunday we visited my grandma.",
+     "g": "～ていました còn diễn tả thói quen trong quá khứ. 祖母 (そぼ) = bà mình; bà người khác: おばあさん."
+    },
+    {
+     "e": "🔢",
+     "de": "zuerst, dann, schließlich",
+     "ja": "まず、 それから、 最後 に",
+     "kana": "まず、 それから、 さいご に",
+     "ro": "mazu, sore kara, saigo ni",
+     "en": "first, then, finally",
+     "g": "Bộ từ nối kể theo thứ tự. Từ nối đứng đầu câu Đức thì động từ theo ngay sau: Dann gingen wir …"
+    },
+    {
+     "e": "🍽️",
+     "de": "Nachdem wir gegessen hatten, gingen wir los.",
+     "ja": "食べた 後 で、 出かけました",
+     "kana": "たべた あと で、 でかけました",
+     "ro": "tabeta ato de, dekakemashita",
+     "en": "After we had eaten, we set off.",
+     "g": "nachdem + Plusquamperfekt (gegessen hatten) = sau khi đã … ～た後で = sau khi …"
+    },
+    {
+     "e": "⏳",
+     "de": "Vor zehn Jahren konnte ich kein Deutsch.",
+     "ja": "十年 前 は ドイツ語 が できません でした",
+     "kana": "じゅうねん まえ は ドイツご が できません でした",
+     "ro": "jūnen mae wa doitsugo ga dekimasen deshita",
+     "en": "Ten years ago I couldn't speak German.",
+     "g": "kein phủ định danh từ (kein Deutsch), nicht phủ định động từ. ～ませんでした = phủ định quá khứ lịch sự."
+    },
+    {
+     "e": "👂",
+     "de": "Plötzlich hörte ich ein Geräusch.",
+     "ja": "急に 音 が 聞こえました",
+     "kana": "きゅうに おと が きこえました",
+     "ro": "kyū ni oto ga kikoemashita",
+     "en": "Suddenly I heard a noise.",
+     "g": "聞こえる = (âm thanh) lọt vào tai, khác 聞く = chủ động lắng nghe."
+    },
+    {
+     "e": "🚪",
+     "de": "Ich war gerade nach Hause gekommen, als er ankam.",
+     "ja": "家 に 帰った ばかり の とき、 彼 が 来ました",
+     "kana": "いえ に かえった ばかり の とき、 かれ が きました",
+     "ro": "ie ni kaetta bakari no toki, kare ga kimashita",
+     "en": "I had just got home when he arrived.",
+     "g": "～たばかり = vừa mới … xong. war gekommen là Plusquamperfekt: việc xảy ra trước một việc quá khứ khác."
+    },
+    {
+     "e": "😌",
+     "de": "Am Ende ist alles gut gegangen.",
+     "ja": "結局、 全部 うまく いきました",
+     "kana": "けっきょく、 ぜんぶ うまく いきました",
+     "ro": "kekkyoku, zenbu umaku ikimashita",
+     "en": "In the end, everything went well.",
+     "g": "うまくいく = suôn sẻ. gehen dùng sein trong Perfekt: ist gut gegangen."
+    }
+   ]
+  },
+  {
+   "id": "jb1u2",
+   "lv": "B1",
+   "t": "Nêu ý kiến",
+   "e": "💬",
+   "d": "Đồng ý, phản đối, cân nhắc hai mặt một cách lịch sự.",
+   "tde": "Meinung",
+   "tja": "いけん",
+   "tro": "iken",
+   "items": [
+    {
+     "e": "💡",
+     "de": "Ich finde, das ist eine gute Idee.",
+     "ja": "いい 考え だ と 思います",
+     "kana": "いい かんがえ だ と おもいます",
+     "ro": "ii kangae da to omoimasu",
+     "en": "I think that's a good idea.",
+     "g": "～と 思います = tôi nghĩ là … (trước と dùng dạng thường: だ, không phải です). Ich finde, … = tôi thấy là …"
+    },
+    {
+     "e": "💸",
+     "de": "Meiner Meinung nach ist das zu teuer.",
+     "ja": "わたし の 意見 では、 高すぎます",
+     "kana": "わたし の いけん では、 たかすぎます",
+     "ro": "watashi no iken de wa, takasugimasu",
+     "en": "In my opinion, it's too expensive.",
+     "g": "Meiner Meinung nach đứng đầu nên ist theo ngay sau. ～すぎる = quá … (高い → 高すぎる)."
+    },
+    {
+     "e": "👍",
+     "de": "Ich bin deiner Meinung.",
+     "ja": "わたし も そう 思います",
+     "kana": "わたし も そう おもいます",
+     "ro": "watashi mo sō omoimasu",
+     "en": "I agree with you.",
+     "g": "Nghĩa đen: “tôi cùng ý kiến của bạn” / “tôi cũng nghĩ vậy”."
+    },
+    {
+     "e": "👎",
+     "de": "Ich bin nicht einverstanden.",
+     "ja": "わたし は 反対 です",
+     "kana": "わたし は はんたい です",
+     "ro": "watashi wa hantai desu",
+     "en": "I don't agree.",
+     "g": "反対 = phản đối. Nói thẳng thế này khá mạnh; người Nhật hay mở đầu bằng ちょっと… cho mềm."
+    },
+    {
+     "e": "🤷",
+     "de": "Das kommt darauf an.",
+     "ja": "場合 に よります",
+     "kana": "ばあい に よります",
+     "ro": "baai ni yorimasu",
+     "en": "It depends.",
+     "g": "～に よります = tuỳ vào …; 場合 = trường hợp."
+    },
+    {
+     "e": "🙂",
+     "de": "Du hast recht, aber …",
+     "ja": "そう です ね。 でも…",
+     "kana": "",
+     "ro": "sō desu ne. demo…",
+     "en": "You're right, but …",
+     "g": "recht haben = đúng (dùng haben, không dùng sein). でも đầu câu = nhưng."
+    },
+    {
+     "e": "❔",
+     "de": "Was meinst du dazu?",
+     "ja": "どう 思いますか",
+     "kana": "どう おもいますか",
+     "ro": "dō omoimasu ka",
+     "en": "What do you think about it?",
+     "g": "dazu = về chuyện đó. どう = thế nào."
+    },
+    {
+     "e": "🌳",
+     "de": "Wir müssen die Umwelt schützen.",
+     "ja": "環境 を 守らなければ なりません",
+     "kana": "かんきょう を まもらなければ なりません",
+     "ro": "kankyō o mamoranakereba narimasen",
+     "en": "We must protect the environment.",
+     "g": "～なければ なりません = phải. müssen ở vị trí 2, schützen xuống cuối."
+    },
+    {
+     "e": "⚖️",
+     "de": "Es hat Vor- und Nachteile.",
+     "ja": "いい 点 も 悪い 点 も あります",
+     "kana": "いい てん も わるい てん も あります",
+     "ro": "ii ten mo warui ten mo arimasu",
+     "en": "It has pros and cons.",
+     "g": "Vor- und Nachteile: gạch nối thay phần lặp (Vorteile und Nachteile). A も B も = cả A lẫn B."
+    },
+    {
+     "e": "🤨",
+     "de": "Da bin ich nicht sicher.",
+     "ja": "それ は よく わかりません",
+     "kana": "",
+     "ro": "sore wa yoku wakarimasen",
+     "en": "I'm not sure about that.",
+     "g": "da = về điểm đó. よく わかりません = không rõ lắm."
+    }
+   ]
+  },
+  {
+   "id": "jb1u3",
+   "lv": "B1",
+   "t": "Giả định: nếu… thì…",
+   "e": "🔮",
+   "d": "Điều kiện có thật, điều ước, lời khuyên, lời nhờ lịch sự.",
+   "tde": "Wenn und falls",
+   "tja": "もし",
+   "tro": "moshi",
+   "items": [
+    {
+     "e": "🏠",
+     "de": "Wenn es morgen regnet, bleibe ich zu Hause.",
+     "ja": "明日 雨 が 降ったら、 家 に います",
+     "kana": "あした あめ が ふったら、 いえ に います",
+     "ro": "ashita ame ga futtara, ie ni imasu",
+     "en": "If it rains tomorrow, I'll stay at home.",
+     "g": "Mệnh đề wenn đứng trước thì mệnh đề chính mở bằng động từ: bleibe ich. ～たら = nếu / khi …"
+    },
+    {
+     "e": "💰",
+     "de": "Wenn ich reich wäre, würde ich um die Welt reisen.",
+     "ja": "もし お金持ち だったら、 世界中 を 旅行 したい です",
+     "kana": "もし おかねもち だったら、 せかいじゅう を りょこう したい です",
+     "ro": "moshi okanemochi dattara, sekaijū o ryokō shitai desu",
+     "en": "If I were rich, I'd travel around the world.",
+     "g": "Konjunktiv II (wäre, würde) = giả định không có thật. もし … だったら = nếu như …"
+    },
+    {
+     "e": "ℹ️",
+     "de": "Ich hätte gern eine Auskunft.",
+     "ja": "ちょっと お聞き したい ん です が",
+     "kana": "ちょっと おきき したい ん です が",
+     "ro": "chotto o-kiki shitai n desu ga",
+     "en": "I'd like some information.",
+     "g": "hätte gern = muốn (lịch sự). ～んですが bỏ lửng = lời mở đầu nhờ vả lịch sự."
+    },
+    {
+     "e": "🫵",
+     "de": "An deiner Stelle würde ich das annehmen.",
+     "ja": "わたし だったら、 受けます",
+     "kana": "わたし だったら、 うけます",
+     "ro": "watashi dattara, ukemasu",
+     "en": "If I were you, I'd accept.",
+     "g": "“Nếu là tôi thì …” = cách khuyên. Sau würde, động từ tách annehmen giữ nguyên ở cuối câu."
+    },
+    {
+     "e": "😔",
+     "de": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+     "ja": "知って いたら、 来た のに",
+     "kana": "しって いたら、 きた のに",
+     "ro": "shitte itara, kita noni",
+     "en": "If I had known, I would have come.",
+     "g": "Giả định về quá khứ: hätte/wäre + phân từ II. ～のに cuối câu = tiếc là (đã không …)."
+    },
+    {
+     "e": "🙏",
+     "de": "Könnten Sie mir helfen?",
+     "ja": "手伝って いただけませんか",
+     "kana": "てつだって いただけませんか",
+     "ro": "tetsudatte itadakemasen ka",
+     "en": "Could you help me?",
+     "g": "Könnten (Konjunktiv II) lịch sự hơn Können. ～て いただけませんか = có thể … giúp tôi được không ạ."
+    },
+    {
+     "e": "⏰",
+     "de": "Sonst kommen wir zu spät.",
+     "ja": "そう しない と、 遅れます",
+     "kana": "そう しない と、 おくれます",
+     "ro": "sō shinai to, okuremasu",
+     "en": "Otherwise we'll be late.",
+     "g": "sonst = nếu không thì; đứng đầu nên kommen theo ngay sau. ～ないと = nếu không …"
+    },
+    {
+     "e": "🎹",
+     "de": "Ich würde gern Klavier spielen lernen.",
+     "ja": "ピアノ を 習いたい です",
+     "kana": "ピアノ を ならいたい です",
+     "ro": "piano o naraitai desu",
+     "en": "I'd like to learn the piano.",
+     "g": "würde gern = muốn (ước nhẹ). 習う = học (có người dạy)."
+    },
+    {
+     "e": "💪",
+     "de": "Auch wenn es schwer ist, mache ich weiter.",
+     "ja": "難しくて も、 続けます",
+     "kana": "むずかしくて も、 つづけます",
+     "ro": "muzukashikute mo, tsuzukemasu",
+     "en": "Even if it's hard, I'll keep going.",
+     "g": "auch wenn = dù cho. ～ても = dù … (難しい → 難しくても)."
+    },
+    {
+     "e": "☂️",
+     "de": "Nimm für alle Fälle einen Schirm mit.",
+     "ja": "念 の ため、 傘 を 持って 行って",
+     "kana": "ねん の ため、 かさ を もって いって",
+     "ro": "nen no tame, kasa o motte itte",
+     "en": "Take an umbrella just in case.",
+     "g": "für alle Fälle = phòng khi. 念のため = cho chắc ăn. mitnehmen tách: mit ra cuối câu mệnh lệnh."
+    }
+   ]
+  },
+  {
+   "id": "jb1u4",
+   "lv": "B1",
+   "t": "Tin tức đơn giản",
+   "e": "📰",
+   "d": "Từ vựng báo chí: giá cả, kinh tế, thời tiết, số liệu.",
+   "tde": "Nachrichten",
+   "tja": "ニュース",
+   "tro": "nyūsu",
+   "items": [
+    {
+     "e": "🗞️",
+     "de": "Laut der Zeitung steigen die Preise.",
+     "ja": "新聞 に よると、 物価 が 上がって います",
+     "kana": "しんぶん に よると、 ぶっか が あがって います",
+     "ro": "shinbun ni yoru to, bukka ga agatte imasu",
+     "en": "According to the newspaper, prices are rising.",
+     "g": "laut + Dativ = theo (nguồn tin). ～に よると = theo …; 物価 = vật giá."
+    },
+    {
+     "e": "📈",
+     "de": "Die Wirtschaft wächst schnell.",
+     "ja": "経済 が 急速に 成長 して います",
+     "kana": "けいざい が きゅうそくに せいちょう して います",
+     "ro": "keizai ga kyūsoku ni seichō shite imasu",
+     "en": "The economy is growing fast.",
+     "g": "wachsen → es wächst (a → ä ở ngôi thứ ba)."
+    },
+    {
+     "e": "🏛️",
+     "de": "die Regierung",
+     "ja": "政府",
+     "kana": "せいふ",
+     "ro": "seifu",
+     "en": "government"
+    },
+    {
+     "e": "⏫",
+     "de": "immer mehr",
+     "ja": "ますます",
+     "kana": "",
+     "ro": "masumasu",
+     "en": "more and more",
+     "g": "immer + so sánh hơn = ngày càng … (immer größer). ますます = ngày càng."
+    },
+    {
+     "e": "🌡️",
+     "de": "Morgen wird es 35 Grad.",
+     "ja": "明日 は 35度 に なる でしょう",
+     "kana": "あした は さんじゅうごど に なる でしょう",
+     "ro": "ashita wa sanjūgo-do ni naru deshō",
+     "en": "Tomorrow it'll be 35 degrees.",
+     "g": "werden = trở thành / sẽ. ～に なる = trở thành; でしょう = có lẽ."
+    },
+    {
+     "e": "🌊",
+     "de": "Das Hochwasser hat mehrere Dörfer getroffen.",
+     "ja": "洪水 で いくつか の 村 が 被害 を 受けました",
+     "kana": "こうずい で いくつか の むら が ひがい を うけました",
+     "ro": "kōzui de ikutsuka no mura ga higai o ukemashita",
+     "en": "The flood hit several villages.",
+     "g": "で chỉ nguyên nhân. 被害を 受ける = bị thiệt hại. das Dorf → die Dörfer."
+    },
+    {
+     "e": "📊",
+     "de": "Die Zahl der Studierenden ist um 10 % gestiegen.",
+     "ja": "学生 の 数 が 10% 増えました",
+     "kana": "がくせい の かず が じゅっパーセント ふえました",
+     "ro": "gakusei no kazu ga juppāsento fuemashita",
+     "en": "The number of students rose by 10%.",
+     "g": "um … steigen = tăng thêm (bao nhiêu). der Studierenden là Genitiv: “của sinh viên”."
+    },
+    {
+     "e": "👥",
+     "de": "die Bevölkerung",
+     "ja": "人口",
+     "kana": "じんこう",
+     "ro": "jinkō",
+     "en": "population"
+    },
+    {
+     "e": "🔍",
+     "de": "Eine Umfrage zeigt, dass …",
+     "ja": "調査 に よると、 …",
+     "kana": "ちょうさ に よると、 …",
+     "ro": "chōsa ni yoru to, …",
+     "en": "A survey shows that …",
+     "g": "dass mở mệnh đề phụ: động từ của nó xuống cuối."
+    },
+    {
+     "e": "🌍",
+     "de": "der Klimawandel",
+     "ja": "気候 変動",
+     "kana": "きこう へんどう",
+     "ro": "kikō hendō",
+     "en": "climate change",
+     "g": "Klima (khí hậu) + Wandel (thay đổi)."
+    }
+   ]
+  },
+  {
+   "id": "jb1u5",
+   "lv": "B1",
+   "t": "Văn hoá Đức & Nhật",
+   "e": "🎎",
+   "d": "Lễ hội, ẩm thực, phép lịch sự hằng ngày.",
+   "tde": "Kultur",
+   "tja": "ぶんか",
+   "tro": "bunka",
+   "items": [
+    {
+     "e": "🎍",
+     "de": "Neujahr ist in Japan das wichtigste Fest.",
+     "ja": "日本 で は お正月 が 一番 大切な 行事 です",
+     "kana": "にほん で は おしょうがつ が いちばん たいせつな ぎょうじ です",
+     "ro": "Nihon de wa o-shōgatsu ga ichiban taisetsu na gyōji desu",
+     "en": "New Year is the most important holiday in Japan.",
+     "g": "Nhật đón Tết theo dương lịch (1/1)."
+    },
+    {
+     "e": "🇩🇪",
+     "de": "Am 3. Oktober ist der Tag der Deutschen Einheit.",
+     "ja": "十月 三日 は ドイツ 統一 の 日 です",
+     "kana": "じゅうがつ みっか は ドイツ とういつ の ひ です",
+     "ro": "jūgatsu mikka wa Doitsu tōitsu no hi desu",
+     "en": "October 3rd is German Unity Day.",
+     "g": "Quốc khánh Đức, kỷ niệm ngày thống nhất năm 1990. 三日 đọc みっか."
+    },
+    {
+     "e": "🍜",
+     "de": "Zu Silvester isst man in Japan Soba-Nudeln.",
+     "ja": "大みそか に 年越し そば を 食べます",
+     "kana": "おおみそか に としこし そば を たべます",
+     "ro": "ōmisoka ni toshikoshi soba o tabemasu",
+     "en": "On New Year's Eve people in Japan eat soba noodles.",
+     "g": "Silvester = đêm giao thừa dương lịch; 大みそか = ngày cuối năm. man = người ta."
+    },
+    {
+     "e": "🍞",
+     "de": "In Deutschland gibt es Hunderte Brotsorten.",
+     "ja": "ドイツ に は 何百 種類 も の パン が あります",
+     "kana": "ドイツ に は なんびゃく しゅるい も の パン が あります",
+     "ro": "Doitsu ni wa nanbyaku shurui mo no pan ga arimasu",
+     "en": "Germany has hundreds of kinds of bread.",
+     "g": "Số lượng + も = nhấn mạnh “tới tận”."
+    },
+    {
+     "e": "🙇",
+     "de": "In Japan verbeugt man sich zur Begrüßung.",
+     "ja": "日本 で は あいさつ の とき に お辞儀 を します",
+     "kana": "にほん で は あいさつ の とき に おじぎ を します",
+     "ro": "Nihon de wa aisatsu no toki ni ojigi o shimasu",
+     "en": "In Japan people bow when greeting.",
+     "g": "sich verbeugen = cúi chào (động từ phản thân)."
+    },
+    {
+     "e": "💧",
+     "de": "In Japan ist das Wasser im Restaurant kostenlos.",
+     "ja": "日本 の レストラン で は 水 が 無料 です",
+     "kana": "にほん の レストラン で は みず が むりょう です",
+     "ro": "Nihon no resutoran de wa mizu ga muryō desu",
+     "en": "In Japan, water in restaurants is free.",
+     "g": "Ở Đức, nước uống trong nhà hàng thường phải gọi và trả tiền."
+    },
+    {
+     "e": "🥨",
+     "de": "die Brezel",
+     "ja": "プレッツェル",
+     "kana": "",
+     "ro": "purettseru",
+     "en": "pretzel"
+    },
+    {
+     "e": "🌸",
+     "de": "die Kirschblütenschau",
+     "ja": "お花見",
+     "kana": "おはなみ",
+     "ro": "o-hanami",
+     "en": "cherry blossom viewing",
+     "g": "お花見: ngắm hoa anh đào, ăn uống dưới gốc cây vào mùa xuân."
+    },
+    {
+     "e": "⏰",
+     "de": "In Deutschland ist Pünktlichkeit sehr wichtig.",
+     "ja": "ドイツ で は 時間 を 守る こと が 大切 です",
+     "kana": "ドイツ で は じかん を まもる こと が たいせつ です",
+     "ro": "Doitsu de wa jikan o mamoru koto ga taisetsu desu",
+     "en": "In Germany punctuality is very important.",
+     "g": "～こと biến động từ thành danh từ: 時間を 守ること = việc đúng giờ."
+    },
+    {
+     "e": "👟",
+     "de": "In Japan zieht man im Haus die Schuhe aus.",
+     "ja": "日本 で は 家 の 中 で 靴 を 脱ぎます",
+     "kana": "にほん で は いえ の なか で くつ を ぬぎます",
+     "ro": "Nihon de wa ie no naka de kutsu o nugimasu",
+     "en": "In Japan you take your shoes off indoors.",
+     "g": "ausziehen tách: aus ra cuối. 脱ぐ = cởi (quần áo, giày)."
+    }
+   ]
+  },
+  {
+   "id": "jb1u6",
+   "lv": "B1",
+   "t": "Nối ý & lập luận",
+   "e": "🔗",
+   "d": "Từ nối để đọc và viết đoạn văn dài.",
+   "tde": "Verbinden",
+   "tja": "つなぐ",
+   "tro": "tsunagu",
+   "items": [
+    {
+     "e": "🌧️",
+     "de": "Ich bin zu Hause geblieben, weil es geregnet hat.",
+     "ja": "雨 が 降って いた から、 家 に いました",
+     "kana": "あめ が ふって いた から、 いえ に いました",
+     "ro": "ame ga futte ita kara, ie ni imashita",
+     "en": "I stayed at home because it was raining.",
+     "g": "weil đẩy động từ chia xuống cuối mệnh đề (hat). から sau mệnh đề = vì."
+    },
+    {
+     "e": "🌶️",
+     "de": "Obwohl es scharf ist, mag ich dieses Gericht.",
+     "ja": "辛い けれど、 この 料理 が 好き です",
+     "kana": "からい けれど、 この りょうり が すき です",
+     "ro": "karai keredo, kono ryōri ga suki desu",
+     "en": "Although it's spicy, I like this dish.",
+     "g": "obwohl = mặc dù (động từ cuối mệnh đề). けれど = nhưng, dù."
+    },
+    {
+     "e": "🎤",
+     "de": "Er kann nicht nur singen, sondern auch tanzen.",
+     "ja": "彼 は 歌う だけ で なく、 踊る こと も できます",
+     "kana": "かれ は うたう だけ で なく、 おどる こと も できます",
+     "ro": "kare wa utau dake de naku, odoru koto mo dekimasu",
+     "en": "He can not only sing but also dance.",
+     "g": "nicht nur …, sondern auch … = không chỉ … mà còn. ～だけで なく = không chỉ."
+    },
+    {
+     "e": "🌃",
+     "de": "Es ist spät, also gehe ich nach Hause.",
+     "ja": "もう 遅い ので、 帰ります",
+     "kana": "もう おそい ので、 かえります",
+     "ro": "mō osoi node, kaerimasu",
+     "en": "It's late, so I'm going home.",
+     "g": "also đứng đầu mệnh đề nên động từ theo ngay sau. ので = vì (mềm, lịch sự hơn から)."
+    },
+    {
+     "e": "🤷",
+     "de": "Trotzdem ist er nicht gekommen.",
+     "ja": "それでも、 彼 は 来ません でした",
+     "kana": "それでも、 かれ は きません でした",
+     "ro": "soredemo, kare wa kimasen deshita",
+     "en": "Even so, he didn't come.",
+     "g": "trotzdem = dù vậy; đứng đầu nên ist theo ngay sau."
+    },
+    {
+     "e": "📚",
+     "de": "Um Erfolg zu haben, muss man hart arbeiten.",
+     "ja": "成功 する ため に は、 一生懸命 働かなければ なりません",
+     "kana": "せいこう する ため に は、 いっしょうけんめい はたらかなければ なりません",
+     "ro": "seikō suru tame ni wa, isshōkenmei hatarakanakereba narimasen",
+     "en": "To succeed, you have to work hard.",
+     "g": "um … zu + nguyên mẫu = để … ～ために = để."
+    },
+    {
+     "e": "📖",
+     "de": "Je mehr ich lese, desto mehr verstehe ich.",
+     "ja": "読めば 読む ほど、 よく わかります",
+     "kana": "よめば よむ ほど、 よく わかります",
+     "ro": "yomeba yomu hodo, yoku wakarimasu",
+     "en": "The more I read, the more I understand.",
+     "g": "je … desto … = càng … càng … ～ば ～ほど = càng … càng."
+    },
+    {
+     "e": "📝",
+     "de": "Zusammenfassend ist das eine gute Lösung.",
+     "ja": "まとめる と、 これ は いい 解決策 です",
+     "kana": "まとめる と、 これ は いい かいけつさく です",
+     "ro": "matomeru to, kore wa ii kaiketsusaku desu",
+     "en": "In summary, this is a good solution.",
+     "g": "まとめると = tóm lại. Từ mở đầu câu nên động từ ist theo sau."
+    },
+    {
+     "e": "👉",
+     "de": "zum Beispiel",
+     "ja": "たとえば",
+     "kana": "",
+     "ro": "tatoeba",
+     "en": "for example"
+    },
+    {
+     "e": "🔄",
+     "de": "im Gegenteil",
+     "ja": "反対 に",
+     "kana": "はんたい に",
+     "ro": "hantai ni",
+     "en": "on the contrary"
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "js7",
+   "after": "jb1u1",
+   "t": "Der verpasste Zug · 電車に乗り遅れた日",
+   "e": "🚉",
+   "lines": [
+    {
+     "de": "Es war ein Montagmorgen und es war kalt.",
+     "ja": "月曜日の朝で、寒い日でした。",
+     "kana": "げつようびのあさで、さむいひでした。",
+     "ro": "Getsuyōbi no asa de, samui hi deshita.",
+     "en": "It was a Monday morning and it was cold."
+    },
+    {
+     "de": "Ich musste den Zug um acht Uhr nach Osaka nehmen.",
+     "ja": "八時の電車で大阪へ行かなければなりませんでした。",
+     "kana": "はちじのでんしゃでおおさかへいかなければなりませんでした。",
+     "ro": "Hachiji no densha de Ōsaka e ikanakereba narimasen deshita.",
+     "en": "I had to take the eight o'clock train to Osaka.",
+     "g": "musste = Präteritum của müssen."
+    },
+    {
+     "de": "Aber mein Wecker klingelte nicht.",
+     "ja": "でも、目覚まし時計が鳴りませんでした。",
+     "kana": "でも、めざましどけいがなりませんでした。",
+     "ro": "Demo, mezamashi-dokei ga narimasen deshita.",
+     "en": "But my alarm clock didn't ring."
+    },
+    {
+     "de": "Als ich aufwachte, war es schon halb acht.",
+     "ja": "起きたとき、もう七時半でした。",
+     "kana": "おきたとき、もうしちじはんでした。",
+     "ro": "Okita toki, mō shichiji han deshita.",
+     "en": "When I woke up, it was already half past seven.",
+     "g": "halb acht = 7 giờ rưỡi (“nửa tiếng trước 8”), dễ nhầm thành 8 rưỡi! 半 = rưỡi."
+    },
+    {
+     "de": "Ich zog mich schnell an und lief zum Bahnhof.",
+     "ja": "急いで服を着て、駅まで走りました。",
+     "kana": "いそいでふくをきて、えきまではしりました。",
+     "ro": "Isoide fuku o kite, eki made hashirimashita.",
+     "en": "I got dressed quickly and ran to the station.",
+     "g": "sich anziehen → ich zog mich an (Präteritum, động từ tách). Thể て nối các hành động liên tiếp."
+    },
+    {
+     "de": "Doch der Zug war gerade abgefahren.",
+     "ja": "でも、電車は出たばかりでした。",
+     "kana": "でも、でんしゃはでたばかりでした。",
+     "ro": "Demo, densha wa deta bakari deshita.",
+     "en": "But the train had just left."
+    },
+    {
+     "de": "Ich musste eine Stunde auf den nächsten Zug warten.",
+     "ja": "次の電車を一時間待たなければなりませんでした。",
+     "kana": "つぎのでんしゃをいちじかんまたなければなりませんでした。",
+     "ro": "Tsugi no densha o ichijikan matanakereba narimasen deshita.",
+     "en": "I had to wait an hour for the next train.",
+     "g": "warten auf + Akkusativ = chờ (cái gì)."
+    },
+    {
+     "de": "Im Café am Bahnhof lernte ich eine nette Frau kennen.",
+     "ja": "駅のカフェで、優しい女の人と知り合いました。",
+     "kana": "えきのカフェで、やさしいおんなのひととしりあいました。",
+     "ro": "Eki no kafe de, yasashii onna no hito to shiriaimashita.",
+     "en": "In the station café I met a kind woman.",
+     "g": "kennenlernen = làm quen; 知り合う = quen nhau."
+    },
+    {
+     "de": "Heute ist sie meine beste Freundin.",
+     "ja": "今では、彼女は一番の友だちです。",
+     "kana": "いまでは、かのじょはいちばんのともだちです。",
+     "ro": "Ima de wa, kanojo wa ichiban no tomodachi desu.",
+     "en": "Today she is my best friend."
+    },
+    {
+     "de": "Manchmal ist ein verpasster Zug ein Glück.",
+     "ja": "電車に乗り遅れるのも、時には幸運ですね。",
+     "kana": "でんしゃにのりおくれるのも、ときにはこううんですね。",
+     "ro": "Densha ni noriokureru no mo, toki ni wa kōun desu ne.",
+     "en": "Sometimes a missed train is a stroke of luck."
+    }
+   ],
+   "qs": [
+    {
+     "de": "Was war das Problem?",
+     "ja": "何が問題でしたか。",
+     "ro": "Nani ga mondai deshita ka?",
+     "en": "What was the problem?",
+     "o": [
+      [
+       "Der Wecker klingelte nicht.",
+       "目覚まし時計が鳴らなかった",
+       "mezamashi-dokei ga naranakatta"
+      ],
+      [
+       "Es regnete.",
+       "雨が降った",
+       "ame ga futta"
+      ],
+      [
+       "Der Zug war kaputt.",
+       "電車が壊れた",
+       "densha ga kowareta"
+      ],
+      [
+       "Der Bahnhof war geschlossen.",
+       "駅が閉まっていた",
+       "eki ga shimatte ita"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Wie lange musste die Person warten?",
+     "ja": "どのぐらい待ちましたか。",
+     "ro": "Dono gurai machimashita ka?",
+     "en": "How long did the person have to wait?",
+     "o": [
+      [
+       "eine Stunde",
+       "一時間",
+       "ichijikan"
+      ],
+      [
+       "zehn Minuten",
+       "十分",
+       "juppun"
+      ],
+      [
+       "zwei Stunden",
+       "二時間",
+       "nijikan"
+      ],
+      [
+       "einen Tag",
+       "一日",
+       "ichinichi"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Wen hat die Person im Café kennengelernt?",
+     "ja": "カフェでだれと知り合いましたか。",
+     "ro": "Kafe de dare to shiriaimashita ka?",
+     "en": "Who did the person meet in the café?",
+     "o": [
+      [
+       "eine nette Frau",
+       "優しい女の人",
+       "yasashii onna no hito"
+      ],
+      [
+       "einen Arzt",
+       "医者",
+       "isha"
+      ],
+      [
+       "einen alten Freund",
+       "昔の友だち",
+       "mukashi no tomodachi"
+      ],
+      [
+       "einen Lehrer",
+       "先生",
+       "sensei"
+      ]
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "js8",
+   "after": "jb1u3",
+   "t": "Wenn ich einen Garten hätte … · もし庭があったら…",
+   "e": "🌻",
+   "lines": [
+    {
+     "de": "Ich wohne in der Stadt, in einer kleinen Wohnung.",
+     "ja": "わたしは町の小さいアパートに住んでいます。",
+     "kana": "わたしはまちのちいさいアパートにすんでいます。",
+     "ro": "Watashi wa machi no chiisai apāto ni sunde imasu.",
+     "en": "I live in town, in a small apartment."
+    },
+    {
+     "de": "Ich habe keinen Garten, aber ich träume oft davon.",
+     "ja": "庭はありませんが、よく庭の夢を見ます。",
+     "kana": "にわはありませんが、よくにわのゆめをみます。",
+     "ro": "Niwa wa arimasen ga, yoku niwa no yume o mimasu.",
+     "en": "I don't have a garden, but I often dream of one.",
+     "g": "träumen von → davon = về điều đó. 夢を 見る = mơ."
+    },
+    {
+     "de": "Wenn ich einen Garten hätte, würde ich Tomaten und Blumen pflanzen.",
+     "ja": "もし庭があったら、トマトと花を植えたいです。",
+     "kana": "もしにわがあったら、トマトとはなをうえたいです。",
+     "ro": "Moshi niwa ga attara, tomato to hana o uetai desu.",
+     "en": "If I had a garden, I'd plant tomatoes and flowers.",
+     "g": "hätte … würde …: giả định không có thật."
+    },
+    {
+     "de": "Am Morgen würde ich dort Kaffee trinken.",
+     "ja": "朝はそこでコーヒーを飲みたいです。",
+     "kana": "あさはそこでコーヒーをのみたいです。",
+     "ro": "Asa wa soko de kōhī o nomitai desu.",
+     "en": "In the morning I'd drink coffee there."
+    },
+    {
+     "de": "Am Wochenende würde ich Freunde einladen.",
+     "ja": "週末には友だちを呼びたいです。",
+     "kana": "しゅうまつにはともだちをよびたいです。",
+     "ro": "Shūmatsu ni wa tomodachi o yobitai desu.",
+     "en": "At the weekend I'd invite friends.",
+     "g": "Sau würde, động từ tách einladen giữ nguyên ở cuối."
+    },
+    {
+     "de": "Aber ein Garten macht auch viel Arbeit.",
+     "ja": "でも、庭の世話は大変です。",
+     "kana": "でも、にわのせわはたいへんです。",
+     "ro": "Demo, niwa no sewa wa taihen desu.",
+     "en": "But a garden is also a lot of work.",
+     "g": "世話 = chăm sóc; 大変 = vất vả."
+    },
+    {
+     "de": "Deshalb habe ich jetzt drei Pflanzen auf dem Balkon.",
+     "ja": "だから今は、ベランダに植木鉢が三つあります。",
+     "kana": "だからいまは、ベランダにうえきばちがみっつあります。",
+     "ro": "Dakara ima wa, beranda ni uekibachi ga mittsu arimasu.",
+     "en": "So now I have three plants on the balcony.",
+     "g": "deshalb đứng đầu nên habe theo ngay sau. 三つ (みっつ) = cách đếm đồ vật chung."
+    },
+    {
+     "de": "Das ist mein kleiner Garten!",
+     "ja": "これがわたしの小さい庭です！",
+     "kana": "これがわたしのちいさいにわです！",
+     "ro": "Kore ga watashi no chiisai niwa desu!",
+     "en": "This is my little garden!"
+    }
+   ],
+   "qs": [
+    {
+     "de": "Wo wohnt die Person?",
+     "ja": "どこに住んでいますか。",
+     "ro": "Doko ni sunde imasu ka?",
+     "en": "Where does the person live?",
+     "o": [
+      [
+       "in einer kleinen Wohnung in der Stadt",
+       "町の小さいアパート",
+       "machi no chiisai apāto"
+      ],
+      [
+       "auf dem Land",
+       "田舎",
+       "inaka"
+      ],
+      [
+       "in einem großen Haus",
+       "大きい家",
+       "ōkii ie"
+      ],
+      [
+       "in einem Hotel",
+       "ホテル",
+       "hoteru"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Was möchte die Person im Garten pflanzen?",
+     "ja": "庭に何を植えたいですか。",
+     "ro": "Niwa ni nani o uetai desu ka?",
+     "en": "What would the person plant in the garden?",
+     "o": [
+      [
+       "Tomaten und Blumen",
+       "トマトと花",
+       "tomato to hana"
+      ],
+      [
+       "Reis",
+       "米",
+       "kome"
+      ],
+      [
+       "Bäume",
+       "木",
+       "ki"
+      ],
+      [
+       "Kartoffeln",
+       "じゃがいも",
+       "jagaimo"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Was gibt es jetzt auf dem Balkon?",
+     "ja": "今、ベランダに何がありますか。",
+     "ro": "Ima, beranda ni nani ga arimasu ka?",
+     "en": "What is on the balcony now?",
+     "o": [
+      [
+       "drei Pflanzen",
+       "植木鉢が三つ",
+       "uekibachi ga mittsu"
+      ],
+      [
+       "einen Tisch",
+       "テーブル",
+       "tēburu"
+      ],
+      [
+       "nichts",
+       "何もない",
+       "nani mo nai"
+      ],
+      [
+       "einen Hund",
+       "犬",
+       "inu"
+      ]
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "js9",
+   "after": "jb1u6",
+   "t": "Der Obstladen · 果物屋",
+   "e": "🍊",
+   "lines": [
+    {
+     "de": "Meine Familie hat seit zwanzig Jahren einen Obstladen.",
+     "ja": "わたしの家族は二十年前から果物屋をしています。",
+     "kana": "わたしのかぞくはにじゅうねんまえからくだものやをしています。",
+     "ro": "Watashi no kazoku wa nijūnen mae kara kudamonoya o shite imasu.",
+     "en": "My family has had a fruit shop for twenty years.",
+     "g": "seit + Dativ đi với thì hiện tại vì việc vẫn đang tiếp diễn."
+    },
+    {
+     "de": "Am Anfang kamen die Kunden vor allem morgens.",
+     "ja": "最初は、お客さんは主に朝来ました。",
+     "kana": "さいしょは、おきゃくさんはおもにあさきました。",
+     "ro": "Saisho wa, okyakusan wa omo ni asa kimashita.",
+     "en": "At first, customers came mostly in the morning."
+    },
+    {
+     "de": "Aber heute bestellen immer mehr Leute online.",
+     "ja": "でも今は、ネットで注文する人がますます増えています。",
+     "kana": "でもいまは、ネットでちゅうもんするひとがますますふえています。",
+     "ro": "Demo ima wa, netto de chūmon suru hito ga masumasu fuete imasu.",
+     "en": "But today more and more people order online."
+    },
+    {
+     "de": "Deshalb haben wir eine Website gemacht.",
+     "ja": "それで、ウェブサイトを作りました。",
+     "kana": "それで、ウェブサイトをつくりました。",
+     "ro": "Sore de, webusaito o tsukurimashita.",
+     "en": "That's why we made a website."
+    },
+    {
+     "de": "Obwohl es viel Arbeit war, hat es sich gelohnt.",
+     "ja": "大変でしたが、やってよかったです。",
+     "kana": "たいへんでしたが、やってよかったです。",
+     "ro": "Taihen deshita ga, yatte yokatta desu.",
+     "en": "Although it was a lot of work, it was worth it.",
+     "g": "sich lohnen = đáng công. ～て よかった = may mà đã …"
+    },
+    {
+     "de": "Je mehr Kunden online bestellen, desto mehr Zeit brauchen wir zum Packen.",
+     "ja": "ネットの注文が増えれば増えるほど、包む時間が必要になります。",
+     "kana": "ネットのちゅうもんがふえればふえるほど、つつむじかんがひつようになります。",
+     "ro": "Netto no chūmon ga fuereba fueru hodo, tsutsumu jikan ga hitsuyō ni narimasu.",
+     "en": "The more customers order online, the more time we need for packing."
+    },
+    {
+     "de": "Trotzdem kommen viele Stammkunden noch persönlich.",
+     "ja": "それでも、常連のお客さんはまだ店に来てくれます。",
+     "kana": "それでも、じょうれんのおきゃくさんはまだみせにきてくれます。",
+     "ro": "Soredemo, jōren no okyakusan wa mada mise ni kite kuremasu.",
+     "en": "Even so, many regulars still come in person.",
+     "g": "Stammkunde = 常連 = khách quen. ～て くれる = (người khác) làm điều gì cho mình."
+    },
+    {
+     "de": "Sie sagen: „Euer Obst ist das frischeste in der Stadt!“",
+     "ja": "「ここの果物が町で一番新鮮だ」と言ってくれます。",
+     "kana": "「ここのくだものがまちでいちばんしんせんだ」といってくれます。",
+     "ro": "“Koko no kudamono ga machi de ichiban shinsen da” to itte kuremasu.",
+     "en": "They say: “Your fruit is the freshest in town!”"
+    },
+    {
+     "de": "Darauf sind wir stolz.",
+     "ja": "それがわたしたちの自慢です。",
+     "kana": "それがわたしたちのじまんです。",
+     "ro": "Sore ga watashitachi no jiman desu.",
+     "en": "We're proud of that.",
+     "g": "stolz auf = tự hào về; darauf = về điều đó."
+    }
+   ],
+   "qs": [
+    {
+     "de": "Seit wann hat die Familie den Laden?",
+     "ja": "いつから店をしていますか。",
+     "ro": "Itsu kara mise o shite imasu ka?",
+     "en": "How long has the family had the shop?",
+     "o": [
+      [
+       "seit zwanzig Jahren",
+       "二十年前から",
+       "nijūnen mae kara"
+      ],
+      [
+       "seit zwei Jahren",
+       "二年前から",
+       "ninen mae kara"
+      ],
+      [
+       "seit gestern",
+       "昨日から",
+       "kinō kara"
+      ],
+      [
+       "seit fünf Jahren",
+       "五年前から",
+       "gonen mae kara"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Warum hat die Familie eine Website gemacht?",
+     "ja": "どうしてウェブサイトを作りましたか。",
+     "ro": "Dōshite webusaito o tsukurimashita ka?",
+     "en": "Why did the family make a website?",
+     "o": [
+      [
+       "Immer mehr Leute bestellen online.",
+       "ネットで注文する人が増えたから",
+       "netto de chūmon suru hito ga fueta kara"
+      ],
+      [
+       "Der Laden war geschlossen.",
+       "店が閉まったから",
+       "mise ga shimatta kara"
+      ],
+      [
+       "Es gab keine Kunden.",
+       "客がいなかったから",
+       "kyaku ga inakatta kara"
+      ],
+      [
+       "Es war billig.",
+       "安かったから",
+       "yasukatta kara"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Was sagen die Stammkunden?",
+     "ja": "常連のお客さんは何と言いますか。",
+     "ro": "Jōren no okyakusan wa nan to iimasu ka?",
+     "en": "What do the regulars say?",
+     "o": [
+      [
+       "Das Obst ist sehr frisch.",
+       "果物がとても新鮮だ",
+       "kudamono ga totemo shinsen da"
+      ],
+      [
+       "Das Obst ist teuer.",
+       "果物が高い",
+       "kudamono ga takai"
+      ],
+      [
+       "Der Laden ist zu klein.",
+       "店が狭すぎる",
+       "mise ga semasugiru"
+      ],
+      [
+       "Die Website ist schlecht.",
+       "ウェブサイトが悪い",
+       "webusaito ga warui"
+      ]
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ],
+ "roadmap": [
+  {
+   "lv": "Sau B1",
+   "t": "Bước tiếp theo",
+   "note": "Bạn đã đi hết lộ trình Nhật – Đức trong lama. Để giữ và nâng trình độ:",
+   "units": [
+    "Đọc sách truyện phân cấp theo trình độ (graded readers) bằng tiếng Đức và tiếng Nhật",
+    "Luyện nói: nhại theo audio (shadowing) mỗi ngày 10 phút",
+    "Viết nhật ký ngắn 3–5 câu bằng một trong hai thứ tiếng",
+    "Thi thử Goethe-Zertifikat B1 hoặc JLPT để đo trình độ"
+   ]
+  }
+ ]
+}

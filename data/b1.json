@@ -1,0 +1,956 @@
+{
+"level": "B1",
+"units": [
+{
+"id": "b1u1",
+"lv": "B1",
+"t": "Kể chuyện trong quá khứ",
+"tfr": "Raconter",
+"tzh": "讲故事",
+"tpy": "jiǎng gùshi",
+"e": "📜",
+"d": "Phối hợp bối cảnh và hành động, nối sự việc theo thứ tự thời gian.",
+"items": [
+{
+"e": "🌧️",
+"fr": "Il pleuvait quand je suis sorti.",
+"zh": "我 出门 的 时候 正在 下雨。",
+"py": "wǒ chūmén de shíhou zhèngzài xià yǔ.",
+"en": "It was raining when I went out.",
+"g": "Imparfait (pleuvait) = bối cảnh đang diễn ra; passé composé (suis sorti) = hành động chen vào. Trung: … 的时候 = khi …; 正在 = đang."
+},
+{
+"e": "📞",
+"fr": "Pendant que je dormais, le téléphone a sonné.",
+"zh": "我 睡觉 的 时候， 电话 响 了。",
+"py": "wǒ shuìjiào de shíhou, diànhuà xiǎng le.",
+"en": "While I was sleeping, the phone rang.",
+"g": "pendant que = trong khi, đi với imparfait. Tiếng Trung dùng lại khung 的时候."
+},
+{
+"e": "🧒",
+"fr": "Quand j'étais petit, j'habitais à la campagne.",
+"zh": "我 小 时候 住 在 农村。",
+"py": "wǒ xiǎo shíhou zhù zài nóngcūn.",
+"en": "When I was little, I lived in the countryside.",
+"g": "Imparfait cho hoàn cảnh kéo dài trong quá khứ. 小时候 = hồi nhỏ. Nữ viết petite."
+},
+{
+"e": "🔁",
+"fr": "Tous les dimanches, nous allions chez ma grand-mère.",
+"zh": "以前 每 个 星期天 我们 都 去 奶奶 家。",
+"py": "yǐqián měi ge xīngqītiān wǒmen dōu qù nǎinai jiā.",
+"en": "Every Sunday, we used to go to my grandmother's.",
+"g": "Imparfait diễn tả thói quen lặp lại (giống “used to”). 每 … 都 = mỗi … đều; 以前 = trước đây."
+},
+{
+"e": "🔢",
+"fr": "D'abord, ensuite, enfin",
+"zh": "首先， 然后， 最后",
+"py": "shǒuxiān, ránhòu, zuìhòu",
+"en": "First, then, finally",
+"g": "Bộ từ nối để kể theo thứ tự, gặp rất nhiều trong truyện và hướng dẫn."
+},
+{
+"e": "🍽️",
+"fr": "Après avoir mangé, nous sommes partis.",
+"zh": "吃 完 饭 以后， 我们 就 走 了。",
+"py": "chī wán fàn yǐhòu, wǒmen jiù zǒu le.",
+"en": "After eating, we left.",
+"g": "après avoir + phân từ = sau khi đã …. 以后 … 就 … = sau khi … thì liền …."
+},
+{
+"e": "🕰️",
+"fr": "Il y a dix ans, je ne parlais pas français.",
+"zh": "十 年 前 我 不 会 说 法语。",
+"py": "shí nián qián wǒ bú huì shuō Fǎyǔ.",
+"en": "Ten years ago, I didn't speak French.",
+"g": "Tình trạng trong quá khứ dùng imparfait. Tiếng Trung không chia thì, mốc 十年前 đủ cho biết là quá khứ."
+},
+{
+"e": "😲",
+"fr": "Soudain, j'ai entendu un bruit.",
+"zh": "突然， 我 听到 一 个 声音。",
+"py": "tūrán, wǒ tīngdào yí ge shēngyīn.",
+"en": "Suddenly, I heard a noise.",
+"g": "soudain báo hành động đột ngột nên dùng passé composé. 听到 = nghe thấy (động từ + kết quả 到)."
+},
+{
+"e": "🚪",
+"fr": "Je venais de rentrer quand il est arrivé.",
+"zh": "我 刚 回 家， 他 就 来 了。",
+"py": "wǒ gāng huí jiā, tā jiù lái le.",
+"en": "I had just got home when he arrived.",
+"g": "venir de + động từ = vừa mới; ở quá khứ dùng je venais de. 刚 … 就 … = vừa … thì đã …."
+},
+{
+"e": "🌈",
+"fr": "Finalement, tout s'est bien passé.",
+"zh": "最后， 一切 都 很 顺利。",
+"py": "zuìhòu, yíqiè dōu hěn shùnlì.",
+"en": "In the end, everything went well.",
+"g": "se passer = diễn ra. 顺利 = suôn sẻ."
+}
+]
+},
+{
+"id": "b1u2",
+"lv": "B1",
+"t": "Nêu ý kiến",
+"tfr": "Donner son avis",
+"tzh": "发表意见",
+"tpy": "fābiǎo yìjiàn",
+"e": "💬",
+"d": "Đồng ý, phản đối, cân nhắc hai mặt một cách lịch sự.",
+"items": [
+{
+"e": "💭",
+"fr": "Je pense que c'est une bonne idée.",
+"zh": "我 觉得 这 是 个 好 主意。",
+"py": "wǒ juéde zhè shì ge hǎo zhǔyi.",
+"en": "I think it's a good idea.",
+"g": "Je pense que + mệnh đề. 觉得 = cảm thấy, nghĩ rằng."
+},
+{
+"e": "🎯",
+"fr": "À mon avis, c'est trop cher.",
+"zh": "在 我 看来， 这 太 贵 了。",
+"py": "zài wǒ kànlái, zhè tài guì le.",
+"en": "In my opinion, it's too expensive.",
+"g": "在我看来 = theo tôi thấy, hơi trang trọng hơn 我觉得."
+},
+{
+"e": "🤝",
+"fr": "Je suis d'accord avec toi.",
+"zh": "我 同意 你 的 看法。",
+"py": "wǒ tóngyì nǐ de kànfǎ.",
+"en": "I agree with you.",
+"g": "être d'accord avec = đồng ý với. 看法 = quan điểm."
+},
+{
+"e": "🙅",
+"fr": "Je ne suis pas d'accord.",
+"zh": "我 不 同意。",
+"py": "wǒ bù tóngyì.",
+"en": "I don't agree."
+},
+{
+"e": "🤷",
+"fr": "Ça dépend.",
+"zh": "那 要 看 情况。",
+"py": "nà yào kàn qíngkuàng.",
+"en": "It depends.",
+"g": "看情况 = tuỳ tình hình."
+},
+{
+"e": "🧐",
+"fr": "Tu as raison, mais…",
+"zh": "你 说 得 对， 但是…",
+"py": "nǐ shuō de duì, dànshì…",
+"en": "You're right, but…",
+"g": "avoir raison = đúng (nghĩa đen “có lý”); avoir tort = sai. 说得对 = nói đúng."
+},
+{
+"e": "❓",
+"fr": "Qu'est-ce que tu en penses ?",
+"zh": "你 怎么 看？",
+"py": "nǐ zěnme kàn?",
+"en": "What do you think about it?",
+"g": "en thay cho “về việc đó”. 怎么看 = nhìn nhận thế nào."
+},
+{
+"e": "🌱",
+"fr": "Il faut protéger l'environnement.",
+"zh": "我们 应该 保护 环境。",
+"py": "wǒmen yīnggāi bǎohù huánjìng.",
+"en": "We must protect the environment.",
+"g": "Il faut + động từ nguyên mẫu = cần phải (nói chung, không chỉ ai cụ thể). 应该 = nên, phải."
+},
+{
+"e": "⚖️",
+"fr": "D'un côté…, de l'autre…",
+"zh": "一方面…， 另 一方面…",
+"py": "yì fāngmiàn…, lìng yì fāngmiàn…",
+"en": "On the one hand…, on the other…",
+"g": "Khung cân nhắc hai mặt của một vấn đề."
+},
+{
+"e": "😅",
+"fr": "Je n'en suis pas sûr.",
+"zh": "我 不 太 确定。",
+"py": "wǒ bú tài quèdìng.",
+"en": "I'm not sure about it.",
+"g": "不太 + tính từ = không … lắm. Nữ viết sûre."
+}
+]
+},
+{
+"id": "b1u3",
+"lv": "B1",
+"t": "Giả định: nếu… thì…",
+"tfr": "Les hypothèses",
+"tzh": "假设",
+"tpy": "jiǎshè",
+"e": "🔮",
+"d": "Điều kiện có thật, điều ước, lời khuyên, lời nhờ lịch sự.",
+"items": [
+{
+"e": "☔",
+"fr": "S'il pleut demain, je resterai à la maison.",
+"zh": "如果 明天 下雨， 我 就 待 在 家里。",
+"py": "rúguǒ míngtiān xià yǔ, wǒ jiù dāi zài jiāli.",
+"en": "If it rains tomorrow, I'll stay home.",
+"g": "si + hiện tại → futur simple ở vế sau. 如果 … 就 … = nếu … thì …."
+},
+{
+"e": "💰",
+"fr": "Si j'étais riche, je voyagerais partout.",
+"zh": "要是 我 很 有钱， 我 就 去 世界 各地 旅行。",
+"py": "yàoshi wǒ hěn yǒuqián, wǒ jiù qù shìjiè gèdì lǚxíng.",
+"en": "If I were rich, I would travel everywhere.",
+"g": "Giả định trái thực tế: si + imparfait → conditionnel (voyagerais). 要是 = nếu (khẩu ngữ)."
+},
+{
+"e": "🙋",
+"fr": "Je voudrais un renseignement.",
+"zh": "我 想 打听 一下。",
+"py": "wǒ xiǎng dǎting yíxià.",
+"en": "I'd like some information.",
+"g": "Conditionnel (voudrais) làm lời đề nghị lịch sự hơn je veux."
+},
+{
+"e": "💡",
+"fr": "À ta place, j'accepterais.",
+"zh": "如果 我 是 你， 我 会 接受。",
+"py": "rúguǒ wǒ shì nǐ, wǒ huì jiēshòu.",
+"en": "If I were you, I'd accept.",
+"g": "à ta place = ở vị trí của bạn, cách đưa lời khuyên."
+},
+{
+"e": "😩",
+"fr": "Si j'avais su, je serais venu.",
+"zh": "早 知道 的话， 我 就 来 了。",
+"py": "zǎo zhīdào dehuà, wǒ jiù lái le.",
+"en": "If I had known, I would have come.",
+"g": "Tiếc nuối chuyện đã qua: si + plus-que-parfait → conditionnel passé. 早知道 = biết sớm thì…; …的话 = nếu …."
+},
+{
+"e": "🧭",
+"fr": "Pourriez-vous m'aider ?",
+"zh": "您 能 帮 我 一下 吗？",
+"py": "nín néng bāng wǒ yíxià ma?",
+"en": "Could you help me?",
+"g": "Pourriez (conditionnel của pouvoir) lịch sự hơn pouvez."
+},
+{
+"e": "⏰",
+"fr": "Sinon, on sera en retard.",
+"zh": "不然 我们 会 迟到 的。",
+"py": "bùrán wǒmen huì chídào de.",
+"en": "Otherwise, we'll be late.",
+"g": "sinon = nếu không thì. 会 … 的 = chắc chắn sẽ."
+},
+{
+"e": "🎹",
+"fr": "J'aimerais apprendre le piano.",
+"zh": "我 很 想 学 钢琴。",
+"py": "wǒ hěn xiǎng xué gāngqín.",
+"en": "I'd love to learn the piano.",
+"g": "J'aimerais (conditionnel của aimer) = tôi mong muốn."
+},
+{
+"e": "🏔️",
+"fr": "Même si c'est difficile, je continue.",
+"zh": "即使 很 难， 我 也 要 坚持。",
+"py": "jíshǐ hěn nán, wǒ yě yào jiānchí.",
+"en": "Even if it's hard, I'll keep going.",
+"g": "même si = dù cho. 即使 … 也 … = dù … cũng …."
+},
+{
+"e": "🌂",
+"fr": "Au cas où, prends un parapluie.",
+"zh": "带 把 伞， 以防 万一。",
+"py": "dài bǎ sǎn, yǐfáng wànyī.",
+"en": "Just in case, take an umbrella.",
+"g": "au cas où = phòng khi. 以防万一 = phòng bất trắc; 把 ở đây là lượng từ cho cái ô."
+}
+]
+},
+{
+"id": "b1u4",
+"lv": "B1",
+"t": "Tin tức đơn giản",
+"tfr": "Les actualités",
+"tzh": "新闻",
+"tpy": "xīnwén",
+"e": "📰",
+"d": "Từ vựng báo chí: giá cả, kinh tế, thời tiết, số liệu.",
+"items": [
+{
+"e": "📰",
+"fr": "Selon le journal, les prix augmentent.",
+"zh": "据 报道， 物价 在 上涨。",
+"py": "jù bàodào, wùjià zài shàngzhǎng.",
+"en": "According to the newspaper, prices are rising.",
+"g": "selon = theo. 据报道 = theo tin đưa. 在 + động từ = đang."
+},
+{
+"e": "📈",
+"fr": "L'économie se développe rapidement.",
+"zh": "经济 发展 得 很 快。",
+"py": "jīngjì fāzhǎn de hěn kuài.",
+"en": "The economy is developing rapidly.",
+"g": "Tính từ + -ment thành trạng từ (rapide → rapidement). 得 + lời đánh giá."
+},
+{
+"e": "🏛️",
+"fr": "le gouvernement",
+"zh": "政府",
+"py": "zhèngfǔ",
+"en": "the government"
+},
+{
+"e": "📊",
+"fr": "de plus en plus",
+"zh": "越来越",
+"py": "yuè lái yuè",
+"en": "more and more",
+"g": "de plus en plus + tính từ = ngày càng; 越来越 + tính từ: 越来越贵 = ngày càng đắt."
+},
+{
+"e": "🌡️",
+"fr": "Il fera 35 degrés demain.",
+"zh": "明天 气温 将 达到 三十五 度。",
+"py": "míngtiān qìwēn jiāng dádào sānshíwǔ dù.",
+"en": "It will be 35 degrees tomorrow.",
+"g": "fera = futur của faire. 将 = sẽ (văn viết, bản tin)."
+},
+{
+"e": "🌊",
+"fr": "Les inondations ont touché plusieurs villages.",
+"zh": "洪水 影响 了 好 几 个 村子。",
+"py": "hóngshuǐ yǐngxiǎng le hǎo jǐ ge cūnzi.",
+"en": "The floods affected several villages.",
+"g": "toucher = chạm, nhưng trong tin tức = ảnh hưởng. 好几 = khá nhiều."
+},
+{
+"e": "🎓",
+"fr": "Le nombre d'étudiants a augmenté de 10 %.",
+"zh": "学生 人数 增加 了 百分之十。",
+"py": "xuésheng rénshù zēngjiā le bǎi fēn zhī shí.",
+"en": "The number of students rose by 10%.",
+"g": "augmenter de + mức = tăng thêm bao nhiêu. 百分之十 = 10%."
+},
+{
+"e": "👥",
+"fr": "la population",
+"zh": "人口",
+"py": "rénkǒu",
+"en": "the population"
+},
+{
+"e": "🔎",
+"fr": "Une enquête montre que…",
+"zh": "一 项 调查 显示…",
+"py": "yí xiàng diàochá xiǎnshì…",
+"en": "A survey shows that…",
+"g": "项 là lượng từ cho một hạng mục, cuộc điều tra."
+},
+{
+"e": "🌍",
+"fr": "le changement climatique",
+"zh": "气候 变化",
+"py": "qìhòu biànhuà",
+"en": "climate change"
+}
+]
+},
+{
+"id": "b1u5",
+"lv": "B1",
+"t": "Văn hoá Pháp & Trung",
+"tfr": "La culture",
+"tzh": "文化",
+"tpy": "wénhuà",
+"e": "🏮",
+"d": "Lễ hội, ẩm thực, phép lịch sự hằng ngày.",
+"items": [
+{
+"e": "🧧",
+"fr": "Le Nouvel An chinois est la fête la plus importante en Chine.",
+"zh": "春节 是 中国 最 重要 的 节日。",
+"py": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì.",
+"en": "Chinese New Year is the most important holiday in China.",
+"g": "la + danh từ + la plus + tính từ = … nhất. 春节 = Tết."
+},
+{
+"e": "🎆",
+"fr": "Le 14 juillet, c'est la fête nationale française.",
+"zh": "七月 十四 日 是 法国 国庆节。",
+"py": "qī yuè shísì rì shì Fǎguó guóqìngjié.",
+"en": "July 14th is France's national day.",
+"g": "Pháp viết ngày trước tháng; Trung viết tháng trước ngày: 七月十四日."
+},
+{
+"e": "🥟",
+"fr": "On mange des raviolis pour fêter le Nouvel An.",
+"zh": "过年 的 时候 大家 吃 饺子。",
+"py": "guònián de shíhou dàjiā chī jiǎozi.",
+"en": "People eat dumplings to celebrate New Year.",
+"g": "pour + động từ = để. 大家 = mọi người."
+},
+{
+"e": "🧀",
+"fr": "La France produit des centaines de fromages.",
+"zh": "法国 有 几百 种 奶酪。",
+"py": "Fǎguó yǒu jǐbǎi zhǒng nǎilào.",
+"en": "France produces hundreds of cheeses.",
+"g": "des centaines de = hàng trăm. 几百种 = vài trăm loại."
+},
+{
+"e": "😘",
+"fr": "En France, on se fait la bise pour dire bonjour.",
+"zh": "在 法国， 人们 见面 时 会 互相 贴面 亲吻。",
+"py": "zài Fǎguó, rénmen jiànmiàn shí huì hùxiāng tiēmiàn qīnwěn.",
+"en": "In France, people kiss on the cheek to say hello.",
+"g": "se faire la bise = chào bằng cách áp má. 互相 = lẫn nhau."
+},
+{
+"e": "🍵",
+"fr": "Dans les restaurants chinois, le thé est souvent gratuit.",
+"zh": "在 中国 餐馆， 茶 常常 是 免费 的。",
+"py": "zài Zhōngguó cānguǎn, chá chángcháng shì miǎnfèi de.",
+"en": "In Chinese restaurants, tea is often free.",
+"g": "是 … 的 nhấn mạnh tính chất. gratuit = miễn phí."
+},
+{
+"e": "🥖",
+"fr": "la baguette",
+"zh": "法棍",
+"py": "fǎgùn",
+"en": "baguette"
+},
+{
+"e": "🥮",
+"fr": "la fête de la mi-automne",
+"zh": "中秋节",
+"py": "Zhōngqiūjié",
+"en": "Mid-Autumn Festival",
+"g": "Ăn bánh trung thu: manger des gâteaux de lune / 吃月饼."
+},
+{
+"e": "⌚",
+"fr": "Il est poli d'arriver à l'heure.",
+"zh": "准时 到 是 有 礼貌 的。",
+"py": "zhǔnshí dào shì yǒu lǐmào de.",
+"en": "It's polite to arrive on time.",
+"g": "Il est + tính từ + de + động từ = làm gì thì …. 有礼貌 = lịch sự."
+},
+{
+"e": "🎁",
+"fr": "En Chine, on n'ouvre généralement pas les cadeaux devant la personne.",
+"zh": "中国人 一般 不 当面 打开 礼物。",
+"py": "Zhōngguórén yìbān bù dāngmiàn dǎkāi lǐwù.",
+"en": "In China, people usually don't open gifts in front of the giver.",
+"g": "Trạng từ (généralement) chen giữa ne … pas. 当面 = trước mặt."
+}
+]
+},
+{
+"id": "b1u6",
+"lv": "B1",
+"t": "Nối ý & lập luận",
+"tfr": "Relier les idées",
+"tzh": "关联词",
+"tpy": "guānliáncí",
+"e": "🧩",
+"d": "Từ nối để đọc và viết đoạn văn dài.",
+"items": [
+{
+"e": "☔",
+"fr": "Je suis resté à la maison parce qu'il pleuvait.",
+"zh": "因为 下雨， 所以 我 待 在 家里。",
+"py": "yīnwèi xià yǔ, suǒyǐ wǒ dāi zài jiāli.",
+"en": "I stayed home because it was raining.",
+"g": "parce que = vì. 因为 … 所以 … = vì … nên …; tiếng Trung thường nêu nguyên nhân trước."
+},
+{
+"e": "🌶️",
+"fr": "Bien que ce soit épicé, j'aime ce plat.",
+"zh": "虽然 这 道 菜 很 辣， 但是 我 很 喜欢。",
+"py": "suīrán zhè dào cài hěn là, dànshì wǒ hěn xǐhuan.",
+"en": "Although it's spicy, I like this dish.",
+"g": "bien que + subjonctif (soit). 虽然 … 但是 … = tuy … nhưng …; 道 là lượng từ cho món ăn."
+},
+{
+"e": "🎤",
+"fr": "Il sait non seulement chanter, mais aussi danser.",
+"zh": "他 不但 会 唱歌， 而且 会 跳舞。",
+"py": "tā búdàn huì chànggē, érqiě huì tiàowǔ.",
+"en": "He can not only sing but also dance.",
+"g": "non seulement … mais aussi … = không những … mà còn …; 不但 … 而且 …."
+},
+{
+"e": "🌙",
+"fr": "Il est tard, donc je rentre.",
+"zh": "很 晚 了， 所以 我 回 家 了。",
+"py": "hěn wǎn le, suǒyǐ wǒ huí jiā le.",
+"en": "It's late, so I'm going home.",
+"g": "donc = vì vậy, cho nên."
+},
+{
+"e": "😕",
+"fr": "Pourtant, il n'est pas venu.",
+"zh": "可是 他 没 来。",
+"py": "kěshì tā méi lái.",
+"en": "Yet he didn't come.",
+"g": "pourtant = thế mà, tuy vậy. 可是 = nhưng mà (khẩu ngữ)."
+},
+{
+"e": "🏅",
+"fr": "Pour réussir, il faut travailler dur.",
+"zh": "要 想 成功， 就 得 努力。",
+"py": "yào xiǎng chénggōng, jiù děi nǔlì.",
+"en": "To succeed, you have to work hard.",
+"g": "pour + động từ nguyên mẫu = để. 得 đọc děi = phải."
+},
+{
+"e": "📚",
+"fr": "Plus je lis, plus je comprends.",
+"zh": "我 越 读， 越 懂。",
+"py": "wǒ yuè dú, yuè dǒng.",
+"en": "The more I read, the more I understand.",
+"g": "plus …, plus … = càng … càng …; 越 … 越 …."
+},
+{
+"e": "🔚",
+"fr": "En résumé, c'est une bonne solution.",
+"zh": "总之， 这 是 个 好 办法。",
+"py": "zǒngzhī, zhè shì ge hǎo bànfǎ.",
+"en": "In short, it's a good solution.",
+"g": "en résumé = tóm lại; 总之 = nói chung, tóm lại."
+},
+{
+"e": "👉",
+"fr": "par exemple",
+"zh": "比如",
+"py": "bǐrú",
+"en": "for example"
+},
+{
+"e": "🔄",
+"fr": "au contraire",
+"zh": "相反",
+"py": "xiāngfǎn",
+"en": "on the contrary"
+}
+]
+}
+],
+"stories": [
+{
+"id": "s7",
+"after": "b1u1",
+"t": "Le jour où j'ai raté le train · 我错过火车的那天",
+"e": "🚉",
+"lines": [
+{
+"fr": "C'était un lundi matin et il faisait froid.",
+"zh": "那是一个星期一的早上，天气很冷。",
+"py": "Nà shì yí ge xīngqīyī de zǎoshang, tiānqì hěn lěng.",
+"en": "It was a Monday morning and it was cold.",
+"g": "Mở truyện bằng imparfait để dựng bối cảnh."
+},
+{
+"fr": "Je devais prendre le train de huit heures pour aller à Hanoï.",
+"zh": "我要坐八点的火车去河内。",
+"py": "Wǒ yào zuò bā diǎn de huǒchē qù Hénèi.",
+"en": "I was supposed to take the eight o'clock train to Hanoi.",
+"g": "je devais = lẽ ra tôi phải. 坐 + phương tiện = đi bằng."
+},
+{
+"fr": "Mais mon réveil n'a pas sonné.",
+"zh": "可是我的闹钟没响。",
+"py": "Kěshì wǒ de nàozhōng méi xiǎng.",
+"en": "But my alarm clock didn't ring."
+},
+{
+"fr": "Quand je me suis réveillé, il était déjà sept heures et demie.",
+"zh": "我醒来的时候，已经七点半了。",
+"py": "Wǒ xǐnglái de shíhou, yǐjīng qī diǎn bàn le.",
+"en": "When I woke up, it was already half past seven.",
+"g": "et demie = rưỡi; 半 = rưỡi."
+},
+{
+"fr": "J'ai pris un taxi, mais il y avait beaucoup d'embouteillages.",
+"zh": "我打了一辆出租车，但是路上很堵。",
+"py": "Wǒ dǎ le yí liàng chūzūchē, dànshì lùshang hěn dǔ.",
+"en": "I took a taxi, but there was a lot of traffic.",
+"g": "打车 = bắt taxi; 辆 là lượng từ cho xe. 堵 = tắc đường."
+},
+{
+"fr": "Quand je suis arrivé à la gare, le train venait de partir.",
+"zh": "我到火车站的时候，火车刚开走。",
+"py": "Wǒ dào huǒchēzhàn de shíhou, huǒchē gāng kāizǒu.",
+"en": "When I got to the station, the train had just left."
+},
+{
+"fr": "J'étais très triste, alors je me suis assis dans un café.",
+"zh": "我很难过，就在一家咖啡馆坐了下来。",
+"py": "Wǒ hěn nánguò, jiù zài yì jiā kāfēiguǎn zuò le xiàlái.",
+"en": "I was very sad, so I sat down in a café.",
+"g": "坐下来 = ngồi xuống (bổ ngữ chỉ hướng)."
+},
+{
+"fr": "Là, j'ai rencontré une vieille amie que je n'avais pas vue depuis dix ans.",
+"zh": "在那儿，我遇到了一个十年没见的老朋友。",
+"py": "Zài nàr, wǒ yùdào le yí ge shí nián méi jiàn de lǎo péngyou.",
+"en": "There, I met an old friend I hadn't seen for ten years.",
+"g": "que = mà (đại từ quan hệ). Tiếng Trung đặt cả cụm bổ nghĩa TRƯỚC danh từ, nối bằng 的."
+},
+{
+"fr": "Nous avons parlé pendant deux heures.",
+"zh": "我们聊了两个小时。",
+"py": "Wǒmen liáo le liǎng ge xiǎoshí.",
+"en": "We talked for two hours.",
+"g": "Khoảng thời gian đứng sau động từ + 了."
+},
+{
+"fr": "Finalement, rater le train était une bonne chose !",
+"zh": "最后，错过火车反而是一件好事！",
+"py": "Zuìhòu, cuòguò huǒchē fǎn'ér shì yí jiàn hǎoshì!",
+"en": "In the end, missing the train was actually a good thing!",
+"g": "反而 = trái lại (ngược với điều tưởng)."
+}
+],
+"qs": [
+{
+"fr": "Pourquoi est-ce qu'il a raté le train ?",
+"zh": "他为什么错过了火车？",
+"py": "Tā wèishénme cuòguò le huǒchē?",
+"en": "Why did he miss the train?",
+"o": [
+[
+"Son réveil n'a pas sonné.",
+"他的闹钟没响。",
+"Tā de nàozhōng méi xiǎng."
+],
+[
+"Il était malade.",
+"他生病了。",
+"Tā shēngbìng le."
+],
+[
+"Le train était annulé.",
+"火车取消了。",
+"Huǒchē qǔxiāo le."
+],
+[
+"Il a oublié son billet.",
+"他忘了带票。",
+"Tā wàng le dài piào."
+]
+],
+"a": 0
+},
+{
+"fr": "Qui est-ce qu'il a rencontré au café ?",
+"zh": "他在咖啡馆遇到了谁？",
+"py": "Tā zài kāfēiguǎn yùdào le shéi?",
+"en": "Who did he meet at the café?",
+"o": [
+[
+"une vieille amie",
+"一个老朋友",
+"yí ge lǎo péngyou"
+],
+[
+"son patron",
+"他的老板",
+"tā de lǎobǎn"
+],
+[
+"sa mère",
+"他的妈妈",
+"tā de māma"
+],
+[
+"un touriste",
+"一个游客",
+"yí ge yóukè"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "s8",
+"after": "b1u3",
+"t": "Si j'avais un jardin… · 如果我有一个花园…",
+"e": "🌻",
+"lines": [
+{
+"fr": "J'habite en ville, dans un petit appartement.",
+"zh": "我住在城里的一套小公寓里。",
+"py": "Wǒ zhù zài chéng lǐ de yí tào xiǎo gōngyù lǐ.",
+"en": "I live in town, in a small apartment."
+},
+{
+"fr": "Je n'ai pas de jardin, mais j'en rêve souvent.",
+"zh": "我没有花园，但是常常梦想有一个。",
+"py": "Wǒ méiyǒu huāyuán, dànshì chángcháng mèngxiǎng yǒu yí ge.",
+"en": "I don't have a garden, but I often dream of one.",
+"g": "en thay cho “về một khu vườn” (rêver de quelque chose)."
+},
+{
+"fr": "Si j'avais un jardin, je planterais des tomates et des fleurs.",
+"zh": "如果我有一个花园，我就种西红柿和花。",
+"py": "Rúguǒ wǒ yǒu yí ge huāyuán, wǒ jiù zhòng xīhóngshì hé huā.",
+"en": "If I had a garden, I would plant tomatoes and flowers.",
+"g": "si + imparfait → conditionnel (planterais)."
+},
+{
+"fr": "Le matin, je boirais mon café au soleil.",
+"zh": "早上，我会在阳光下喝咖啡。",
+"py": "Zǎoshang, wǒ huì zài yángguāng xià hē kāfēi.",
+"en": "In the morning, I would drink my coffee in the sun."
+},
+{
+"fr": "Le week-end, j'inviterais mes amis à dîner.",
+"zh": "周末，我会请朋友们来吃晚饭。",
+"py": "Zhōumò, wǒ huì qǐng péngyoumen lái chī wǎnfàn.",
+"en": "At the weekend, I would invite my friends to dinner.",
+"g": "请 ở đây = mời. 们 = số nhiều cho người."
+},
+{
+"fr": "Nous mangerions les légumes du jardin.",
+"zh": "我们一起吃园子里种的菜。",
+"py": "Wǒmen yìqǐ chī yuánzi lǐ zhòng de cài.",
+"en": "We would eat the vegetables from the garden."
+},
+{
+"fr": "Bien sûr, ce serait beaucoup de travail.",
+"zh": "当然，这会很辛苦。",
+"py": "Dāngrán, zhè huì hěn xīnkǔ.",
+"en": "Of course, it would be a lot of work.",
+"g": "ce serait = conditionnel của c'est."
+},
+{
+"fr": "Mais je pense que je serais plus heureuse.",
+"zh": "但是我觉得我会更快乐。",
+"py": "Dànshì wǒ juéde wǒ huì gèng kuàilè.",
+"en": "But I think I would be happier.",
+"g": "heureuse là dạng nữ của heureux. 更 + tính từ = … hơn nữa."
+},
+{
+"fr": "En attendant, j'ai trois plantes sur mon balcon !",
+"zh": "现在，我先在阳台上养了三盆花！",
+"py": "Xiànzài, wǒ xiān zài yángtái shang yǎng le sān pén huā!",
+"en": "Meanwhile, I have three plants on my balcony!",
+"g": "en attendant = trong lúc chờ đợi. 盆 là lượng từ cho chậu cây."
+}
+],
+"qs": [
+{
+"fr": "Qu'est-ce qu'elle planterait ?",
+"zh": "她会种什么？",
+"py": "Tā huì zhòng shénme?",
+"en": "What would she plant?",
+"o": [
+[
+"des tomates et des fleurs",
+"西红柿和花",
+"xīhóngshì hé huā"
+],
+[
+"du riz",
+"大米",
+"dàmǐ"
+],
+[
+"des arbres fruitiers",
+"果树",
+"guǒshù"
+],
+[
+"rien",
+"什么都不种",
+"shénme dōu bù zhòng"
+]
+],
+"a": 0
+},
+{
+"fr": "Où sont ses plantes maintenant ?",
+"zh": "她的花现在在哪儿？",
+"py": "Tā de huā xiànzài zài nǎr?",
+"en": "Where are her plants now?",
+"o": [
+[
+"sur le balcon",
+"在阳台上",
+"zài yángtái shang"
+],
+[
+"dans la cuisine",
+"在厨房里",
+"zài chúfáng lǐ"
+],
+[
+"dans le jardin",
+"在花园里",
+"zài huāyuán lǐ"
+],
+[
+"au bureau",
+"在办公室",
+"zài bàngōngshì"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "s9",
+"after": "b1u6",
+"t": "Le magasin de fruits · 水果店",
+"e": "🍊",
+"lines": [
+{
+"fr": "Ma famille a un magasin de fruits depuis vingt ans.",
+"zh": "我家开水果店已经二十年了。",
+"py": "Wǒ jiā kāi shuǐguǒdiàn yǐjīng èrshí nián le.",
+"en": "My family has had a fruit shop for twenty years.",
+"g": "depuis + khoảng thời gian + hiện tại. 已经 … 了 = đã … rồi."
+},
+{
+"fr": "Au début, les clients venaient surtout le matin.",
+"zh": "一开始，客人主要是早上来。",
+"py": "Yì kāishǐ, kèrén zhǔyào shì zǎoshang lái.",
+"en": "At first, customers came mainly in the morning."
+},
+{
+"fr": "Mais aujourd'hui, de plus en plus de gens commandent en ligne.",
+"zh": "但是现在，越来越多的人在网上订购。",
+"py": "Dànshì xiànzài, yuè lái yuè duō de rén zài wǎngshang dìnggòu.",
+"en": "But today, more and more people order online.",
+"g": "de plus en plus de + danh từ = ngày càng nhiều …."
+},
+{
+"fr": "Mes parents pensaient que ce n'était pas nécessaire.",
+"zh": "我父母以前觉得这没有必要。",
+"py": "Wǒ fùmǔ yǐqián juéde zhè méiyǒu bìyào.",
+"en": "My parents thought it wasn't necessary."
+},
+{
+"fr": "Pourtant, les ventes du magasin baissaient.",
+"zh": "可是，店里的销量一直在下降。",
+"py": "Kěshì, diàn lǐ de xiāoliàng yìzhí zài xiàjiàng.",
+"en": "Yet the shop's sales kept falling.",
+"g": "一直在 = cứ liên tục đang …."
+},
+{
+"fr": "Alors j'ai créé une page pour prendre des commandes.",
+"zh": "于是我做了一个接受订单的网页。",
+"py": "Yúshì wǒ zuò le yí ge jiēshòu dìngdān de wǎngyè.",
+"en": "So I created a page to take orders.",
+"g": "于是 = thế là (dùng khi kể chuyện)."
+},
+{
+"fr": "Bien que ce soit un petit changement, les résultats sont bons.",
+"zh": "虽然这是一个小小的变化，但是效果很好。",
+"py": "Suīrán zhè shì yí ge xiǎoxiǎo de biànhuà, dànshì xiàoguǒ hěn hǎo.",
+"en": "Although it's a small change, the results are good."
+},
+{
+"fr": "Plus les clients sont satisfaits, plus ils reviennent.",
+"zh": "顾客越满意，就越常回来。",
+"py": "Gùkè yuè mǎnyì, jiù yuè cháng huílai.",
+"en": "The more satisfied the customers are, the more often they come back."
+},
+{
+"fr": "En conclusion, il faut savoir changer avec son temps.",
+"zh": "总之，我们要学会跟着时代改变。",
+"py": "Zǒngzhī, wǒmen yào xuéhuì gēnzhe shídài gǎibiàn.",
+"en": "In short, you have to know how to change with the times.",
+"g": "savoir + động từ = biết cách làm. 学会 = học được, biết cách."
+}
+],
+"qs": [
+{
+"fr": "Depuis combien de temps la famille a-t-elle ce magasin ?",
+"zh": "他们家开店多少年了？",
+"py": "Tāmen jiā kāi diàn duōshao nián le?",
+"en": "How long has the family had the shop?",
+"o": [
+[
+"vingt ans",
+"二十年",
+"èrshí nián"
+],
+[
+"deux ans",
+"两年",
+"liǎng nián"
+],
+[
+"dix ans",
+"十年",
+"shí nián"
+],
+[
+"cinq ans",
+"五年",
+"wǔ nián"
+]
+],
+"a": 0
+},
+{
+"fr": "Qu'est-ce que le narrateur a fait ?",
+"zh": "作者做了什么？",
+"py": "Zuòzhě zuò le shénme?",
+"en": "What did the narrator do?",
+"o": [
+[
+"une page de commandes",
+"做了一个订单网页",
+"zuò le yí ge dìngdān wǎngyè"
+],
+[
+"fermer le magasin",
+"关了店",
+"guān le diàn"
+],
+[
+"baisser les prix",
+"降低了价格",
+"jiàngdī le jiàgé"
+],
+[
+"ouvrir un restaurant",
+"开了一家饭馆",
+"kāi le yì jiā fànguǎn"
+]
+],
+"a": 0
+}
+]
+}
+],
+"roadmap": [
+{
+"lv": "Sau B1",
+"t": "Bước tiếp theo",
+"note": "Bạn đã đi hết lộ trình trong lama. Để giữ và nâng trình độ:",
+"units": [
+"Đọc sách truyện phân cấp theo trình độ (graded readers) bằng tiếng Pháp và tiếng Trung",
+"Luyện nói: nhại theo audio (shadowing) mỗi ngày 10 phút",
+"Viết nhật ký ngắn 3–5 câu bằng một trong hai thứ tiếng",
+"Thi thử DELF B1 hoặc HSK cấp tương ứng để đo trình độ"
+]
+}
+]
+}

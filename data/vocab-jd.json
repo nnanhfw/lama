@@ -1,0 +1,3121 @@
+{
+"note": "Ngân hàng từ cho Đấu trí, cặp Nhật – Đức, A1–C2. Danh từ Đức kèm der/die/das.",
+"levels": {
+"A1": [
+{
+"e": "🐶",
+"de": "der Hund",
+"ja": "犬",
+"kana": "いぬ",
+"ro": "inu",
+"en": "dog"
+},
+{
+"e": "🐱",
+"de": "die Katze",
+"ja": "猫",
+"kana": "ねこ",
+"ro": "neko",
+"en": "cat"
+},
+{
+"e": "🐦",
+"de": "der Vogel",
+"ja": "鳥",
+"kana": "とり",
+"ro": "tori",
+"en": "bird"
+},
+{
+"e": "🐴",
+"de": "das Pferd",
+"ja": "馬",
+"kana": "うま",
+"ro": "uma",
+"en": "horse"
+},
+{
+"e": "🐄",
+"de": "die Kuh",
+"ja": "牛",
+"kana": "うし",
+"ro": "ushi",
+"en": "cow"
+},
+{
+"e": "🐖",
+"de": "das Schwein",
+"ja": "豚",
+"kana": "ぶた",
+"ro": "buta",
+"en": "pig"
+},
+{
+"e": "🐔",
+"de": "das Huhn",
+"ja": "鶏",
+"kana": "にわとり",
+"ro": "niwatori",
+"en": "chicken"
+},
+{
+"e": "🌳",
+"de": "der Baum",
+"ja": "木",
+"kana": "き",
+"ro": "ki",
+"en": "tree"
+},
+{
+"e": "🌸",
+"de": "die Blume",
+"ja": "花",
+"kana": "はな",
+"ro": "hana",
+"en": "flower"
+},
+{
+"e": "☀️",
+"de": "die Sonne",
+"ja": "太陽",
+"kana": "たいよう",
+"ro": "taiyō",
+"en": "sun"
+},
+{
+"e": "🌙",
+"de": "der Mond",
+"ja": "月",
+"kana": "つき",
+"ro": "tsuki",
+"en": "moon"
+},
+{
+"e": "⭐",
+"de": "der Stern",
+"ja": "星",
+"kana": "ほし",
+"ro": "hoshi",
+"en": "star"
+},
+{
+"e": "🌧️",
+"de": "der Regen",
+"ja": "雨",
+"kana": "あめ",
+"ro": "ame",
+"en": "rain"
+},
+{
+"e": "❄️",
+"de": "der Schnee",
+"ja": "雪",
+"kana": "ゆき",
+"ro": "yuki",
+"en": "snow"
+},
+{
+"e": "💨",
+"de": "der Wind",
+"ja": "風",
+"kana": "かぜ",
+"ro": "kaze",
+"en": "wind"
+},
+{
+"e": "⛰️",
+"de": "der Berg",
+"ja": "山",
+"kana": "やま",
+"ro": "yama",
+"en": "mountain"
+},
+{
+"e": "🌊",
+"de": "das Meer",
+"ja": "海",
+"kana": "うみ",
+"ro": "umi",
+"en": "sea"
+},
+{
+"e": "🏞️",
+"de": "der Fluss",
+"ja": "川",
+"kana": "かわ",
+"ro": "kawa",
+"en": "river"
+},
+{
+"e": "🔴",
+"de": "rot",
+"ja": "赤い",
+"kana": "あかい",
+"ro": "akai",
+"en": "red"
+},
+{
+"e": "🔵",
+"de": "blau",
+"ja": "青い",
+"kana": "あおい",
+"ro": "aoi",
+"en": "blue"
+},
+{
+"e": "🟢",
+"de": "grün",
+"ja": "緑",
+"kana": "みどり",
+"ro": "midori",
+"en": "green"
+},
+{
+"e": "🟡",
+"de": "gelb",
+"ja": "黄色い",
+"kana": "きいろい",
+"ro": "kiiroi",
+"en": "yellow"
+},
+{
+"e": "⚫",
+"de": "schwarz",
+"ja": "黒い",
+"kana": "くろい",
+"ro": "kuroi",
+"en": "black"
+},
+{
+"e": "⚪",
+"de": "weiß",
+"ja": "白い",
+"kana": "しろい",
+"ro": "shiroi",
+"en": "white"
+},
+{
+"e": "👁️",
+"de": "das Auge",
+"ja": "目",
+"kana": "め",
+"ro": "me",
+"en": "eye"
+},
+{
+"e": "👂",
+"de": "das Ohr",
+"ja": "耳",
+"kana": "みみ",
+"ro": "mimi",
+"en": "ear"
+},
+{
+"e": "👃",
+"de": "die Nase",
+"ja": "鼻",
+"kana": "はな",
+"ro": "hana",
+"en": "nose"
+},
+{
+"e": "👄",
+"de": "der Mund",
+"ja": "口",
+"kana": "くち",
+"ro": "kuchi",
+"en": "mouth"
+},
+{
+"e": "✋",
+"de": "die Hand",
+"ja": "手",
+"kana": "て",
+"ro": "te",
+"en": "hand"
+},
+{
+"e": "🦶",
+"de": "der Fuß",
+"ja": "足",
+"kana": "あし",
+"ro": "ashi",
+"en": "foot"
+},
+{
+"e": "🙆",
+"de": "der Kopf",
+"ja": "頭",
+"kana": "あたま",
+"ro": "atama",
+"en": "head"
+},
+{
+"e": "📕",
+"de": "das Buch",
+"ja": "本",
+"kana": "ほん",
+"ro": "hon",
+"en": "book"
+},
+{
+"e": "🖊️",
+"de": "der Stift",
+"ja": "ペン",
+"kana": "",
+"ro": "pen",
+"en": "pen"
+},
+{
+"e": "🪑",
+"de": "der Stuhl",
+"ja": "椅子",
+"kana": "いす",
+"ro": "isu",
+"en": "chair"
+},
+{
+"e": "🍽️",
+"de": "der Tisch",
+"ja": "テーブル",
+"kana": "",
+"ro": "tēburu",
+"en": "table"
+},
+{
+"e": "🚪",
+"de": "die Tür",
+"ja": "ドア",
+"kana": "",
+"ro": "doa",
+"en": "door"
+},
+{
+"e": "🪟",
+"de": "das Fenster",
+"ja": "窓",
+"kana": "まど",
+"ro": "mado",
+"en": "window"
+},
+{
+"e": "🛏️",
+"de": "das Bett",
+"ja": "ベッド",
+"kana": "",
+"ro": "beddo",
+"en": "bed"
+},
+{
+"e": "📱",
+"de": "das Handy",
+"ja": "携帯",
+"kana": "けいたい",
+"ro": "keitai",
+"en": "mobile phone"
+},
+{
+"e": "💻",
+"de": "der Computer",
+"ja": "パソコン",
+"kana": "",
+"ro": "pasokon",
+"en": "computer"
+},
+{
+"e": "👜",
+"de": "die Tasche",
+"ja": "かばん",
+"kana": "",
+"ro": "kaban",
+"en": "bag"
+},
+{
+"e": "🍌",
+"de": "die Banane",
+"ja": "バナナ",
+"kana": "",
+"ro": "banana",
+"en": "banana"
+},
+{
+"e": "🍊",
+"de": "die Orange",
+"ja": "オレンジ",
+"kana": "",
+"ro": "orenji",
+"en": "orange"
+},
+{
+"e": "🍉",
+"de": "die Wassermelone",
+"ja": "スイカ",
+"kana": "",
+"ro": "suika",
+"en": "watermelon"
+},
+{
+"e": "🥕",
+"de": "die Karotte",
+"ja": "にんじん",
+"kana": "",
+"ro": "ninjin",
+"en": "carrot"
+},
+{
+"e": "🍅",
+"de": "die Tomate",
+"ja": "トマト",
+"kana": "",
+"ro": "tomato",
+"en": "tomato"
+},
+{
+"e": "🥬",
+"de": "das Gemüse",
+"ja": "野菜",
+"kana": "やさい",
+"ro": "yasai",
+"en": "vegetables"
+},
+{
+"e": "🍲",
+"de": "die Suppe",
+"ja": "スープ",
+"kana": "",
+"ro": "sūpu",
+"en": "soup"
+},
+{
+"e": "🧂",
+"de": "das Salz",
+"ja": "塩",
+"kana": "しお",
+"ro": "shio",
+"en": "salt"
+},
+{
+"e": "🍬",
+"de": "der Zucker",
+"ja": "砂糖",
+"kana": "さとう",
+"ro": "satō",
+"en": "sugar"
+},
+{
+"e": "🍺",
+"de": "das Bier",
+"ja": "ビール",
+"kana": "",
+"ro": "bīru",
+"en": "beer"
+},
+{
+"e": "🍷",
+"de": "der Wein",
+"ja": "ワイン",
+"kana": "",
+"ro": "wain",
+"en": "wine"
+},
+{
+"e": "🏃",
+"de": "laufen",
+"ja": "走る",
+"kana": "はしる",
+"ro": "hashiru",
+"en": "to run"
+},
+{
+"e": "🏊",
+"de": "schwimmen",
+"ja": "泳ぐ",
+"kana": "およぐ",
+"ro": "oyogu",
+"en": "to swim"
+},
+{
+"e": "✍️",
+"de": "schreiben",
+"ja": "書く",
+"kana": "かく",
+"ro": "kaku",
+"en": "to write"
+},
+{
+"e": "🎤",
+"de": "singen",
+"ja": "歌う",
+"kana": "うたう",
+"ro": "utau",
+"en": "to sing"
+},
+{
+"e": "💃",
+"de": "tanzen",
+"ja": "踊る",
+"kana": "おどる",
+"ro": "odoru",
+"en": "to dance"
+},
+{
+"e": "🍳",
+"de": "kochen",
+"ja": "料理する",
+"kana": "りょうりする",
+"ro": "ryōri suru",
+"en": "to cook"
+},
+{
+"e": "🧘",
+"de": "sich setzen",
+"ja": "座る",
+"kana": "すわる",
+"ro": "suwaru",
+"en": "to sit down"
+},
+{
+"e": "📂",
+"de": "öffnen",
+"ja": "開ける",
+"kana": "あける",
+"ro": "akeru",
+"en": "to open"
+},
+{
+"e": "🔒",
+"de": "schließen",
+"ja": "閉める",
+"kana": "しめる",
+"ro": "shimeru",
+"en": "to close"
+},
+{
+"e": "🎁",
+"de": "geben",
+"ja": "あげる",
+"kana": "",
+"ro": "ageru",
+"en": "to give"
+},
+{
+"e": "💖",
+"de": "mögen",
+"ja": "好き",
+"kana": "すき",
+"ro": "suki",
+"en": "to like"
+},
+{
+"e": "😊",
+"de": "froh",
+"ja": "うれしい",
+"kana": "",
+"ro": "ureshii",
+"en": "happy"
+},
+{
+"e": "😢",
+"de": "traurig",
+"ja": "悲しい",
+"kana": "かなしい",
+"ro": "kanashii",
+"en": "sad"
+},
+{
+"e": "😫",
+"de": "müde",
+"ja": "疲れた",
+"kana": "つかれた",
+"ro": "tsukareta",
+"en": "tired"
+},
+{
+"e": "🆕",
+"de": "neu",
+"ja": "新しい",
+"kana": "あたらしい",
+"ro": "atarashii",
+"en": "new"
+},
+{
+"e": "🏚️",
+"de": "alt",
+"ja": "古い",
+"kana": "ふるい",
+"ro": "furui",
+"en": "old"
+},
+{
+"e": "✨",
+"de": "schön",
+"ja": "きれい",
+"kana": "",
+"ro": "kirei",
+"en": "beautiful"
+},
+{
+"e": "➕",
+"de": "viel",
+"ja": "たくさん",
+"kana": "",
+"ro": "takusan",
+"en": "a lot"
+},
+{
+"e": "➖",
+"de": "wenig",
+"ja": "少し",
+"kana": "すこし",
+"ro": "sukoshi",
+"en": "a little"
+}
+],
+"A2": [
+{
+"e": "✈️",
+"de": "das Flugzeug",
+"ja": "飛行機",
+"kana": "ひこうき",
+"ro": "hikōki",
+"en": "plane"
+},
+{
+"e": "🚲",
+"de": "das Fahrrad",
+"ja": "自転車",
+"kana": "じてんしゃ",
+"ro": "jitensha",
+"en": "bicycle"
+},
+{
+"e": "🛣️",
+"de": "die Straße",
+"ja": "道",
+"kana": "みち",
+"ro": "michi",
+"en": "street, road"
+},
+{
+"e": "🏙️",
+"de": "die Stadt",
+"ja": "町",
+"kana": "まち",
+"ro": "machi",
+"en": "town"
+},
+{
+"e": "🏡",
+"de": "das Dorf",
+"ja": "村",
+"kana": "むら",
+"ro": "mura",
+"en": "village"
+},
+{
+"e": "🏦",
+"de": "die Bank",
+"ja": "銀行",
+"kana": "ぎんこう",
+"ro": "ginkō",
+"en": "bank"
+},
+{
+"e": "📮",
+"de": "die Post",
+"ja": "郵便局",
+"kana": "ゆうびんきょく",
+"ro": "yūbinkyoku",
+"en": "post office"
+},
+{
+"e": "📚",
+"de": "die Bibliothek",
+"ja": "図書館",
+"kana": "としょかん",
+"ro": "toshokan",
+"en": "library"
+},
+{
+"e": "🏟️",
+"de": "das Stadion",
+"ja": "スタジアム",
+"kana": "",
+"ro": "sutajiamu",
+"en": "stadium"
+},
+{
+"e": "🍝",
+"de": "das Restaurant",
+"ja": "レストラン",
+"kana": "",
+"ro": "resutoran",
+"en": "restaurant"
+},
+{
+"e": "🛒",
+"de": "der Supermarkt",
+"ja": "スーパー",
+"kana": "",
+"ro": "sūpā",
+"en": "supermarket"
+},
+{
+"e": "👨‍🏫",
+"de": "der Lehrer",
+"ja": "先生",
+"kana": "せんせい",
+"ro": "sensei",
+"en": "teacher"
+},
+{
+"e": "👮",
+"de": "der Polizist",
+"ja": "警察官",
+"kana": "けいさつかん",
+"ro": "keisatsukan",
+"en": "police officer"
+},
+{
+"e": "👨‍🌾",
+"de": "der Bauer",
+"ja": "農家",
+"kana": "のうか",
+"ro": "nōka",
+"en": "farmer"
+},
+{
+"e": "🏢",
+"de": "das Büro",
+"ja": "事務所",
+"kana": "じむしょ",
+"ro": "jimusho",
+"en": "office"
+},
+{
+"e": "🗓️",
+"de": "die Woche",
+"ja": "週",
+"kana": "しゅう",
+"ro": "shū",
+"en": "week"
+},
+{
+"e": "📅",
+"de": "der Monat",
+"ja": "一か月",
+"kana": "いっかげつ",
+"ro": "ikkagetsu",
+"en": "(one) month"
+},
+{
+"e": "🎆",
+"de": "das Jahr",
+"ja": "年",
+"kana": "とし",
+"ro": "toshi",
+"en": "year"
+},
+{
+"e": "🌷",
+"de": "der Frühling",
+"ja": "春",
+"kana": "はる",
+"ro": "haru",
+"en": "spring"
+},
+{
+"e": "🏖️",
+"de": "der Sommer",
+"ja": "夏",
+"kana": "なつ",
+"ro": "natsu",
+"en": "summer"
+},
+{
+"e": "🍂",
+"de": "der Herbst",
+"ja": "秋",
+"kana": "あき",
+"ro": "aki",
+"en": "autumn"
+},
+{
+"e": "⛄",
+"de": "der Winter",
+"ja": "冬",
+"kana": "ふゆ",
+"ro": "fuyu",
+"en": "winter"
+},
+{
+"e": "🎂",
+"de": "der Geburtstag",
+"ja": "誕生日",
+"kana": "たんじょうび",
+"ro": "tanjōbi",
+"en": "birthday"
+},
+{
+"e": "🎉",
+"de": "das Fest",
+"ja": "祭り",
+"kana": "まつり",
+"ro": "matsuri",
+"en": "festival"
+},
+{
+"e": "🌤️",
+"de": "das Wetter",
+"ja": "天気",
+"kana": "てんき",
+"ro": "tenki",
+"en": "weather"
+},
+{
+"e": "🧳",
+"de": "die Reise",
+"ja": "旅行",
+"kana": "りょこう",
+"ro": "ryokō",
+"en": "trip"
+},
+{
+"e": "🎫",
+"de": "die Fahrkarte",
+"ja": "切符",
+"kana": "きっぷ",
+"ro": "kippu",
+"en": "ticket"
+},
+{
+"e": "🗺️",
+"de": "die Landkarte",
+"ja": "地図",
+"kana": "ちず",
+"ro": "chizu",
+"en": "map"
+},
+{
+"e": "📷",
+"de": "das Foto",
+"ja": "写真",
+"kana": "しゃしん",
+"ro": "shashin",
+"en": "photo"
+},
+{
+"e": "🎬",
+"de": "der Film",
+"ja": "映画",
+"kana": "えいが",
+"ro": "eiga",
+"en": "film"
+},
+{
+"e": "🎵",
+"de": "die Musik",
+"ja": "音楽",
+"kana": "おんがく",
+"ro": "ongaku",
+"en": "music"
+},
+{
+"e": "⚽",
+"de": "der Fußball",
+"ja": "サッカー",
+"kana": "",
+"ro": "sakkā",
+"en": "football"
+},
+{
+"e": "🏘️",
+"de": "der Nachbar",
+"ja": "隣の人",
+"kana": "となりの ひと",
+"ro": "tonari no hito",
+"en": "neighbour"
+},
+{
+"e": "🤵",
+"de": "der Ehemann",
+"ja": "夫",
+"kana": "おっと",
+"ro": "otto",
+"en": "husband"
+},
+{
+"e": "👰",
+"de": "die Ehefrau",
+"ja": "妻",
+"kana": "つま",
+"ro": "tsuma",
+"en": "wife"
+},
+{
+"e": "🥐",
+"de": "das Frühstück",
+"ja": "朝ご飯",
+"kana": "あさごはん",
+"ro": "asagohan",
+"en": "breakfast"
+},
+{
+"e": "🍱",
+"de": "das Mittagessen",
+"ja": "昼ご飯",
+"kana": "ひるごはん",
+"ro": "hirugohan",
+"en": "lunch"
+},
+{
+"e": "🍛",
+"de": "das Abendessen",
+"ja": "晩ご飯",
+"kana": "ばんごはん",
+"ro": "bangohan",
+"en": "dinner"
+},
+{
+"e": "🔑",
+"de": "der Schlüssel",
+"ja": "鍵",
+"kana": "かぎ",
+"ro": "kagi",
+"en": "key"
+},
+{
+"e": "⌚",
+"de": "die Uhr",
+"ja": "時計",
+"kana": "とけい",
+"ro": "tokei",
+"en": "watch, clock"
+},
+{
+"e": "🧥",
+"de": "der Mantel",
+"ja": "コート",
+"kana": "",
+"ro": "kōto",
+"en": "coat"
+},
+{
+"e": "☂️",
+"de": "der Regenschirm",
+"ja": "傘",
+"kana": "かさ",
+"ro": "kasa",
+"en": "umbrella"
+},
+{
+"e": "📧",
+"de": "die E-Mail",
+"ja": "メール",
+"kana": "",
+"ro": "mēru",
+"en": "email"
+},
+{
+"e": "🤔",
+"de": "denken",
+"ja": "考える",
+"kana": "かんがえる",
+"ro": "kangaeru",
+"en": "to think"
+},
+{
+"e": "💡",
+"de": "wissen",
+"ja": "知る",
+"kana": "しる",
+"ro": "shiru",
+"en": "to know"
+},
+{
+"e": "🤝",
+"de": "helfen",
+"ja": "手伝う",
+"kana": "てつだう",
+"ro": "tetsudau",
+"en": "to help"
+},
+{
+"e": "⏳",
+"de": "warten",
+"ja": "待つ",
+"kana": "まつ",
+"ro": "matsu",
+"en": "to wait"
+},
+{
+"e": "🔍",
+"de": "suchen",
+"ja": "探す",
+"kana": "さがす",
+"ro": "sagasu",
+"en": "to look for"
+},
+{
+"e": "💰",
+"de": "verkaufen",
+"ja": "売る",
+"kana": "うる",
+"ro": "uru",
+"en": "to sell"
+},
+{
+"e": "🧽",
+"de": "putzen",
+"ja": "掃除する",
+"kana": "そうじする",
+"ro": "sōji suru",
+"en": "to clean"
+},
+{
+"e": "⏰",
+"de": "aufwachen",
+"ja": "起きる",
+"kana": "おきる",
+"ro": "okiru",
+"en": "to wake up"
+},
+{
+"e": "🚿",
+"de": "duschen",
+"ja": "シャワーを 浴びる",
+"kana": "シャワーを あびる",
+"ro": "shawā o abiru",
+"en": "to take a shower"
+},
+{
+"e": "▶️",
+"de": "anfangen",
+"ja": "始める",
+"kana": "はじめる",
+"ro": "hajimeru",
+"en": "to begin"
+},
+{
+"e": "⏹️",
+"de": "enden",
+"ja": "終わる",
+"kana": "おわる",
+"ro": "owaru",
+"en": "to end"
+},
+{
+"e": "📖",
+"de": "lernen",
+"ja": "習う",
+"kana": "ならう",
+"ro": "narau",
+"en": "to learn"
+},
+{
+"e": "📝",
+"de": "die Prüfung",
+"ja": "試験",
+"kana": "しけん",
+"ro": "shiken",
+"en": "exam"
+},
+{
+"e": "👌",
+"de": "leicht",
+"ja": "簡単",
+"kana": "かんたん",
+"ro": "kantan",
+"en": "easy"
+},
+{
+"e": "😓",
+"de": "schwierig",
+"ja": "難しい",
+"kana": "むずかしい",
+"ro": "muzukashii",
+"en": "difficult"
+},
+{
+"e": "🔊",
+"de": "laut",
+"ja": "うるさい",
+"kana": "",
+"ro": "urusai",
+"en": "noisy"
+},
+{
+"e": "🤫",
+"de": "ruhig",
+"ja": "静か",
+"kana": "しずか",
+"ro": "shizuka",
+"en": "quiet"
+},
+{
+"e": "🧼",
+"de": "sauber",
+"ja": "清潔",
+"kana": "せいけつ",
+"ro": "seiketsu",
+"en": "clean"
+},
+{
+"e": "🦠",
+"de": "schmutzig",
+"ja": "汚い",
+"kana": "きたない",
+"ro": "kitanai",
+"en": "dirty"
+},
+{
+"e": "⚡",
+"de": "schnell",
+"ja": "速い",
+"kana": "はやい",
+"ro": "hayai",
+"en": "fast"
+},
+{
+"e": "🐢",
+"de": "langsam",
+"ja": "遅い",
+"kana": "おそい",
+"ro": "osoi",
+"en": "slow"
+},
+{
+"e": "📏",
+"de": "lang",
+"ja": "長い",
+"kana": "ながい",
+"ro": "nagai",
+"en": "long"
+},
+{
+"e": "✂️",
+"de": "kurz",
+"ja": "短い",
+"kana": "みじかい",
+"ro": "mijikai",
+"en": "short"
+},
+{
+"e": "💪",
+"de": "stark",
+"ja": "強い",
+"kana": "つよい",
+"ro": "tsuyoi",
+"en": "strong"
+},
+{
+"e": "🥱",
+"de": "langweilig",
+"ja": "つまらない",
+"kana": "",
+"ro": "tsumaranai",
+"en": "boring"
+},
+{
+"e": "🤩",
+"de": "interessant",
+"ja": "面白い",
+"kana": "おもしろい",
+"ro": "omoshiroi",
+"en": "interesting"
+}
+],
+"B1": [
+{
+"e": "🌍",
+"de": "die Umwelt",
+"ja": "環境",
+"kana": "かんきょう",
+"ro": "kankyō",
+"en": "environment"
+},
+{
+"e": "📰",
+"de": "die Zeitung",
+"ja": "新聞",
+"kana": "しんぶん",
+"ro": "shinbun",
+"en": "newspaper"
+},
+{
+"e": "📺",
+"de": "die Sendung",
+"ja": "番組",
+"kana": "ばんぐみ",
+"ro": "bangumi",
+"en": "(TV) programme"
+},
+{
+"e": "💡",
+"de": "die Idee",
+"ja": "アイデア",
+"kana": "",
+"ro": "aidea",
+"en": "idea"
+},
+{
+"e": "❓",
+"de": "die Frage",
+"ja": "質問",
+"kana": "しつもん",
+"ro": "shitsumon",
+"en": "question"
+},
+{
+"e": "💬",
+"de": "die Antwort",
+"ja": "答え",
+"kana": "こたえ",
+"ro": "kotae",
+"en": "answer"
+},
+{
+"e": "🎯",
+"de": "das Ziel",
+"ja": "目標",
+"kana": "もくひょう",
+"ro": "mokuhyō",
+"en": "goal"
+},
+{
+"e": "📈",
+"de": "die Entwicklung",
+"ja": "発展",
+"kana": "はってん",
+"ro": "hatten",
+"en": "development"
+},
+{
+"e": "🏭",
+"de": "die Fabrik",
+"ja": "工場",
+"kana": "こうじょう",
+"ro": "kōjō",
+"en": "factory"
+},
+{
+"e": "🏢",
+"de": "die Firma",
+"ja": "会社",
+"kana": "かいしゃ",
+"ro": "kaisha",
+"en": "company"
+},
+{
+"e": "💵",
+"de": "das Gehalt",
+"ja": "給料",
+"kana": "きゅうりょう",
+"ro": "kyūryō",
+"en": "salary"
+},
+{
+"e": "🏷️",
+"de": "der Preis",
+"ja": "値段",
+"kana": "ねだん",
+"ro": "nedan",
+"en": "price"
+},
+{
+"e": "💹",
+"de": "die Wirtschaft",
+"ja": "経済",
+"kana": "けいざい",
+"ro": "keizai",
+"en": "economy"
+},
+{
+"e": "👥",
+"de": "die Gesellschaft",
+"ja": "社会",
+"kana": "しゃかい",
+"ro": "shakai",
+"en": "society"
+},
+{
+"e": "🎭",
+"de": "die Kultur",
+"ja": "文化",
+"kana": "ぶんか",
+"ro": "bunka",
+"en": "culture"
+},
+{
+"e": "📜",
+"de": "die Geschichte",
+"ja": "歴史",
+"kana": "れきし",
+"ro": "rekishi",
+"en": "history"
+},
+{
+"e": "🔬",
+"de": "die Wissenschaft",
+"ja": "科学",
+"kana": "かがく",
+"ro": "kagaku",
+"en": "science"
+},
+{
+"e": "⚙️",
+"de": "die Technik",
+"ja": "技術",
+"kana": "ぎじゅつ",
+"ro": "gijutsu",
+"en": "technology"
+},
+{
+"e": "⚖️",
+"de": "das Gesetz",
+"ja": "法律",
+"kana": "ほうりつ",
+"ro": "hōritsu",
+"en": "law"
+},
+{
+"e": "🩺",
+"de": "die Gesundheit",
+"ja": "健康",
+"kana": "けんこう",
+"ro": "kenkō",
+"en": "health"
+},
+{
+"e": "🚜",
+"de": "die Landwirtschaft",
+"ja": "農業",
+"kana": "のうぎょう",
+"ro": "nōgyō",
+"en": "agriculture"
+},
+{
+"e": "🥫",
+"de": "das Lebensmittel",
+"ja": "食品",
+"kana": "しょくひん",
+"ro": "shokuhin",
+"en": "food product"
+},
+{
+"e": "📦",
+"de": "die Ware",
+"ja": "商品",
+"kana": "しょうひん",
+"ro": "shōhin",
+"en": "goods"
+},
+{
+"e": "✅",
+"de": "die Lösung",
+"ja": "解決",
+"kana": "かいけつ",
+"ro": "kaiketsu",
+"en": "solution"
+},
+{
+"e": "⚠️",
+"de": "das Risiko",
+"ja": "リスク",
+"kana": "",
+"ro": "risuku",
+"en": "risk"
+},
+{
+"e": "🧠",
+"de": "die Erfahrung",
+"ja": "経験",
+"kana": "けいけん",
+"ro": "keiken",
+"en": "experience"
+},
+{
+"e": "🔀",
+"de": "die Auswahl",
+"ja": "選択",
+"kana": "せんたく",
+"ro": "sentaku",
+"en": "choice"
+},
+{
+"e": "👍",
+"de": "der Vorteil",
+"ja": "長所",
+"kana": "ちょうしょ",
+"ro": "chōsho",
+"en": "advantage"
+},
+{
+"e": "👎",
+"de": "der Nachteil",
+"ja": "短所",
+"kana": "たんしょ",
+"ro": "tansho",
+"en": "disadvantage"
+},
+{
+"e": "🤷",
+"de": "der Grund",
+"ja": "理由",
+"kana": "りゆう",
+"ro": "riyū",
+"en": "reason"
+},
+{
+"e": "📊",
+"de": "das Ergebnis",
+"ja": "結果",
+"kana": "けっか",
+"ro": "kekka",
+"en": "result"
+},
+{
+"e": "📋",
+"de": "die Bedingung",
+"ja": "条件",
+"kana": "じょうけん",
+"ro": "jōken",
+"en": "condition"
+},
+{
+"e": "🗂️",
+"de": "das Projekt",
+"ja": "プロジェクト",
+"kana": "",
+"ro": "purojekuto",
+"en": "project"
+},
+{
+"e": "🧭",
+"de": "die Verantwortung",
+"ja": "責任",
+"kana": "せきにん",
+"ro": "sekinin",
+"en": "responsibility"
+},
+{
+"e": "🗣️",
+"de": "die Meinung",
+"ja": "意見",
+"kana": "いけん",
+"ro": "iken",
+"en": "opinion"
+},
+{
+"e": "🔄",
+"de": "ändern",
+"ja": "変える",
+"kana": "かえる",
+"ro": "kaeru",
+"en": "to change"
+},
+{
+"e": "🧑‍🏫",
+"de": "erklären",
+"ja": "説明する",
+"kana": "せつめいする",
+"ro": "setsumei suru",
+"en": "to explain"
+},
+{
+"e": "🙆",
+"de": "akzeptieren",
+"ja": "受け入れる",
+"kana": "うけいれる",
+"ro": "ukeireru",
+"en": "to accept"
+},
+{
+"e": "🙅",
+"de": "ablehnen",
+"ja": "断る",
+"kana": "ことわる",
+"ro": "kotowaru",
+"en": "to refuse"
+},
+{
+"e": "🧩",
+"de": "lösen",
+"ja": "解決する",
+"kana": "かいけつする",
+"ro": "kaiketsu suru",
+"en": "to solve"
+},
+{
+"e": "🗓️",
+"de": "planen",
+"ja": "計画する",
+"kana": "けいかくする",
+"ro": "keikaku suru",
+"en": "to plan"
+},
+{
+"e": "✔️",
+"de": "entscheiden",
+"ja": "決める",
+"kana": "きめる",
+"ro": "kimeru",
+"en": "to decide"
+},
+{
+"e": "⬆️",
+"de": "steigen",
+"ja": "増える",
+"kana": "ふえる",
+"ro": "fueru",
+"en": "to increase"
+},
+{
+"e": "⬇️",
+"de": "sinken",
+"ja": "減る",
+"kana": "へる",
+"ro": "heru",
+"en": "to decrease"
+},
+{
+"e": "🏆",
+"de": "Erfolg haben",
+"ja": "成功する",
+"kana": "せいこうする",
+"ro": "seikō suru",
+"en": "to succeed"
+},
+{
+"e": "🫥",
+"de": "vergessen",
+"ja": "忘れる",
+"kana": "わすれる",
+"ro": "wasureru",
+"en": "to forget"
+},
+{
+"e": "💭",
+"de": "sich erinnern",
+"ja": "思い出す",
+"kana": "おもいだす",
+"ro": "omoidasu",
+"en": "to remember"
+},
+{
+"e": "🙏",
+"de": "sich bedanken",
+"ja": "お礼を 言う",
+"kana": "おれいを いう",
+"ro": "orei o iu",
+"en": "to thank"
+},
+{
+"e": "💬",
+"de": "diskutieren",
+"ja": "話し合う",
+"kana": "はなしあう",
+"ro": "hanashiau",
+"en": "to discuss"
+},
+{
+"e": "⚖️",
+"de": "vergleichen",
+"ja": "比べる",
+"kana": "くらべる",
+"ro": "kuraberu",
+"en": "to compare"
+},
+{
+"e": "🧪",
+"de": "versuchen",
+"ja": "試す",
+"kana": "ためす",
+"ro": "tamesu",
+"en": "to try"
+},
+{
+"e": "🛡️",
+"de": "schützen",
+"ja": "守る",
+"kana": "まもる",
+"ro": "mamoru",
+"en": "to protect"
+},
+{
+"e": "👀",
+"de": "aufpassen",
+"ja": "気を つける",
+"kana": "きを つける",
+"ro": "ki o tsukeru",
+"en": "to be careful"
+},
+{
+"e": "😟",
+"de": "besorgt",
+"ja": "心配",
+"kana": "しんぱい",
+"ro": "shinpai",
+"en": "worried"
+},
+{
+"e": "😌",
+"de": "zufrieden",
+"ja": "満足",
+"kana": "まんぞく",
+"ro": "manzoku",
+"en": "satisfied"
+},
+{
+"e": "😲",
+"de": "überrascht",
+"ja": "びっくりした",
+"kana": "",
+"ro": "bikkuri shita",
+"en": "surprised"
+},
+{
+"e": "🧘",
+"de": "geduldig",
+"ja": "我慢強い",
+"kana": "がまんづよい",
+"ro": "gamanzuyoi",
+"en": "patient"
+},
+{
+"e": "❗",
+"de": "wichtig",
+"ja": "大切",
+"kana": "たいせつ",
+"ro": "taisetsu",
+"en": "important"
+},
+{
+"e": "📌",
+"de": "notwendig",
+"ja": "必要",
+"kana": "ひつよう",
+"ro": "hitsuyō",
+"en": "necessary"
+},
+{
+"e": "🌟",
+"de": "berühmt",
+"ja": "有名",
+"kana": "ゆうめい",
+"ro": "yūmei",
+"en": "famous"
+},
+{
+"e": "🔓",
+"de": "möglich",
+"ja": "可能",
+"kana": "かのう",
+"ro": "kanō",
+"en": "possible"
+},
+{
+"e": "🦺",
+"de": "sicher",
+"ja": "安全",
+"kana": "あんぜん",
+"ro": "anzen",
+"en": "safe"
+},
+{
+"e": "☠️",
+"de": "gefährlich",
+"ja": "危ない",
+"kana": "あぶない",
+"ro": "abunai",
+"en": "dangerous"
+},
+{
+"e": "🏯",
+"de": "traditionell",
+"ja": "伝統的",
+"kana": "でんとうてき",
+"ro": "dentōteki",
+"en": "traditional"
+},
+{
+"e": "🆓",
+"de": "kostenlos",
+"ja": "無料",
+"kana": "むりょう",
+"ro": "muryō",
+"en": "free (of charge)"
+}
+],
+"B2": [
+{
+"e": "🗣️",
+"de": "die Verhandlung",
+"ja": "交渉",
+"kana": "こうしょう",
+"ro": "kōshō",
+"en": "negotiation"
+},
+{
+"e": "📑",
+"de": "der Vertrag",
+"ja": "契約",
+"kana": "けいやく",
+"ro": "keiyaku",
+"en": "contract"
+},
+{
+"e": "💼",
+"de": "die Investition",
+"ja": "投資",
+"kana": "とうし",
+"ro": "tōshi",
+"en": "investment"
+},
+{
+"e": "🥊",
+"de": "die Konkurrenz",
+"ja": "競争",
+"kana": "きょうそう",
+"ro": "kyōsō",
+"en": "competition"
+},
+{
+"e": "📢",
+"de": "die Werbung",
+"ja": "広告",
+"kana": "こうこく",
+"ro": "kōkoku",
+"en": "advertising"
+},
+{
+"e": "💰",
+"de": "das Budget",
+"ja": "予算",
+"kana": "よさん",
+"ro": "yosan",
+"en": "budget"
+},
+{
+"e": "🌱",
+"de": "das Wachstum",
+"ja": "成長",
+"kana": "せいちょう",
+"ro": "seichō",
+"en": "growth"
+},
+{
+"e": "🌡️",
+"de": "die Erderwärmung",
+"ja": "地球温暖化",
+"kana": "ちきゅうおんだんか",
+"ro": "chikyū ondanka",
+"en": "global warming"
+},
+{
+"e": "♻️",
+"de": "das Recycling",
+"ja": "リサイクル",
+"kana": "",
+"ro": "risaikuru",
+"en": "recycling"
+},
+{
+"e": "⚡",
+"de": "die Energie",
+"ja": "エネルギー",
+"kana": "",
+"ro": "enerugī",
+"en": "energy"
+},
+{
+"e": "🏭",
+"de": "die Umweltverschmutzung",
+"ja": "汚染",
+"kana": "おせん",
+"ro": "osen",
+"en": "pollution"
+},
+{
+"e": "🔬",
+"de": "die Forschung",
+"ja": "研究",
+"kana": "けんきゅう",
+"ro": "kenkyū",
+"en": "research"
+},
+{
+"e": "💎",
+"de": "die Entdeckung",
+"ja": "発見",
+"kana": "はっけん",
+"ro": "hakken",
+"en": "discovery"
+},
+{
+"e": "🤖",
+"de": "die künstliche Intelligenz",
+"ja": "人工知能",
+"kana": "じんこうちのう",
+"ro": "jinkō chinō",
+"en": "artificial intelligence"
+},
+{
+"e": "🔐",
+"de": "die Privatsphäre",
+"ja": "プライバシー",
+"kana": "",
+"ro": "puraibashī",
+"en": "privacy"
+},
+{
+"e": "📡",
+"de": "die Medien",
+"ja": "メディア",
+"kana": "",
+"ro": "media",
+"en": "the media"
+},
+{
+"e": "ℹ️",
+"de": "die Information",
+"ja": "情報",
+"kana": "じょうほう",
+"ro": "jōhō",
+"en": "information"
+},
+{
+"e": "⚖️",
+"de": "die Gerechtigkeit",
+"ja": "正義",
+"kana": "せいぎ",
+"ro": "seigi",
+"en": "justice"
+},
+{
+"e": "🗳️",
+"de": "die Wahlen",
+"ja": "選挙",
+"kana": "せんきょ",
+"ro": "senkyo",
+"en": "elections"
+},
+{
+"e": "🌐",
+"de": "die Globalisierung",
+"ja": "グローバル化",
+"kana": "グローバルか",
+"ro": "gurōbaru-ka",
+"en": "globalisation"
+},
+{
+"e": "🎓",
+"de": "die Hochschulbildung",
+"ja": "高等教育",
+"kana": "こうとうきょういく",
+"ro": "kōtō kyōiku",
+"en": "higher education"
+},
+{
+"e": "🔎",
+"de": "die Untersuchung",
+"ja": "調査",
+"kana": "ちょうさ",
+"ro": "chōsa",
+"en": "investigation, survey"
+},
+{
+"e": "🥇",
+"de": "die Priorität",
+"ja": "優先",
+"kana": "ゆうせん",
+"ro": "yūsen",
+"en": "priority"
+},
+{
+"e": "🚧",
+"de": "das Hindernis",
+"ja": "障害",
+"kana": "しょうがい",
+"ro": "shōgai",
+"en": "obstacle"
+},
+{
+"e": "🔥",
+"de": "die Krise",
+"ja": "危機",
+"kana": "きき",
+"ro": "kiki",
+"en": "crisis"
+},
+{
+"e": "🤹",
+"de": "das Gleichgewicht",
+"ja": "バランス",
+"kana": "",
+"ro": "baransu",
+"en": "balance"
+},
+{
+"e": "🤝",
+"de": "die Beziehung",
+"ja": "関係",
+"kana": "かんけい",
+"ro": "kankei",
+"en": "relationship"
+},
+{
+"e": "🫱",
+"de": "das Vertrauen",
+"ja": "信頼",
+"kana": "しんらい",
+"ro": "shinrai",
+"en": "trust"
+},
+{
+"e": "♟️",
+"de": "die Strategie",
+"ja": "戦略",
+"kana": "せんりゃく",
+"ro": "senryaku",
+"en": "strategy"
+},
+{
+"e": "💭",
+"de": "die Hypothese",
+"ja": "仮説",
+"kana": "かせつ",
+"ro": "kasetsu",
+"en": "hypothesis"
+},
+{
+"e": "🛠️",
+"de": "die Methode",
+"ja": "方法",
+"kana": "ほうほう",
+"ro": "hōhō",
+"en": "method"
+},
+{
+"e": "📊",
+"de": "die Statistik",
+"ja": "統計",
+"kana": "とうけい",
+"ro": "tōkei",
+"en": "statistics"
+},
+{
+"e": "💡",
+"de": "die Innovation",
+"ja": "革新",
+"kana": "かくしん",
+"ro": "kakushin",
+"en": "innovation"
+},
+{
+"e": "🦎",
+"de": "sich anpassen",
+"ja": "適応する",
+"kana": "てきおうする",
+"ro": "tekiō suru",
+"en": "to adapt"
+},
+{
+"e": "📈",
+"de": "verbessern",
+"ja": "改善する",
+"kana": "かいぜんする",
+"ro": "kaizen suru",
+"en": "to improve"
+},
+{
+"e": "✂️",
+"de": "verringern",
+"ja": "減らす",
+"kana": "へらす",
+"ro": "herasu",
+"en": "to reduce"
+},
+{
+"e": "🧮",
+"de": "analysieren",
+"ja": "分析する",
+"kana": "ぶんせきする",
+"ro": "bunseki suru",
+"en": "to analyse"
+},
+{
+"e": "🏁",
+"de": "erreichen",
+"ja": "達成する",
+"kana": "たっせいする",
+"ro": "tassei suru",
+"en": "to achieve"
+},
+{
+"e": "🙋",
+"de": "vorschlagen",
+"ja": "提案する",
+"kana": "ていあんする",
+"ro": "teian suru",
+"en": "to propose"
+},
+{
+"e": "🛑",
+"de": "verhindern",
+"ja": "防ぐ",
+"kana": "ふせぐ",
+"ro": "fusegu",
+"en": "to prevent"
+},
+{
+"e": "✅",
+"de": "garantieren",
+"ja": "保証する",
+"kana": "ほしょうする",
+"ro": "hoshō suru",
+"en": "to guarantee"
+},
+{
+"e": "📝",
+"de": "bewerten",
+"ja": "評価する",
+"kana": "ひょうかする",
+"ro": "hyōka suru",
+"en": "to evaluate"
+},
+{
+"e": "🔗",
+"de": "abhängen von",
+"ja": "依存する",
+"kana": "いぞんする",
+"ro": "izon suru",
+"en": "to depend on"
+},
+{
+"e": "🧲",
+"de": "beeinflussen",
+"ja": "影響を 与える",
+"kana": "えいきょうを あたえる",
+"ro": "eikyō o ataeru",
+"en": "to influence"
+},
+{
+"e": "📣",
+"de": "fördern",
+"ja": "促進する",
+"kana": "そくしんする",
+"ro": "sokushin suru",
+"en": "to promote"
+},
+{
+"e": "👉",
+"de": "kritisieren",
+"ja": "批判する",
+"kana": "ひはんする",
+"ro": "hihan suru",
+"en": "to criticise"
+},
+{
+"e": "🤨",
+"de": "zweifeln",
+"ja": "疑う",
+"kana": "うたがう",
+"ro": "utagau",
+"en": "to doubt"
+},
+{
+"e": "🗯️",
+"de": "überzeugen",
+"ja": "説得する",
+"kana": "せっとくする",
+"ro": "settoku suru",
+"en": "to convince"
+},
+{
+"e": "🌿",
+"de": "nachhaltig",
+"ja": "持続可能",
+"kana": "じぞくかのう",
+"ro": "jizoku kanō",
+"en": "sustainable"
+},
+{
+"e": "🎯",
+"de": "effektiv",
+"ja": "効果的",
+"kana": "こうかてき",
+"ro": "kōkateki",
+"en": "effective"
+},
+{
+"e": "🧊",
+"de": "objektiv",
+"ja": "客観的",
+"kana": "きゃっかんてき",
+"ro": "kyakkanteki",
+"en": "objective"
+},
+{
+"e": "🫀",
+"de": "subjektiv",
+"ja": "主観的",
+"kana": "しゅかんてき",
+"ro": "shukanteki",
+"en": "subjective"
+},
+{
+"e": "🧶",
+"de": "komplex",
+"ja": "複雑",
+"kana": "ふくざつ",
+"ro": "fukuzatsu",
+"en": "complex"
+},
+{
+"e": "🤸",
+"de": "flexibel",
+"ja": "柔軟",
+"kana": "じゅうなん",
+"ro": "jūnan",
+"en": "flexible"
+},
+{
+"e": "📐",
+"de": "genau",
+"ja": "正確",
+"kana": "せいかく",
+"ro": "seikaku",
+"en": "precise"
+},
+{
+"e": "🗽",
+"de": "unabhängig",
+"ja": "独立した",
+"kana": "どくりつした",
+"ro": "dokuritsu shita",
+"en": "independent"
+},
+{
+"e": "⏱️",
+"de": "vorübergehend",
+"ja": "一時的",
+"kana": "いちじてき",
+"ro": "ichijiteki",
+"en": "temporary"
+},
+{
+"e": "♾️",
+"de": "dauerhaft",
+"ja": "恒久的",
+"kana": "こうきゅうてき",
+"ro": "kōkyūteki",
+"en": "permanent"
+},
+{
+"e": "🚫",
+"de": "unvermeidlich",
+"ja": "避けられない",
+"kana": "さけられない",
+"ro": "sakerarenai",
+"en": "unavoidable"
+},
+{
+"e": "👏",
+"de": "bemerkenswert",
+"ja": "注目すべき",
+"kana": "ちゅうもくすべき",
+"ro": "chūmoku subeki",
+"en": "remarkable"
+}
+],
+"C1": [
+{
+"e": "🧬",
+"de": "die Ursache",
+"ja": "原因",
+"kana": "げんいん",
+"ro": "gen'in",
+"en": "cause"
+},
+{
+"e": "🌊",
+"de": "die Auswirkung",
+"ja": "影響",
+"kana": "えいきょう",
+"ro": "eikyō",
+"en": "impact"
+},
+{
+"e": "📜",
+"de": "die Regulierung",
+"ja": "規制",
+"kana": "きせい",
+"ro": "kisei",
+"en": "regulation"
+},
+{
+"e": "🧭",
+"de": "der Ansatz",
+"ja": "アプローチ",
+"kana": "",
+"ro": "apurōchi",
+"en": "approach"
+},
+{
+"e": "🔭",
+"de": "die Perspektive",
+"ja": "観点",
+"kana": "かんてん",
+"ro": "kanten",
+"en": "perspective"
+},
+{
+"e": "🧱",
+"de": "die Grundlage",
+"ja": "基盤",
+"kana": "きばん",
+"ro": "kiban",
+"en": "foundation"
+},
+{
+"e": "🏗️",
+"de": "die Infrastruktur",
+"ja": "インフラ",
+"kana": "",
+"ro": "infura",
+"en": "infrastructure"
+},
+{
+"e": "🗳️",
+"de": "die Demokratie",
+"ja": "民主主義",
+"kana": "みんしゅしゅぎ",
+"ro": "minshu shugi",
+"en": "democracy"
+},
+{
+"e": "👑",
+"de": "die Souveränität",
+"ja": "主権",
+"kana": "しゅけん",
+"ro": "shuken",
+"en": "sovereignty"
+},
+{
+"e": "📉",
+"de": "die Rezession",
+"ja": "不況",
+"kana": "ふきょう",
+"ro": "fukyō",
+"en": "recession"
+},
+{
+"e": "🧾",
+"de": "die Steuer",
+"ja": "税金",
+"kana": "ぜいきん",
+"ro": "zeikin",
+"en": "tax"
+},
+{
+"e": "💸",
+"de": "die Inflation",
+"ja": "インフレ",
+"kana": "",
+"ro": "infure",
+"en": "inflation"
+},
+{
+"e": "🏦",
+"de": "die Verschuldung",
+"ja": "負債",
+"kana": "ふさい",
+"ro": "fusai",
+"en": "debt"
+},
+{
+"e": "🛍️",
+"de": "die Nachfrage",
+"ja": "需要",
+"kana": "じゅよう",
+"ro": "juyō",
+"en": "demand"
+},
+{
+"e": "📦",
+"de": "das Angebot",
+"ja": "供給",
+"kana": "きょうきゅう",
+"ro": "kyōkyū",
+"en": "supply"
+},
+{
+"e": "🧑‍⚖️",
+"de": "das Urteil",
+"ja": "判決",
+"kana": "はんけつ",
+"ro": "hanketsu",
+"en": "verdict"
+},
+{
+"e": "🕊️",
+"de": "die Versöhnung",
+"ja": "和解",
+"kana": "わかい",
+"ro": "wakai",
+"en": "reconciliation"
+},
+{
+"e": "🤲",
+"de": "die Gleichberechtigung",
+"ja": "平等",
+"kana": "びょうどう",
+"ro": "byōdō",
+"en": "equality"
+},
+{
+"e": "🌈",
+"de": "die Vielfalt",
+"ja": "多様性",
+"kana": "たようせい",
+"ro": "tayōsei",
+"en": "diversity"
+},
+{
+"e": "🧠",
+"de": "das Bewusstsein",
+"ja": "意識",
+"kana": "いしき",
+"ro": "ishiki",
+"en": "awareness"
+},
+{
+"e": "🎓",
+"de": "das Fachwissen",
+"ja": "専門知識",
+"kana": "せんもんちしき",
+"ro": "senmon chishiki",
+"en": "expertise"
+},
+{
+"e": "🔁",
+"de": "der Kompromiss",
+"ja": "妥協",
+"kana": "だきょう",
+"ro": "dakyō",
+"en": "compromise"
+},
+{
+"e": "🗝️",
+"de": "die Voraussetzung",
+"ja": "前提",
+"kana": "ぜんてい",
+"ro": "zentei",
+"en": "prerequisite"
+},
+{
+"e": "🌀",
+"de": "der Widerspruch",
+"ja": "矛盾",
+"kana": "むじゅん",
+"ro": "mujun",
+"en": "contradiction"
+},
+{
+"e": "🔮",
+"de": "die Prognose",
+"ja": "予測",
+"kana": "よそく",
+"ro": "yosoku",
+"en": "forecast"
+},
+{
+"e": "🎚️",
+"de": "das Ausmaß",
+"ja": "規模",
+"kana": "きぼ",
+"ro": "kibo",
+"en": "scale, extent"
+},
+{
+"e": "🪜",
+"de": "die Hierarchie",
+"ja": "階層",
+"kana": "かいそう",
+"ro": "kaisō",
+"en": "hierarchy"
+},
+{
+"e": "🫂",
+"de": "die Solidarität",
+"ja": "連帯",
+"kana": "れんたい",
+"ro": "rentai",
+"en": "solidarity"
+},
+{
+"e": "🧐",
+"de": "hinterfragen",
+"ja": "問い直す",
+"kana": "といなおす",
+"ro": "toinaosu",
+"en": "to question"
+},
+{
+"e": "🔍",
+"de": "überprüfen",
+"ja": "検証する",
+"kana": "けんしょうする",
+"ro": "kenshō suru",
+"en": "to verify"
+},
+{
+"e": "🪢",
+"de": "verknüpfen",
+"ja": "結びつける",
+"kana": "むすびつける",
+"ro": "musubitsukeru",
+"en": "to link"
+},
+{
+"e": "🧗",
+"de": "bewältigen",
+"ja": "乗り越える",
+"kana": "のりこえる",
+"ro": "norikoeru",
+"en": "to overcome"
+},
+{
+"e": "📢",
+"de": "betonen",
+"ja": "強調する",
+"kana": "きょうちょうする",
+"ro": "kyōchō suru",
+"en": "to emphasise"
+},
+{
+"e": "🧭",
+"de": "berücksichtigen",
+"ja": "考慮する",
+"kana": "こうりょする",
+"ro": "kōryo suru",
+"en": "to take into account"
+},
+{
+"e": "🫳",
+"de": "vernachlässigen",
+"ja": "軽視する",
+"kana": "けいしする",
+"ro": "keishi suru",
+"en": "to neglect"
+},
+{
+"e": "⚔️",
+"de": "widersprechen",
+"ja": "反論する",
+"kana": "はんろんする",
+"ro": "hanron suru",
+"en": "to contradict"
+},
+{
+"e": "🛠️",
+"de": "umsetzen",
+"ja": "実施する",
+"kana": "じっしする",
+"ro": "jisshi suru",
+"en": "to implement"
+},
+{
+"e": "🗃️",
+"de": "verwalten",
+"ja": "管理する",
+"kana": "かんりする",
+"ro": "kanri suru",
+"en": "to manage"
+},
+{
+"e": "🔧",
+"de": "optimieren",
+"ja": "最適化する",
+"kana": "さいてきかする",
+"ro": "saitekika suru",
+"en": "to optimise"
+},
+{
+"e": "🤐",
+"de": "verheimlichen",
+"ja": "隠す",
+"kana": "かくす",
+"ro": "kakusu",
+"en": "to conceal"
+},
+{
+"e": "🪞",
+"de": "widerspiegeln",
+"ja": "反映する",
+"kana": "はんえいする",
+"ro": "han'ei suru",
+"en": "to reflect"
+},
+{
+"e": "🧮",
+"de": "schätzen",
+"ja": "見積もる",
+"kana": "みつもる",
+"ro": "mitsumoru",
+"en": "to estimate"
+},
+{
+"e": "🌫️",
+"de": "mehrdeutig",
+"ja": "曖昧",
+"kana": "あいまい",
+"ro": "aimai",
+"en": "ambiguous"
+},
+{
+"e": "🧘",
+"de": "gelassen",
+"ja": "冷静",
+"kana": "れいせい",
+"ro": "reisei",
+"en": "composed, calm"
+},
+{
+"e": "🧩",
+"de": "umfassend",
+"ja": "包括的",
+"kana": "ほうかつてき",
+"ro": "hōkatsuteki",
+"en": "comprehensive"
+},
+{
+"e": "💎",
+"de": "wesentlich",
+"ja": "本質的",
+"kana": "ほんしつてき",
+"ro": "honshitsuteki",
+"en": "essential"
+},
+{
+"e": "👌",
+"de": "angemessen",
+"ja": "適切",
+"kana": "てきせつ",
+"ro": "tekisetsu",
+"en": "appropriate"
+},
+{
+"e": "🔥",
+"de": "umstritten",
+"ja": "議論の 多い",
+"kana": "ぎろんの おおい",
+"ro": "giron no ōi",
+"en": "controversial"
+},
+{
+"e": "☁️",
+"de": "vage",
+"ja": "漠然と した",
+"kana": "ばくぜんと した",
+"ro": "bakuzen to shita",
+"en": "vague"
+},
+{
+"e": "🪶",
+"de": "überflüssig",
+"ja": "余計",
+"kana": "よけい",
+"ro": "yokei",
+"en": "superfluous"
+},
+{
+"e": "🏛️",
+"de": "grundlegend",
+"ja": "根本的",
+"kana": "こんぽんてき",
+"ro": "konponteki",
+"en": "fundamental"
+},
+{
+"e": "⏳",
+"de": "langfristig",
+"ja": "長期的",
+"kana": "ちょうきてき",
+"ro": "chōkiteki",
+"en": "long-term"
+},
+{
+"e": "⚡",
+"de": "kurzfristig",
+"ja": "短期的",
+"kana": "たんきてき",
+"ro": "tankiteki",
+"en": "short-term"
+},
+{
+"e": "🌐",
+"de": "weltweit",
+"ja": "世界的",
+"kana": "せかいてき",
+"ro": "sekaiteki",
+"en": "worldwide"
+},
+{
+"e": "👁️",
+"de": "offensichtlich",
+"ja": "明らか",
+"kana": "あきらか",
+"ro": "akiraka",
+"en": "obvious"
+},
+{
+"e": "➡️",
+"de": "zwangsläufig",
+"ja": "必然的",
+"kana": "ひつぜんてき",
+"ro": "hitsuzenteki",
+"en": "inevitable"
+},
+{
+"e": "🤏",
+"de": "geringfügig",
+"ja": "わずか",
+"kana": "",
+"ro": "wazuka",
+"en": "slight"
+},
+{
+"e": "📜",
+"de": "rechtlich",
+"ja": "法的",
+"kana": "ほうてき",
+"ro": "hōteki",
+"en": "legal"
+},
+{
+"e": "🙃",
+"de": "ironisch",
+"ja": "皮肉",
+"kana": "ひにく",
+"ro": "hiniku",
+"en": "ironic"
+},
+{
+"e": "🔄",
+"de": "dennoch",
+"ja": "それにもかかわらず",
+"kana": "",
+"ro": "sore ni mo kakawarazu",
+"en": "nevertheless"
+},
+{
+"e": "➕",
+"de": "darüber hinaus",
+"ja": "さらに",
+"kana": "",
+"ro": "sara ni",
+"en": "furthermore"
+},
+{
+"e": "🔍",
+"de": "insbesondere",
+"ja": "特に",
+"kana": "とくに",
+"ro": "toku ni",
+"en": "in particular"
+},
+{
+"e": "🧷",
+"de": "folglich",
+"ja": "したがって",
+"kana": "",
+"ro": "shitagatte",
+"en": "consequently"
+},
+{
+"e": "🌗",
+"de": "hingegen",
+"ja": "一方",
+"kana": "いっぽう",
+"ro": "ippō",
+"en": "whereas, on the other hand"
+},
+{
+"e": "❔",
+"de": "inwiefern",
+"ja": "どの 程度",
+"kana": "どの ていど",
+"ro": "dono teido",
+"en": "to what extent"
+}
+],
+"C2": [
+{
+"e": "🪞",
+"de": "die Nuance",
+"ja": "ニュアンス",
+"kana": "",
+"ro": "nyuansu",
+"en": "nuance"
+},
+{
+"e": "🎭",
+"de": "die Heuchelei",
+"ja": "偽善",
+"kana": "ぎぜん",
+"ro": "gizen",
+"en": "hypocrisy"
+},
+{
+"e": "🗣️",
+"de": "die Beredsamkeit",
+"ja": "雄弁",
+"kana": "ゆうべん",
+"ro": "yūben",
+"en": "eloquence"
+},
+{
+"e": "🏔️",
+"de": "die Beharrlichkeit",
+"ja": "根気",
+"kana": "こんき",
+"ro": "konki",
+"en": "perseverance / patience"
+},
+{
+"e": "🫡",
+"de": "die Aufrichtigkeit",
+"ja": "誠実さ",
+"kana": "せいじつさ",
+"ro": "seijitsusa",
+"en": "sincerity / integrity"
+},
+{
+"e": "👑",
+"de": "die Legitimität",
+"ja": "正統性",
+"kana": "せいとうせい",
+"ro": "seitōsei",
+"en": "legitimacy"
+},
+{
+"e": "🗡️",
+"de": "die Rache",
+"ja": "復讐",
+"kana": "ふくしゅう",
+"ro": "fukushū",
+"en": "revenge"
+},
+{
+"e": "♾️",
+"de": "das Paradox",
+"ja": "逆説",
+"kana": "ぎゃくせつ",
+"ro": "gyakusetsu",
+"en": "paradox"
+},
+{
+"e": "🌈",
+"de": "die Utopie",
+"ja": "理想郷",
+"kana": "りそうきょう",
+"ro": "risōkyō",
+"en": "utopia"
+},
+{
+"e": "📿",
+"de": "das Dogma",
+"ja": "教条",
+"kana": "きょうじょう",
+"ro": "kyōjō",
+"en": "dogma"
+},
+{
+"e": "🌪️",
+"de": "der Umbruch",
+"ja": "激変",
+"kana": "げきへん",
+"ro": "gekihen",
+"en": "upheaval / radical change"
+},
+{
+"e": "🕳️",
+"de": "das Schlupfloch",
+"ja": "抜け穴",
+"kana": "ぬけあな",
+"ro": "nukeana",
+"en": "loophole"
+},
+{
+"e": "🙏",
+"de": "die Dankbarkeit",
+"ja": "感謝の念",
+"kana": "かんしゃのねん",
+"ro": "kansha no nen",
+"en": "gratitude"
+},
+{
+"e": "🥶",
+"de": "die Gleichgültigkeit",
+"ja": "無関心",
+"kana": "むかんしん",
+"ro": "mukanshin",
+"en": "indifference"
+},
+{
+"e": "🪤",
+"de": "die Falle",
+"ja": "罠",
+"kana": "わな",
+"ro": "wana",
+"en": "trap"
+},
+{
+"e": "🌗",
+"de": "das Dilemma",
+"ja": "板挟み",
+"kana": "いたばさみ",
+"ro": "itabasami",
+"en": "dilemma (caught in between)"
+},
+{
+"e": "🦉",
+"de": "die Weisheit",
+"ja": "知恵",
+"kana": "ちえ",
+"ro": "chie",
+"en": "wisdom"
+},
+{
+"e": "🧿",
+"de": "das Vorurteil",
+"ja": "偏見",
+"kana": "へんけん",
+"ro": "henken",
+"en": "prejudice / bias"
+},
+{
+"e": "🎙️",
+"de": "die Rhetorik",
+"ja": "修辞",
+"kana": "しゅうじ",
+"ro": "shūji",
+"en": "rhetoric"
+},
+{
+"e": "🧩",
+"de": "die Mehrdeutigkeit",
+"ja": "曖昧さ",
+"kana": "あいまいさ",
+"ro": "aimaisa",
+"en": "ambiguity"
+},
+{
+"e": "🍂",
+"de": "die Vergänglichkeit",
+"ja": "無常",
+"kana": "むじょう",
+"ro": "mujō",
+"en": "impermanence / transience"
+},
+{
+"e": "🌙",
+"de": "die Wehmut",
+"ja": "哀愁",
+"kana": "あいしゅう",
+"ro": "aishū",
+"en": "melancholy / wistfulness"
+},
+{
+"e": "🎐",
+"de": "die Sehnsucht",
+"ja": "憧れ",
+"kana": "あこがれ",
+"ro": "akogare",
+"en": "longing / yearning"
+},
+{
+"e": "🌑",
+"de": "der Abgrund",
+"ja": "深淵",
+"kana": "しんえん",
+"ro": "shin'en",
+"en": "abyss"
+},
+{
+"e": "⚖️",
+"de": "die Abwägung",
+"ja": "兼ね合い",
+"kana": "かねあい",
+"ro": "kaneai",
+"en": "trade-off / weighing up"
+},
+{
+"e": "🔥",
+"de": "die Leidenschaft",
+"ja": "情熱",
+"kana": "じょうねつ",
+"ro": "jōnetsu",
+"en": "passion"
+},
+{
+"e": "🫥",
+"de": "die Verdrängung",
+"ja": "抑圧",
+"kana": "よくあつ",
+"ro": "yokuatsu",
+"en": "suppression / repression"
+},
+{
+"e": "💡",
+"de": "begreifen",
+"ja": "把握する",
+"kana": "はあくする",
+"ro": "haaku suru",
+"en": "to grasp / comprehend"
+},
+{
+"e": "📝",
+"de": "ausarbeiten",
+"ja": "策定する",
+"kana": "さくていする",
+"ro": "sakutei suru",
+"en": "to draw up / formulate"
+},
+{
+"e": "🧯",
+"de": "eindämmen",
+"ja": "抑制する",
+"kana": "よくせいする",
+"ro": "yokusei suru",
+"en": "to curb / contain"
+},
+{
+"e": "🎆",
+"de": "hervorrufen",
+"ja": "引き起こす",
+"kana": "ひきおこす",
+"ro": "hikiokosu",
+"en": "to give rise to / provoke"
+},
+{
+"e": "🌬️",
+"de": "ausräumen",
+"ja": "払拭する",
+"kana": "ふっしょくする",
+"ro": "fusshoku suru",
+"en": "to dispel / clear away"
+},
+{
+"e": "❔",
+"de": "infrage stellen",
+"ja": "疑問視する",
+"kana": "ぎもんしする",
+"ro": "gimonshi suru",
+"en": "to call into question"
+},
+{
+"e": "🕵️",
+"de": "aufspüren",
+"ja": "察知する",
+"kana": "さっちする",
+"ro": "sacchi suru",
+"en": "to detect / sense"
+},
+{
+"e": "🧗",
+"de": "überwinden",
+"ja": "克服する",
+"kana": "こくふくする",
+"ro": "kokufuku suru",
+"en": "to overcome"
+},
+{
+"e": "🚧",
+"de": "behindern",
+"ja": "妨げる",
+"kana": "さまたげる",
+"ro": "samatageru",
+"en": "to hinder / obstruct"
+},
+{
+"e": "🙈",
+"de": "vertuschen",
+"ja": "隠蔽する",
+"kana": "いんぺいする",
+"ro": "inpei suru",
+"en": "to cover up / conceal"
+},
+{
+"e": "📢",
+"de": "befürworten",
+"ja": "提唱する",
+"kana": "ていしょうする",
+"ro": "teishō suru",
+"en": "to advocate"
+},
+{
+"e": "🗝️",
+"de": "entschlüsseln",
+"ja": "解読する",
+"kana": "かいどくする",
+"ro": "kaidoku suru",
+"en": "to decipher / decode"
+},
+{
+"e": "🌫️",
+"de": "verschleiern",
+"ja": "ぼかす",
+"kana": "",
+"ro": "bokasu",
+"en": "to blur / obscure"
+},
+{
+"e": "🫧",
+"de": "vergänglich",
+"ja": "儚い",
+"kana": "はかない",
+"ro": "hakanai",
+"en": "fleeting / ephemeral"
+},
+{
+"e": "🗿",
+"de": "unerschütterlich",
+"ja": "揺るぎない",
+"kana": "ゆるぎない",
+"ro": "yuruginai",
+"en": "unshakeable / steadfast"
+},
+{
+"e": "🪶",
+"de": "subtil",
+"ja": "微妙な",
+"kana": "びみょうな",
+"ro": "bimyō na",
+"en": "subtle / delicate"
+},
+{
+"e": "🎩",
+"de": "überheblich",
+"ja": "傲慢な",
+"kana": "ごうまんな",
+"ro": "gōman na",
+"en": "arrogant / overbearing"
+},
+{
+"e": "🌀",
+"de": "unergründlich",
+"ja": "計り知れない",
+"kana": "はかりしれない",
+"ro": "hakarishirenai",
+"en": "unfathomable / immeasurable"
+},
+{
+"e": "⚡",
+"de": "heftig",
+"ja": "激しい",
+"kana": "はげしい",
+"ro": "hageshii",
+"en": "fierce / violent"
+},
+{
+"e": "🧭",
+"de": "pragmatisch",
+"ja": "実利的な",
+"kana": "じつりてきな",
+"ro": "jitsuriteki na",
+"en": "pragmatic"
+},
+{
+"e": "📚",
+"de": "erschöpfend",
+"ja": "網羅的な",
+"kana": "もうらてきな",
+"ro": "mōrateki na",
+"en": "exhaustive / comprehensive"
+},
+{
+"e": "🕯️",
+"de": "unterschwellig",
+"ja": "潜在的な",
+"kana": "せんざいてきな",
+"ro": "senzaiteki na",
+"en": "latent / subliminal"
+},
+{
+"e": "💎",
+"de": "erlesen",
+"ja": "精巧な",
+"kana": "せいこうな",
+"ro": "seikō na",
+"en": "exquisite / finely made"
+},
+{
+"e": "🌊",
+"de": "undurchsichtig",
+"ja": "不透明な",
+"kana": "ふとうめいな",
+"ro": "futōmei na",
+"en": "opaque / murky"
+},
+{
+"e": "🍃",
+"de": "beiläufig",
+"ja": "さりげない",
+"kana": "",
+"ro": "sarigenai",
+"en": "casual / offhand"
+},
+{
+"e": "🐦",
+"de": "zwei Fliegen mit einer Klappe schlagen",
+"ja": "一石二鳥",
+"kana": "いっせきにちょう",
+"ro": "isseki nichō",
+"en": "kill two birds with one stone"
+},
+{
+"e": "🌱",
+"de": "Übung macht den Meister",
+"ja": "継続は力なり",
+"kana": "けいぞくはちからなり",
+"ro": "keizoku wa chikara nari",
+"en": "practice makes perfect (persistence is power)"
+},
+{
+"e": "⏳",
+"de": "Eile mit Weile",
+"ja": "急がば回れ",
+"kana": "いそがばまわれ",
+"ro": "isogaba maware",
+"en": "more haste, less speed"
+},
+{
+"e": "🎯",
+"de": "den Nagel auf den Kopf treffen",
+"ja": "的を射る",
+"kana": "まとをいる",
+"ro": "mato o iru",
+"en": "hit the nail on the head"
+},
+{
+"e": "👂",
+"de": "Die Wände haben Ohren",
+"ja": "壁に耳あり",
+"kana": "かべにみみあり",
+"ro": "kabe ni mimi ari",
+"en": "walls have ears"
+},
+{
+"e": "🍀",
+"de": "Glück im Unglück",
+"ja": "不幸中の幸い",
+"kana": "ふこうちゅうのさいわい",
+"ro": "fukōchū no saiwai",
+"en": "a blessing in disguise / luck amid misfortune"
+}
+]
+}
+}

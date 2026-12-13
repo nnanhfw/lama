@@ -1,0 +1,3097 @@
+{
+"note": "Kho từ cho chế độ Đấu trí (Pháp ⇄ Trung), chia theo cấp CEFR A1–C2; từ trùng với bài học đã được lọc ra.",
+"levels": {
+"A1": [
+{
+"e": "🐶",
+"fr": "le chien",
+"zh": "狗",
+"py": "gǒu",
+"en": "dog"
+},
+{
+"e": "🐱",
+"fr": "le chat",
+"zh": "猫",
+"py": "māo",
+"en": "cat"
+},
+{
+"e": "🐦",
+"fr": "l'oiseau",
+"zh": "鸟",
+"py": "niǎo",
+"en": "bird"
+},
+{
+"e": "🐴",
+"fr": "le cheval",
+"zh": "马",
+"py": "mǎ",
+"en": "horse"
+},
+{
+"e": "🐄",
+"fr": "la vache",
+"zh": "牛",
+"py": "niú",
+"en": "cow"
+},
+{
+"e": "🐷",
+"fr": "le cochon",
+"zh": "猪",
+"py": "zhū",
+"en": "pig"
+},
+{
+"e": "🐔",
+"fr": "le poulet",
+"zh": "鸡",
+"py": "jī",
+"en": "chicken"
+},
+{
+"e": "🌳",
+"fr": "l'arbre",
+"zh": "树",
+"py": "shù",
+"en": "tree"
+},
+{
+"e": "🌸",
+"fr": "la fleur",
+"zh": "花",
+"py": "huā",
+"en": "flower"
+},
+{
+"e": "☀️",
+"fr": "le soleil",
+"zh": "太阳",
+"py": "tàiyáng",
+"en": "sun"
+},
+{
+"e": "🌙",
+"fr": "la lune",
+"zh": "月亮",
+"py": "yuèliang",
+"en": "moon"
+},
+{
+"e": "⭐",
+"fr": "l'étoile",
+"zh": "星星",
+"py": "xīngxing",
+"en": "star"
+},
+{
+"e": "🌧️",
+"fr": "la pluie",
+"zh": "雨",
+"py": "yǔ",
+"en": "rain"
+},
+{
+"e": "❄️",
+"fr": "la neige",
+"zh": "雪",
+"py": "xuě",
+"en": "snow"
+},
+{
+"e": "💨",
+"fr": "le vent",
+"zh": "风",
+"py": "fēng",
+"en": "wind"
+},
+{
+"e": "⛰️",
+"fr": "la montagne",
+"zh": "山",
+"py": "shān",
+"en": "mountain"
+},
+{
+"e": "🌊",
+"fr": "la mer",
+"zh": "海",
+"py": "hǎi",
+"en": "sea"
+},
+{
+"e": "🏞️",
+"fr": "la rivière",
+"zh": "河",
+"py": "hé",
+"en": "river"
+},
+{
+"e": "🔴",
+"fr": "rouge",
+"zh": "红色",
+"py": "hóngsè",
+"en": "red"
+},
+{
+"e": "🔵",
+"fr": "bleu",
+"zh": "蓝色",
+"py": "lánsè",
+"en": "blue"
+},
+{
+"e": "🟢",
+"fr": "vert",
+"zh": "绿色",
+"py": "lǜsè",
+"en": "green"
+},
+{
+"e": "🟡",
+"fr": "jaune",
+"zh": "黄色",
+"py": "huángsè",
+"en": "yellow"
+},
+{
+"e": "⚫",
+"fr": "noir",
+"zh": "黑色",
+"py": "hēisè",
+"en": "black"
+},
+{
+"e": "⚪",
+"fr": "blanc",
+"zh": "白色",
+"py": "báisè",
+"en": "white"
+},
+{
+"e": "👁️",
+"fr": "l'œil",
+"zh": "眼睛",
+"py": "yǎnjing",
+"en": "eye"
+},
+{
+"e": "👂",
+"fr": "l'oreille",
+"zh": "耳朵",
+"py": "ěrduo",
+"en": "ear"
+},
+{
+"e": "👃",
+"fr": "le nez",
+"zh": "鼻子",
+"py": "bízi",
+"en": "nose"
+},
+{
+"e": "👄",
+"fr": "la bouche",
+"zh": "嘴",
+"py": "zuǐ",
+"en": "mouth"
+},
+{
+"e": "✋",
+"fr": "la main",
+"zh": "手",
+"py": "shǒu",
+"en": "hand"
+},
+{
+"e": "🦶",
+"fr": "le pied",
+"zh": "脚",
+"py": "jiǎo",
+"en": "foot"
+},
+{
+"e": "🙂",
+"fr": "la tête",
+"zh": "头",
+"py": "tóu",
+"en": "head"
+},
+{
+"e": "📚",
+"fr": "le livre",
+"zh": "书",
+"py": "shū",
+"en": "book"
+},
+{
+"e": "✏️",
+"fr": "le stylo",
+"zh": "笔",
+"py": "bǐ",
+"en": "pen"
+},
+{
+"e": "🪑",
+"fr": "la chaise",
+"zh": "椅子",
+"py": "yǐzi",
+"en": "chair"
+},
+{
+"e": "🍽️",
+"fr": "la table",
+"zh": "桌子",
+"py": "zhuōzi",
+"en": "table"
+},
+{
+"e": "🚪",
+"fr": "la porte",
+"zh": "门",
+"py": "mén",
+"en": "door"
+},
+{
+"e": "🪟",
+"fr": "la fenêtre",
+"zh": "窗户",
+"py": "chuānghu",
+"en": "window"
+},
+{
+"e": "🛏️",
+"fr": "le lit",
+"zh": "床",
+"py": "chuáng",
+"en": "bed"
+},
+{
+"e": "📱",
+"fr": "le téléphone",
+"zh": "手机",
+"py": "shǒujī",
+"en": "mobile phone"
+},
+{
+"e": "💻",
+"fr": "l'ordinateur",
+"zh": "电脑",
+"py": "diànnǎo",
+"en": "computer"
+},
+{
+"e": "🎒",
+"fr": "le sac",
+"zh": "包",
+"py": "bāo",
+"en": "bag"
+},
+{
+"e": "💰",
+"fr": "l'argent",
+"zh": "钱",
+"py": "qián",
+"en": "money"
+},
+{
+"e": "🍌",
+"fr": "la banane",
+"zh": "香蕉",
+"py": "xiāngjiāo",
+"en": "banana"
+},
+{
+"e": "🍊",
+"fr": "l'orange",
+"zh": "橙子",
+"py": "chéngzi",
+"en": "orange"
+},
+{
+"e": "🍉",
+"fr": "la pastèque",
+"zh": "西瓜",
+"py": "xīguā",
+"en": "watermelon"
+},
+{
+"e": "🥕",
+"fr": "la carotte",
+"zh": "胡萝卜",
+"py": "húluóbo",
+"en": "carrot"
+},
+{
+"e": "🍅",
+"fr": "la tomate",
+"zh": "西红柿",
+"py": "xīhóngshì",
+"en": "tomato"
+},
+{
+"e": "🥬",
+"fr": "le légume",
+"zh": "蔬菜",
+"py": "shūcài",
+"en": "vegetable"
+},
+{
+"e": "🍜",
+"fr": "la soupe",
+"zh": "汤",
+"py": "tāng",
+"en": "soup"
+},
+{
+"e": "🧂",
+"fr": "le sel",
+"zh": "盐",
+"py": "yán",
+"en": "salt"
+},
+{
+"e": "🍬",
+"fr": "le sucre",
+"zh": "糖",
+"py": "táng",
+"en": "sugar"
+},
+{
+"e": "🍺",
+"fr": "la bière",
+"zh": "啤酒",
+"py": "píjiǔ",
+"en": "beer"
+},
+{
+"e": "🍷",
+"fr": "le vin",
+"zh": "葡萄酒",
+"py": "pútaojiǔ",
+"en": "wine"
+},
+{
+"e": "🏃",
+"fr": "courir",
+"zh": "跑",
+"py": "pǎo",
+"en": "to run"
+},
+{
+"e": "🏊",
+"fr": "nager",
+"zh": "游泳",
+"py": "yóuyǒng",
+"en": "to swim"
+},
+{
+"e": "✍️",
+"fr": "écrire",
+"zh": "写",
+"py": "xiě",
+"en": "to write"
+},
+{
+"e": "🎤",
+"fr": "chanter",
+"zh": "唱歌",
+"py": "chànggē",
+"en": "to sing"
+},
+{
+"e": "💃",
+"fr": "danser",
+"zh": "跳舞",
+"py": "tiàowǔ",
+"en": "to dance"
+},
+{
+"e": "🧑‍🍳",
+"fr": "cuisiner",
+"zh": "做饭",
+"py": "zuòfàn",
+"en": "to cook"
+},
+{
+"e": "💺",
+"fr": "s'asseoir",
+"zh": "坐",
+"py": "zuò",
+"en": "to sit"
+},
+{
+"e": "🔓",
+"fr": "ouvrir",
+"zh": "开",
+"py": "kāi",
+"en": "to open"
+},
+{
+"e": "🔒",
+"fr": "fermer",
+"zh": "关",
+"py": "guān",
+"en": "to close"
+},
+{
+"e": "🎁",
+"fr": "donner",
+"zh": "给",
+"py": "gěi",
+"en": "to give"
+},
+{
+"e": "❤️",
+"fr": "aimer",
+"zh": "爱",
+"py": "ài",
+"en": "to love"
+},
+{
+"e": "😊",
+"fr": "content",
+"zh": "高兴",
+"py": "gāoxìng",
+"en": "happy"
+},
+{
+"e": "😢",
+"fr": "triste",
+"zh": "难过",
+"py": "nánguò",
+"en": "sad"
+},
+{
+"e": "😫",
+"fr": "fatigué",
+"zh": "累",
+"py": "lèi",
+"en": "tired"
+},
+{
+"e": "😋",
+"fr": "avoir faim",
+"zh": "饿",
+"py": "è",
+"en": "hungry"
+},
+{
+"e": "🔥",
+"fr": "chaud",
+"zh": "热",
+"py": "rè",
+"en": "hot"
+},
+{
+"e": "🧊",
+"fr": "froid",
+"zh": "冷",
+"py": "lěng",
+"en": "cold"
+},
+{
+"e": "🆕",
+"fr": "nouveau",
+"zh": "新",
+"py": "xīn",
+"en": "new"
+},
+{
+"e": "🏚️",
+"fr": "vieux",
+"zh": "旧",
+"py": "jiù",
+"en": "old (things)"
+},
+{
+"e": "🌟",
+"fr": "beau",
+"zh": "漂亮",
+"py": "piàoliang",
+"en": "beautiful"
+},
+{
+"e": "➕",
+"fr": "beaucoup",
+"zh": "多",
+"py": "duō",
+"en": "many / much"
+},
+{
+"e": "➖",
+"fr": "peu",
+"zh": "少",
+"py": "shǎo",
+"en": "few / little"
+},
+{
+"e": "⬆️",
+"fr": "en haut",
+"zh": "上面",
+"py": "shàngmian",
+"en": "above"
+},
+{
+"e": "⬇️",
+"fr": "en bas",
+"zh": "下面",
+"py": "xiàmian",
+"en": "below"
+}
+],
+"A2": [
+{
+"e": "✈️",
+"fr": "l'avion",
+"zh": "飞机",
+"py": "fēijī",
+"en": "plane"
+},
+{
+"e": "🚲",
+"fr": "le vélo",
+"zh": "自行车",
+"py": "zìxíngchē",
+"en": "bicycle"
+},
+{
+"e": "🛣️",
+"fr": "la rue",
+"zh": "街",
+"py": "jiē",
+"en": "street"
+},
+{
+"e": "🏙️",
+"fr": "la ville",
+"zh": "城市",
+"py": "chéngshì",
+"en": "city"
+},
+{
+"e": "🏡",
+"fr": "le village",
+"zh": "村子",
+"py": "cūnzi",
+"en": "village"
+},
+{
+"e": "🏦",
+"fr": "la banque",
+"zh": "银行",
+"py": "yínháng",
+"en": "bank"
+},
+{
+"e": "🏤",
+"fr": "la poste",
+"zh": "邮局",
+"py": "yóujú",
+"en": "post office"
+},
+{
+"e": "📚",
+"fr": "la bibliothèque",
+"zh": "图书馆",
+"py": "túshūguǎn",
+"en": "library"
+},
+{
+"e": "🏟️",
+"fr": "le stade",
+"zh": "体育场",
+"py": "tǐyùchǎng",
+"en": "stadium"
+},
+{
+"e": "🍴",
+"fr": "le restaurant",
+"zh": "饭馆",
+"py": "fànguǎn",
+"en": "restaurant"
+},
+{
+"e": "🛒",
+"fr": "le supermarché",
+"zh": "超市",
+"py": "chāoshì",
+"en": "supermarket"
+},
+{
+"e": "👩‍🏫",
+"fr": "le professeur",
+"zh": "老师",
+"py": "lǎoshī",
+"en": "teacher"
+},
+{
+"e": "🧑‍🎓",
+"fr": "l'étudiant",
+"zh": "学生",
+"py": "xuésheng",
+"en": "student"
+},
+{
+"e": "👮",
+"fr": "le policier",
+"zh": "警察",
+"py": "jǐngchá",
+"en": "police officer"
+},
+{
+"e": "🧑‍🌾",
+"fr": "l'agriculteur",
+"zh": "农民",
+"py": "nóngmín",
+"en": "farmer"
+},
+{
+"e": "💼",
+"fr": "le travail",
+"zh": "工作",
+"py": "gōngzuò",
+"en": "work / job"
+},
+{
+"e": "🏢",
+"fr": "le bureau",
+"zh": "办公室",
+"py": "bàngōngshì",
+"en": "office"
+},
+{
+"e": "🗓️",
+"fr": "la semaine",
+"zh": "星期",
+"py": "xīngqī",
+"en": "week"
+},
+{
+"e": "📆",
+"fr": "le mois",
+"zh": "月",
+"py": "yuè",
+"en": "month"
+},
+{
+"e": "🎆",
+"fr": "l'année",
+"zh": "年",
+"py": "nián",
+"en": "year"
+},
+{
+"e": "🌱",
+"fr": "le printemps",
+"zh": "春天",
+"py": "chūntiān",
+"en": "spring"
+},
+{
+"e": "🏖️",
+"fr": "l'été",
+"zh": "夏天",
+"py": "xiàtiān",
+"en": "summer"
+},
+{
+"e": "🍂",
+"fr": "l'automne",
+"zh": "秋天",
+"py": "qiūtiān",
+"en": "autumn"
+},
+{
+"e": "⛄",
+"fr": "l'hiver",
+"zh": "冬天",
+"py": "dōngtiān",
+"en": "winter"
+},
+{
+"e": "🎂",
+"fr": "l'anniversaire",
+"zh": "生日",
+"py": "shēngrì",
+"en": "birthday"
+},
+{
+"e": "🎉",
+"fr": "la fête",
+"zh": "聚会",
+"py": "jùhuì",
+"en": "party"
+},
+{
+"e": "🎁",
+"fr": "le cadeau",
+"zh": "礼物",
+"py": "lǐwù",
+"en": "gift"
+},
+{
+"e": "🌤️",
+"fr": "le temps (météo)",
+"zh": "天气",
+"py": "tiānqì",
+"en": "weather"
+},
+{
+"e": "🧳",
+"fr": "le voyage",
+"zh": "旅行",
+"py": "lǚxíng",
+"en": "trip / travel"
+},
+{
+"e": "🎫",
+"fr": "le billet",
+"zh": "票",
+"py": "piào",
+"en": "ticket"
+},
+{
+"e": "🗺️",
+"fr": "la carte",
+"zh": "地图",
+"py": "dìtú",
+"en": "map"
+},
+{
+"e": "📷",
+"fr": "la photo",
+"zh": "照片",
+"py": "zhàopiàn",
+"en": "photo"
+},
+{
+"e": "🎬",
+"fr": "le film",
+"zh": "电影",
+"py": "diànyǐng",
+"en": "film"
+},
+{
+"e": "🎶",
+"fr": "la musique",
+"zh": "音乐",
+"py": "yīnyuè",
+"en": "music"
+},
+{
+"e": "⚽",
+"fr": "le football",
+"zh": "足球",
+"py": "zúqiú",
+"en": "football"
+},
+{
+"e": "🏘️",
+"fr": "le voisin",
+"zh": "邻居",
+"py": "línjū",
+"en": "neighbour"
+},
+{
+"e": "🤵",
+"fr": "le mari",
+"zh": "丈夫",
+"py": "zhàngfu",
+"en": "husband"
+},
+{
+"e": "👰",
+"fr": "l'épouse",
+"zh": "妻子",
+"py": "qīzi",
+"en": "wife"
+},
+{
+"e": "🍳",
+"fr": "le petit-déjeuner",
+"zh": "早饭",
+"py": "zǎofàn",
+"en": "breakfast"
+},
+{
+"e": "🍱",
+"fr": "le déjeuner",
+"zh": "午饭",
+"py": "wǔfàn",
+"en": "lunch"
+},
+{
+"e": "🍲",
+"fr": "le dîner",
+"zh": "晚饭",
+"py": "wǎnfàn",
+"en": "dinner"
+},
+{
+"e": "🔑",
+"fr": "la clé",
+"zh": "钥匙",
+"py": "yàoshi",
+"en": "key"
+},
+{
+"e": "⌚",
+"fr": "la montre",
+"zh": "手表",
+"py": "shǒubiǎo",
+"en": "watch"
+},
+{
+"e": "🧥",
+"fr": "le manteau",
+"zh": "大衣",
+"py": "dàyī",
+"en": "coat"
+},
+{
+"e": "☂️",
+"fr": "le parapluie",
+"zh": "雨伞",
+"py": "yǔsǎn",
+"en": "umbrella"
+},
+{
+"e": "📧",
+"fr": "le courriel",
+"zh": "电子邮件",
+"py": "diànzǐ yóujiàn",
+"en": "e-mail"
+},
+{
+"e": "🤔",
+"fr": "penser",
+"zh": "想",
+"py": "xiǎng",
+"en": "to think"
+},
+{
+"e": "🧠",
+"fr": "savoir",
+"zh": "知道",
+"py": "zhīdao",
+"en": "to know (a fact)"
+},
+{
+"e": "🆘",
+"fr": "aider",
+"zh": "帮助",
+"py": "bāngzhù",
+"en": "to help"
+},
+{
+"e": "⏳",
+"fr": "attendre",
+"zh": "等",
+"py": "děng",
+"en": "to wait"
+},
+{
+"e": "🔎",
+"fr": "chercher",
+"zh": "找",
+"py": "zhǎo",
+"en": "to look for"
+},
+{
+"e": "🏷️",
+"fr": "vendre",
+"zh": "卖",
+"py": "mài",
+"en": "to sell"
+},
+{
+"e": "🧹",
+"fr": "nettoyer",
+"zh": "打扫",
+"py": "dǎsǎo",
+"en": "to clean"
+},
+{
+"e": "⏰",
+"fr": "se réveiller",
+"zh": "醒",
+"py": "xǐng",
+"en": "to wake up"
+},
+{
+"e": "🚿",
+"fr": "se doucher",
+"zh": "洗澡",
+"py": "xǐzǎo",
+"en": "to shower"
+},
+{
+"e": "🏁",
+"fr": "commencer",
+"zh": "开始",
+"py": "kāishǐ",
+"en": "to begin"
+},
+{
+"e": "🔚",
+"fr": "finir",
+"zh": "结束",
+"py": "jiéshù",
+"en": "to finish"
+},
+{
+"e": "🎓",
+"fr": "apprendre",
+"zh": "学习",
+"py": "xuéxí",
+"en": "to learn"
+},
+{
+"e": "📝",
+"fr": "l'examen",
+"zh": "考试",
+"py": "kǎoshì",
+"en": "exam"
+},
+{
+"e": "😃",
+"fr": "facile",
+"zh": "容易",
+"py": "róngyì",
+"en": "easy"
+},
+{
+"e": "😓",
+"fr": "difficile",
+"zh": "难",
+"py": "nán",
+"en": "difficult"
+},
+{
+"e": "🔊",
+"fr": "bruyant",
+"zh": "吵",
+"py": "chǎo",
+"en": "noisy"
+},
+{
+"e": "🤫",
+"fr": "calme",
+"zh": "安静",
+"py": "ānjìng",
+"en": "quiet"
+},
+{
+"e": "🧼",
+"fr": "propre",
+"zh": "干净",
+"py": "gānjìng",
+"en": "clean"
+},
+{
+"e": "🦠",
+"fr": "sale",
+"zh": "脏",
+"py": "zāng",
+"en": "dirty"
+},
+{
+"e": "⚡",
+"fr": "rapide",
+"zh": "快",
+"py": "kuài",
+"en": "fast"
+},
+{
+"e": "🐢",
+"fr": "lent",
+"zh": "慢",
+"py": "màn",
+"en": "slow"
+},
+{
+"e": "📏",
+"fr": "long",
+"zh": "长",
+"py": "cháng",
+"en": "long"
+},
+{
+"e": "🤏",
+"fr": "court",
+"zh": "短",
+"py": "duǎn",
+"en": "short"
+},
+{
+"e": "🏋️",
+"fr": "fort",
+"zh": "强",
+"py": "qiáng",
+"en": "strong"
+},
+{
+"e": "🥱",
+"fr": "ennuyeux",
+"zh": "无聊",
+"py": "wúliáo",
+"en": "boring"
+},
+{
+"e": "😄",
+"fr": "intéressant",
+"zh": "有意思",
+"py": "yǒu yìsi",
+"en": "interesting"
+}
+],
+"B1": [
+{
+"e": "🌍",
+"fr": "l'environnement",
+"zh": "环境",
+"py": "huánjìng",
+"en": "environment"
+},
+{
+"e": "📰",
+"fr": "le journal",
+"zh": "报纸",
+"py": "bàozhǐ",
+"en": "newspaper"
+},
+{
+"e": "📺",
+"fr": "l'émission",
+"zh": "节目",
+"py": "jiémù",
+"en": "programme (TV)"
+},
+{
+"e": "💡",
+"fr": "l'idée",
+"zh": "主意",
+"py": "zhǔyi",
+"en": "idea"
+},
+{
+"e": "❓",
+"fr": "la question",
+"zh": "问题",
+"py": "wèntí",
+"en": "question / problem"
+},
+{
+"e": "💬",
+"fr": "la réponse",
+"zh": "回答",
+"py": "huídá",
+"en": "answer"
+},
+{
+"e": "🎯",
+"fr": "le but",
+"zh": "目标",
+"py": "mùbiāo",
+"en": "goal"
+},
+{
+"e": "🌱",
+"fr": "le développement",
+"zh": "发展",
+"py": "fāzhǎn",
+"en": "development"
+},
+{
+"e": "🏭",
+"fr": "l'usine",
+"zh": "工厂",
+"py": "gōngchǎng",
+"en": "factory"
+},
+{
+"e": "🏬",
+"fr": "l'entreprise",
+"zh": "公司",
+"py": "gōngsī",
+"en": "company"
+},
+{
+"e": "💵",
+"fr": "le salaire",
+"zh": "工资",
+"py": "gōngzī",
+"en": "salary"
+},
+{
+"e": "🧾",
+"fr": "le prix",
+"zh": "价格",
+"py": "jiàgé",
+"en": "price"
+},
+{
+"e": "📊",
+"fr": "l'économie",
+"zh": "经济",
+"py": "jīngjì",
+"en": "economy"
+},
+{
+"e": "👥",
+"fr": "la société",
+"zh": "社会",
+"py": "shèhuì",
+"en": "society"
+},
+{
+"e": "🎎",
+"fr": "la culture",
+"zh": "文化",
+"py": "wénhuà",
+"en": "culture"
+},
+{
+"e": "📜",
+"fr": "l'histoire",
+"zh": "历史",
+"py": "lìshǐ",
+"en": "history"
+},
+{
+"e": "🔬",
+"fr": "la science",
+"zh": "科学",
+"py": "kēxué",
+"en": "science"
+},
+{
+"e": "🔧",
+"fr": "la technique",
+"zh": "技术",
+"py": "jìshù",
+"en": "technology / technique"
+},
+{
+"e": "⚖️",
+"fr": "la loi",
+"zh": "法律",
+"py": "fǎlǜ",
+"en": "law"
+},
+{
+"e": "🩹",
+"fr": "la santé",
+"zh": "健康",
+"py": "jiànkāng",
+"en": "health"
+},
+{
+"e": "🤸",
+"fr": "le sport",
+"zh": "运动",
+"py": "yùndòng",
+"en": "sport / exercise"
+},
+{
+"e": "🌾",
+"fr": "l'agriculture",
+"zh": "农业",
+"py": "nóngyè",
+"en": "agriculture"
+},
+{
+"e": "🍽️",
+"fr": "la nourriture",
+"zh": "食物",
+"py": "shíwù",
+"en": "food"
+},
+{
+"e": "🧀",
+"fr": "le produit laitier",
+"zh": "奶制品",
+"py": "nǎizhìpǐn",
+"en": "dairy product"
+},
+{
+"e": "📦",
+"fr": "la marchandise",
+"zh": "商品",
+"py": "shāngpǐn",
+"en": "goods"
+},
+{
+"e": "🧩",
+"fr": "la solution",
+"zh": "办法",
+"py": "bànfǎ",
+"en": "solution / way"
+},
+{
+"e": "⚠️",
+"fr": "le risque",
+"zh": "风险",
+"py": "fēngxiǎn",
+"en": "risk"
+},
+{
+"e": "🏅",
+"fr": "l'expérience",
+"zh": "经验",
+"py": "jīngyàn",
+"en": "experience"
+},
+{
+"e": "🧭",
+"fr": "le choix",
+"zh": "选择",
+"py": "xuǎnzé",
+"en": "choice"
+},
+{
+"e": "👍",
+"fr": "l'avantage",
+"zh": "优点",
+"py": "yōudiǎn",
+"en": "advantage"
+},
+{
+"e": "👎",
+"fr": "l'inconvénient",
+"zh": "缺点",
+"py": "quēdiǎn",
+"en": "drawback"
+},
+{
+"e": "📌",
+"fr": "la raison",
+"zh": "原因",
+"py": "yuányīn",
+"en": "reason"
+},
+{
+"e": "🏆",
+"fr": "le résultat",
+"zh": "结果",
+"py": "jiéguǒ",
+"en": "result"
+},
+{
+"e": "🧱",
+"fr": "la condition",
+"zh": "条件",
+"py": "tiáojiàn",
+"en": "condition"
+},
+{
+"e": "🗒️",
+"fr": "le projet",
+"zh": "计划",
+"py": "jìhuà",
+"en": "plan / project"
+},
+{
+"e": "🤲",
+"fr": "la responsabilité",
+"zh": "责任",
+"py": "zérèn",
+"en": "responsibility"
+},
+{
+"e": "🗨️",
+"fr": "l'opinion",
+"zh": "意见",
+"py": "yìjiàn",
+"en": "opinion"
+},
+{
+"e": "🔁",
+"fr": "changer",
+"zh": "改变",
+"py": "gǎibiàn",
+"en": "to change"
+},
+{
+"e": "📣",
+"fr": "expliquer",
+"zh": "解释",
+"py": "jiěshì",
+"en": "to explain"
+},
+{
+"e": "✅",
+"fr": "accepter",
+"zh": "接受",
+"py": "jiēshòu",
+"en": "to accept"
+},
+{
+"e": "🙅",
+"fr": "refuser",
+"zh": "拒绝",
+"py": "jùjué",
+"en": "to refuse"
+},
+{
+"e": "🛠️",
+"fr": "résoudre",
+"zh": "解决",
+"py": "jiějué",
+"en": "to solve"
+},
+{
+"e": "🗂️",
+"fr": "organiser",
+"zh": "组织",
+"py": "zǔzhī",
+"en": "to organise"
+},
+{
+"e": "✔️",
+"fr": "décider",
+"zh": "决定",
+"py": "juédìng",
+"en": "to decide"
+},
+{
+"e": "📈",
+"fr": "augmenter",
+"zh": "增加",
+"py": "zēngjiā",
+"en": "to increase"
+},
+{
+"e": "📉",
+"fr": "diminuer",
+"zh": "减少",
+"py": "jiǎnshǎo",
+"en": "to decrease"
+},
+{
+"e": "💪",
+"fr": "réussir",
+"zh": "成功",
+"py": "chénggōng",
+"en": "to succeed"
+},
+{
+"e": "🫥",
+"fr": "oublier",
+"zh": "忘记",
+"py": "wàngjì",
+"en": "to forget"
+},
+{
+"e": "💭",
+"fr": "se souvenir",
+"zh": "记得",
+"py": "jìde",
+"en": "to remember"
+},
+{
+"e": "🙏",
+"fr": "remercier",
+"zh": "感谢",
+"py": "gǎnxiè",
+"en": "to thank"
+},
+{
+"e": "🎙️",
+"fr": "discuter",
+"zh": "讨论",
+"py": "tǎolùn",
+"en": "to discuss"
+},
+{
+"e": "🔍",
+"fr": "comparer",
+"zh": "比较",
+"py": "bǐjiào",
+"en": "to compare"
+},
+{
+"e": "🧪",
+"fr": "essayer",
+"zh": "试",
+"py": "shì",
+"en": "to try"
+},
+{
+"e": "🛡️",
+"fr": "protéger",
+"zh": "保护",
+"py": "bǎohù",
+"en": "to protect"
+},
+{
+"e": "👀",
+"fr": "faire attention",
+"zh": "注意",
+"py": "zhùyì",
+"en": "to pay attention"
+},
+{
+"e": "😰",
+"fr": "inquiet",
+"zh": "担心",
+"py": "dānxīn",
+"en": "worried"
+},
+{
+"e": "😌",
+"fr": "satisfait",
+"zh": "满意",
+"py": "mǎnyì",
+"en": "satisfied"
+},
+{
+"e": "😮",
+"fr": "surpris",
+"zh": "吃惊",
+"py": "chījīng",
+"en": "surprised"
+},
+{
+"e": "🧘",
+"fr": "patient",
+"zh": "耐心",
+"py": "nàixīn",
+"en": "patient"
+},
+{
+"e": "❗",
+"fr": "important",
+"zh": "重要",
+"py": "zhòngyào",
+"en": "important"
+},
+{
+"e": "🆗",
+"fr": "nécessaire",
+"zh": "必要",
+"py": "bìyào",
+"en": "necessary"
+},
+{
+"e": "🌟",
+"fr": "célèbre",
+"zh": "有名",
+"py": "yǒumíng",
+"en": "famous"
+},
+{
+"e": "🤷",
+"fr": "possible",
+"zh": "可能",
+"py": "kěnéng",
+"en": "possible"
+},
+{
+"e": "🔐",
+"fr": "sûr",
+"zh": "安全",
+"py": "ānquán",
+"en": "safe"
+},
+{
+"e": "☢️",
+"fr": "dangereux",
+"zh": "危险",
+"py": "wēixiǎn",
+"en": "dangerous"
+},
+{
+"e": "🏮",
+"fr": "traditionnel",
+"zh": "传统",
+"py": "chuántǒng",
+"en": "traditional"
+},
+{
+"e": "🆓",
+"fr": "gratuit",
+"zh": "免费",
+"py": "miǎnfèi",
+"en": "free (of charge)"
+}
+],
+"B2": [
+{
+"e": "🗣️",
+"fr": "la négociation",
+"zh": "谈判",
+"py": "tánpàn",
+"en": "negotiation"
+},
+{
+"e": "📑",
+"fr": "le contrat",
+"zh": "合同",
+"py": "hétong",
+"en": "contract"
+},
+{
+"e": "💹",
+"fr": "l'investissement",
+"zh": "投资",
+"py": "tóuzī",
+"en": "investment"
+},
+{
+"e": "🏁",
+"fr": "la concurrence",
+"zh": "竞争",
+"py": "jìngzhēng",
+"en": "competition"
+},
+{
+"e": "📢",
+"fr": "la publicité",
+"zh": "广告",
+"py": "guǎnggào",
+"en": "advertising"
+},
+{
+"e": "🧮",
+"fr": "le budget",
+"zh": "预算",
+"py": "yùsuàn",
+"en": "budget"
+},
+{
+"e": "📈",
+"fr": "la croissance",
+"zh": "增长",
+"py": "zēngzhǎng",
+"en": "growth"
+},
+{
+"e": "🌡️",
+"fr": "le réchauffement climatique",
+"zh": "全球变暖",
+"py": "quánqiú biànnuǎn",
+"en": "global warming"
+},
+{
+"e": "♻️",
+"fr": "le recyclage",
+"zh": "回收",
+"py": "huíshōu",
+"en": "recycling"
+},
+{
+"e": "⚡",
+"fr": "l'énergie",
+"zh": "能源",
+"py": "néngyuán",
+"en": "energy (resources)"
+},
+{
+"e": "🌫️",
+"fr": "la pollution",
+"zh": "污染",
+"py": "wūrǎn",
+"en": "pollution"
+},
+{
+"e": "🔬",
+"fr": "la recherche",
+"zh": "研究",
+"py": "yánjiū",
+"en": "research"
+},
+{
+"e": "🧬",
+"fr": "la découverte",
+"zh": "发现",
+"py": "fāxiàn",
+"en": "discovery"
+},
+{
+"e": "🤖",
+"fr": "l'intelligence artificielle",
+"zh": "人工智能",
+"py": "réngōng zhìnéng",
+"en": "artificial intelligence"
+},
+{
+"e": "🕶️",
+"fr": "la vie privée",
+"zh": "隐私",
+"py": "yǐnsī",
+"en": "privacy"
+},
+{
+"e": "📡",
+"fr": "les médias",
+"zh": "媒体",
+"py": "méitǐ",
+"en": "media"
+},
+{
+"e": "🗞️",
+"fr": "l'information",
+"zh": "信息",
+"py": "xìnxī",
+"en": "information"
+},
+{
+"e": "🎭",
+"fr": "l'état d'esprit",
+"zh": "心态",
+"py": "xīntài",
+"en": "mindset"
+},
+{
+"e": "⚖️",
+"fr": "la justice",
+"zh": "公正",
+"py": "gōngzhèng",
+"en": "justice / fairness"
+},
+{
+"e": "🗳️",
+"fr": "l'élection",
+"zh": "选举",
+"py": "xuǎnjǔ",
+"en": "election"
+},
+{
+"e": "🌏",
+"fr": "la mondialisation",
+"zh": "全球化",
+"py": "quánqiúhuà",
+"en": "globalisation"
+},
+{
+"e": "🎓",
+"fr": "l'enseignement supérieur",
+"zh": "高等教育",
+"py": "gāoděng jiàoyù",
+"en": "higher education"
+},
+{
+"e": "🔎",
+"fr": "l'enquête",
+"zh": "调查",
+"py": "diàochá",
+"en": "survey / investigation"
+},
+{
+"e": "📌",
+"fr": "la priorité",
+"zh": "优先事项",
+"py": "yōuxiān shìxiàng",
+"en": "priority"
+},
+{
+"e": "🧱",
+"fr": "l'obstacle",
+"zh": "障碍",
+"py": "zhàng'ài",
+"en": "obstacle"
+},
+{
+"e": "💥",
+"fr": "la crise",
+"zh": "危机",
+"py": "wēijī",
+"en": "crisis"
+},
+{
+"e": "☯️",
+"fr": "l'équilibre",
+"zh": "平衡",
+"py": "pínghéng",
+"en": "balance"
+},
+{
+"e": "🔗",
+"fr": "la relation",
+"zh": "关系",
+"py": "guānxi",
+"en": "relationship"
+},
+{
+"e": "🤝",
+"fr": "la confiance",
+"zh": "信任",
+"py": "xìnrèn",
+"en": "trust"
+},
+{
+"e": "♟️",
+"fr": "la stratégie",
+"zh": "战略",
+"py": "zhànlüè",
+"en": "strategy"
+},
+{
+"e": "🧪",
+"fr": "l'hypothèse",
+"zh": "假设",
+"py": "jiǎshè",
+"en": "hypothesis"
+},
+{
+"e": "📐",
+"fr": "la méthode",
+"zh": "方法",
+"py": "fāngfǎ",
+"en": "method"
+},
+{
+"e": "📊",
+"fr": "la statistique",
+"zh": "统计",
+"py": "tǒngjì",
+"en": "statistics"
+},
+{
+"e": "💡",
+"fr": "l'innovation",
+"zh": "创新",
+"py": "chuàngxīn",
+"en": "innovation"
+},
+{
+"e": "🦎",
+"fr": "s'adapter",
+"zh": "适应",
+"py": "shìyìng",
+"en": "to adapt"
+},
+{
+"e": "🏗️",
+"fr": "améliorer",
+"zh": "改善",
+"py": "gǎishàn",
+"en": "to improve"
+},
+{
+"e": "📉",
+"fr": "réduire",
+"zh": "降低",
+"py": "jiàngdī",
+"en": "to reduce / lower"
+},
+{
+"e": "🧾",
+"fr": "analyser",
+"zh": "分析",
+"py": "fēnxī",
+"en": "to analyse"
+},
+{
+"e": "🎯",
+"fr": "atteindre",
+"zh": "达到",
+"py": "dádào",
+"en": "to reach / achieve"
+},
+{
+"e": "🙋",
+"fr": "proposer",
+"zh": "提议",
+"py": "tíyì",
+"en": "to propose"
+},
+{
+"e": "🛑",
+"fr": "empêcher",
+"zh": "防止",
+"py": "fángzhǐ",
+"en": "to prevent"
+},
+{
+"e": "🧷",
+"fr": "garantir",
+"zh": "保证",
+"py": "bǎozhèng",
+"en": "to guarantee"
+},
+{
+"e": "🔍",
+"fr": "évaluer",
+"zh": "评估",
+"py": "pínggū",
+"en": "to evaluate"
+},
+{
+"e": "🪢",
+"fr": "dépendre de",
+"zh": "取决于",
+"py": "qǔjué yú",
+"en": "to depend on"
+},
+{
+"e": "🌀",
+"fr": "influencer",
+"zh": "影响",
+"py": "yǐngxiǎng",
+"en": "to influence"
+},
+{
+"e": "🚀",
+"fr": "promouvoir",
+"zh": "促进",
+"py": "cùjìn",
+"en": "to promote"
+},
+{
+"e": "👊",
+"fr": "critiquer",
+"zh": "批评",
+"py": "pīpíng",
+"en": "to criticise"
+},
+{
+"e": "🤔",
+"fr": "douter",
+"zh": "怀疑",
+"py": "huáiyí",
+"en": "to doubt"
+},
+{
+"e": "🧐",
+"fr": "convaincre",
+"zh": "说服",
+"py": "shuōfú",
+"en": "to convince"
+},
+{
+"e": "🌱",
+"fr": "durable",
+"zh": "可持续",
+"py": "kěchíxù",
+"en": "sustainable"
+},
+{
+"e": "💎",
+"fr": "efficace",
+"zh": "有效",
+"py": "yǒuxiào",
+"en": "effective"
+},
+{
+"e": "🧊",
+"fr": "objectif",
+"zh": "客观",
+"py": "kèguān",
+"en": "objective (adj.)"
+},
+{
+"e": "🔥",
+"fr": "subjectif",
+"zh": "主观",
+"py": "zhǔguān",
+"en": "subjective"
+},
+{
+"e": "🕸️",
+"fr": "complexe",
+"zh": "复杂",
+"py": "fùzá",
+"en": "complex"
+},
+{
+"e": "🪶",
+"fr": "flexible",
+"zh": "灵活",
+"py": "línghuó",
+"en": "flexible"
+},
+{
+"e": "📏",
+"fr": "précis",
+"zh": "准确",
+"py": "zhǔnquè",
+"en": "precise / accurate"
+},
+{
+"e": "🧍",
+"fr": "indépendant",
+"zh": "独立",
+"py": "dúlì",
+"en": "independent"
+},
+{
+"e": "⏳",
+"fr": "temporaire",
+"zh": "暂时",
+"py": "zànshí",
+"en": "temporary"
+},
+{
+"e": "♾️",
+"fr": "permanent",
+"zh": "永久",
+"py": "yǒngjiǔ",
+"en": "permanent"
+},
+{
+"e": "🚧",
+"fr": "inévitable",
+"zh": "不可避免",
+"py": "bùkě bìmiǎn",
+"en": "inevitable"
+},
+{
+"e": "✨",
+"fr": "remarquable",
+"zh": "显著",
+"py": "xiǎnzhù",
+"en": "remarkable / significant"
+},
+{
+"e": "🫂",
+"fr": "solidaire",
+"zh": "团结",
+"py": "tuánjié",
+"en": "united / in solidarity"
+}
+],
+"C1": [
+{
+"e": "🧬",
+"fr": "la cause",
+"zh": "原因",
+"py": "yuányīn",
+"en": "cause"
+},
+{
+"e": "🌊",
+"fr": "l'impact",
+"zh": "影响",
+"py": "yǐngxiǎng",
+"en": "impact"
+},
+{
+"e": "📜",
+"fr": "la réglementation",
+"zh": "法规",
+"py": "fǎguī",
+"en": "regulation"
+},
+{
+"e": "🧭",
+"fr": "l'approche",
+"zh": "思路",
+"py": "sīlù",
+"en": "approach"
+},
+{
+"e": "🔭",
+"fr": "le point de vue",
+"zh": "观点",
+"py": "guāndiǎn",
+"en": "point of view"
+},
+{
+"e": "🧱",
+"fr": "le fondement",
+"zh": "基础",
+"py": "jīchǔ",
+"en": "foundation"
+},
+{
+"e": "🏗️",
+"fr": "les infrastructures",
+"zh": "基础设施",
+"py": "jīchǔ shèshī",
+"en": "infrastructure"
+},
+{
+"e": "🗳️",
+"fr": "la démocratie",
+"zh": "民主",
+"py": "mínzhǔ",
+"en": "democracy"
+},
+{
+"e": "👑",
+"fr": "la souveraineté",
+"zh": "主权",
+"py": "zhǔquán",
+"en": "sovereignty"
+},
+{
+"e": "📉",
+"fr": "la récession",
+"zh": "经济衰退",
+"py": "jīngjì shuāituì",
+"en": "recession"
+},
+{
+"e": "🧾",
+"fr": "l'impôt",
+"zh": "税",
+"py": "shuì",
+"en": "tax"
+},
+{
+"e": "💸",
+"fr": "l'inflation",
+"zh": "通货膨胀",
+"py": "tōnghuò péngzhàng",
+"en": "inflation"
+},
+{
+"e": "🏦",
+"fr": "la dette",
+"zh": "债务",
+"py": "zhàiwù",
+"en": "debt"
+},
+{
+"e": "🛍️",
+"fr": "la demande",
+"zh": "需求",
+"py": "xūqiú",
+"en": "demand"
+},
+{
+"e": "📦",
+"fr": "l'offre",
+"zh": "供应",
+"py": "gōngyìng",
+"en": "supply"
+},
+{
+"e": "🧑‍⚖️",
+"fr": "le jugement",
+"zh": "判决",
+"py": "pànjué",
+"en": "verdict"
+},
+{
+"e": "🕊️",
+"fr": "la réconciliation",
+"zh": "和解",
+"py": "héjiě",
+"en": "reconciliation"
+},
+{
+"e": "🤲",
+"fr": "l'égalité",
+"zh": "平等",
+"py": "píngděng",
+"en": "equality"
+},
+{
+"e": "🌈",
+"fr": "la diversité",
+"zh": "多样性",
+"py": "duōyàngxìng",
+"en": "diversity"
+},
+{
+"e": "🧠",
+"fr": "la prise de conscience",
+"zh": "意识",
+"py": "yìshí",
+"en": "awareness"
+},
+{
+"e": "🎓",
+"fr": "l'expertise",
+"zh": "专业知识",
+"py": "zhuānyè zhīshi",
+"en": "expertise"
+},
+{
+"e": "🔁",
+"fr": "le compromis",
+"zh": "妥协",
+"py": "tuǒxié",
+"en": "compromise"
+},
+{
+"e": "🗝️",
+"fr": "la condition préalable",
+"zh": "前提",
+"py": "qiántí",
+"en": "prerequisite"
+},
+{
+"e": "🌀",
+"fr": "la contradiction",
+"zh": "矛盾",
+"py": "máodùn",
+"en": "contradiction"
+},
+{
+"e": "🔮",
+"fr": "la prévision",
+"zh": "预测",
+"py": "yùcè",
+"en": "forecast"
+},
+{
+"e": "🎚️",
+"fr": "l'ampleur",
+"zh": "规模",
+"py": "guīmó",
+"en": "scale, extent"
+},
+{
+"e": "🪜",
+"fr": "la hiérarchie",
+"zh": "等级制度",
+"py": "děngjí zhìdù",
+"en": "hierarchy"
+},
+{
+"e": "🫂",
+"fr": "la solidarité",
+"zh": "团结",
+"py": "tuánjié",
+"en": "solidarity"
+},
+{
+"e": "🧐",
+"fr": "remettre en question",
+"zh": "质疑",
+"py": "zhìyí",
+"en": "to question"
+},
+{
+"e": "🔍",
+"fr": "vérifier",
+"zh": "核实",
+"py": "héshí",
+"en": "to verify"
+},
+{
+"e": "🪢",
+"fr": "relier",
+"zh": "联系",
+"py": "liánxì",
+"en": "to link"
+},
+{
+"e": "🧗",
+"fr": "surmonter",
+"zh": "克服",
+"py": "kèfú",
+"en": "to overcome"
+},
+{
+"e": "📢",
+"fr": "souligner",
+"zh": "强调",
+"py": "qiángdiào",
+"en": "to emphasise"
+},
+{
+"e": "🧭",
+"fr": "tenir compte de",
+"zh": "考虑",
+"py": "kǎolǜ",
+"en": "to take into account"
+},
+{
+"e": "🫳",
+"fr": "négliger",
+"zh": "忽视",
+"py": "hūshì",
+"en": "to neglect"
+},
+{
+"e": "⚔️",
+"fr": "contredire",
+"zh": "反驳",
+"py": "fǎnbó",
+"en": "to contradict"
+},
+{
+"e": "🛠️",
+"fr": "mettre en œuvre",
+"zh": "实施",
+"py": "shíshī",
+"en": "to implement"
+},
+{
+"e": "🗃️",
+"fr": "gérer",
+"zh": "管理",
+"py": "guǎnlǐ",
+"en": "to manage"
+},
+{
+"e": "🔧",
+"fr": "optimiser",
+"zh": "优化",
+"py": "yōuhuà",
+"en": "to optimise"
+},
+{
+"e": "🤐",
+"fr": "dissimuler",
+"zh": "隐瞒",
+"py": "yǐnmán",
+"en": "to conceal"
+},
+{
+"e": "🪞",
+"fr": "refléter",
+"zh": "反映",
+"py": "fǎnyìng",
+"en": "to reflect"
+},
+{
+"e": "🧮",
+"fr": "estimer",
+"zh": "估计",
+"py": "gūjì",
+"en": "to estimate"
+},
+{
+"e": "🌫️",
+"fr": "ambigu",
+"zh": "模棱两可",
+"py": "móléngliǎngkě",
+"en": "ambiguous"
+},
+{
+"e": "🧘",
+"fr": "serein",
+"zh": "冷静",
+"py": "lěngjìng",
+"en": "composed, calm"
+},
+{
+"e": "🧩",
+"fr": "exhaustif",
+"zh": "全面",
+"py": "quánmiàn",
+"en": "comprehensive"
+},
+{
+"e": "💎",
+"fr": "essentiel",
+"zh": "至关重要",
+"py": "zhìguān zhòngyào",
+"en": "essential"
+},
+{
+"e": "👌",
+"fr": "approprié",
+"zh": "适当",
+"py": "shìdàng",
+"en": "appropriate"
+},
+{
+"e": "🔥",
+"fr": "controversé",
+"zh": "有争议",
+"py": "yǒu zhēngyì",
+"en": "controversial"
+},
+{
+"e": "☁️",
+"fr": "vague",
+"zh": "含糊",
+"py": "hánhu",
+"en": "vague"
+},
+{
+"e": "🪶",
+"fr": "superflu",
+"zh": "多余",
+"py": "duōyú",
+"en": "superfluous"
+},
+{
+"e": "🏛️",
+"fr": "fondamental",
+"zh": "根本",
+"py": "gēnběn",
+"en": "fundamental"
+},
+{
+"e": "⏳",
+"fr": "à long terme",
+"zh": "长期",
+"py": "chángqī",
+"en": "long-term"
+},
+{
+"e": "⚡",
+"fr": "à court terme",
+"zh": "短期",
+"py": "duǎnqī",
+"en": "short-term"
+},
+{
+"e": "🌐",
+"fr": "mondial",
+"zh": "全球",
+"py": "quánqiú",
+"en": "worldwide"
+},
+{
+"e": "👁️",
+"fr": "évident",
+"zh": "明显",
+"py": "míngxiǎn",
+"en": "obvious"
+},
+{
+"e": "➡️",
+"fr": "inévitablement",
+"zh": "必然",
+"py": "bìrán",
+"en": "inevitably"
+},
+{
+"e": "🤏",
+"fr": "léger",
+"zh": "轻微",
+"py": "qīngwēi",
+"en": "slight"
+},
+{
+"e": "📜",
+"fr": "juridique",
+"zh": "法律上的",
+"py": "fǎlǜ shang de",
+"en": "legal"
+},
+{
+"e": "🙃",
+"fr": "ironique",
+"zh": "讽刺",
+"py": "fěngcì",
+"en": "ironic"
+},
+{
+"e": "🔄",
+"fr": "néanmoins",
+"zh": "然而",
+"py": "rán'ér",
+"en": "nevertheless"
+},
+{
+"e": "➕",
+"fr": "en outre",
+"zh": "此外",
+"py": "cǐwài",
+"en": "furthermore"
+},
+{
+"e": "🔍",
+"fr": "notamment",
+"zh": "尤其",
+"py": "yóuqí",
+"en": "in particular"
+},
+{
+"e": "🧷",
+"fr": "par conséquent",
+"zh": "因此",
+"py": "yīncǐ",
+"en": "consequently"
+},
+{
+"e": "🌗",
+"fr": "tandis que",
+"zh": "而",
+"py": "ér",
+"en": "whereas"
+},
+{
+"e": "❔",
+"fr": "dans quelle mesure",
+"zh": "在多大程度上",
+"py": "zài duō dà chéngdù shang",
+"en": "to what extent"
+},
+{
+"e": "🗺️",
+"fr": "le contexte",
+"zh": "背景",
+"py": "bèijǐng",
+"en": "context / background"
+},
+{
+"e": "🔭",
+"fr": "la perspective",
+"zh": "角度",
+"py": "jiǎodù",
+"en": "perspective / angle"
+},
+{
+"e": "⚙️",
+"fr": "le mécanisme",
+"zh": "机制",
+"py": "jīzhì",
+"en": "mechanism"
+},
+{
+"e": "🏛️",
+"fr": "l'institution",
+"zh": "机构",
+"py": "jīgòu",
+"en": "institution / body"
+},
+{
+"e": "📜",
+"fr": "la politique publique",
+"zh": "政策",
+"py": "zhèngcè",
+"en": "(public) policy"
+},
+{
+"e": "🤝",
+"fr": "la coopération",
+"zh": "合作",
+"py": "hézuò",
+"en": "cooperation / partnership"
+},
+{
+"e": "🔄",
+"fr": "l'interaction",
+"zh": "互动",
+"py": "hùdòng",
+"en": "interaction"
+},
+{
+"e": "⛓️",
+"fr": "la contrainte",
+"zh": "限制",
+"py": "xiànzhì",
+"en": "constraint / restriction"
+},
+{
+"e": "🌉",
+"fr": "la transition",
+"zh": "转型",
+"py": "zhuǎnxíng",
+"en": "transition / transformation"
+},
+{
+"e": "🧱",
+"fr": "le cadre",
+"zh": "框架",
+"py": "kuàngjià",
+"en": "framework"
+},
+{
+"e": "📏",
+"fr": "la norme",
+"zh": "标准",
+"py": "biāozhǔn",
+"en": "standard / norm"
+},
+{
+"e": "🔍",
+"fr": "la transparence",
+"zh": "透明度",
+"py": "tòumíngdù",
+"en": "transparency"
+},
+{
+"e": "🧪",
+"fr": "l'expérience scientifique",
+"zh": "实验",
+"py": "shíyàn",
+"en": "experiment"
+},
+{
+"e": "💰",
+"fr": "la rentabilité",
+"zh": "盈利能力",
+"py": "yínglì nénglì",
+"en": "profitability"
+},
+{
+"e": "🏚️",
+"fr": "la pauvreté",
+"zh": "贫困",
+"py": "pínkùn",
+"en": "poverty"
+},
+{
+"e": "⚖️",
+"fr": "l'inégalité",
+"zh": "不平等",
+"py": "bù píngděng",
+"en": "inequality"
+},
+{
+"e": "🛡️",
+"fr": "la protection sociale",
+"zh": "社会保障",
+"py": "shèhuì bǎozhàng",
+"en": "social security"
+},
+{
+"e": "🌾",
+"fr": "la sécurité alimentaire",
+"zh": "粮食安全",
+"py": "liángshi ānquán",
+"en": "food security"
+},
+{
+"e": "🦋",
+"fr": "la biodiversité",
+"zh": "生物多样性",
+"py": "shēngwù duōyàngxìng",
+"en": "biodiversity"
+},
+{
+"e": "🌋",
+"fr": "la catastrophe naturelle",
+"zh": "自然灾害",
+"py": "zìrán zāihài",
+"en": "natural disaster"
+},
+{
+"e": "🏙️",
+"fr": "l'urbanisation",
+"zh": "城市化",
+"py": "chéngshìhuà",
+"en": "urbanisation"
+},
+{
+"e": "🪪",
+"fr": "l'identité",
+"zh": "身份",
+"py": "shēnfèn",
+"en": "identity"
+},
+{
+"e": "🏯",
+"fr": "le patrimoine",
+"zh": "遗产",
+"py": "yíchǎn",
+"en": "heritage"
+},
+{
+"e": "🎤",
+"fr": "le discours",
+"zh": "演讲",
+"py": "yǎnjiǎng",
+"en": "speech"
+},
+{
+"e": "✒️",
+"fr": "l'argument",
+"zh": "论点",
+"py": "lùndiǎn",
+"en": "argument (point)"
+},
+{
+"e": "🧾",
+"fr": "la preuve",
+"zh": "证据",
+"py": "zhèngjù",
+"en": "evidence / proof"
+},
+{
+"e": "🤞",
+"fr": "l'engagement",
+"zh": "承诺",
+"py": "chéngnuò",
+"en": "commitment / promise"
+},
+{
+"e": "💢",
+"fr": "le conflit",
+"zh": "冲突",
+"py": "chōngtū",
+"en": "conflict"
+},
+{
+"e": "🛠️",
+"fr": "la réforme",
+"zh": "改革",
+"py": "gǎigé",
+"en": "reform"
+},
+{
+"e": "🧱",
+"fr": "renforcer",
+"zh": "加强",
+"py": "jiāqiáng",
+"en": "to strengthen"
+},
+{
+"e": "🪓",
+"fr": "affaiblir",
+"zh": "削弱",
+"py": "xuēruò",
+"en": "to weaken"
+},
+{
+"e": "🎛️",
+"fr": "coordonner",
+"zh": "协调",
+"py": "xiétiáo",
+"en": "to coordinate"
+},
+{
+"e": "🚫",
+"fr": "exclure",
+"zh": "排除",
+"py": "páichú",
+"en": "to exclude / rule out"
+},
+{
+"e": "🔀",
+"fr": "transformer",
+"zh": "转变",
+"py": "zhuǎnbiàn",
+"en": "to transform"
+},
+{
+"e": "🧩",
+"fr": "intégrer",
+"zh": "整合",
+"py": "zhěnghé",
+"en": "to integrate"
+},
+{
+"e": "🌱",
+"fr": "favoriser",
+"zh": "有利于",
+"py": "yǒulì yú",
+"en": "to favour / be good for"
+},
+{
+"e": "🔥",
+"fr": "aggraver",
+"zh": "加剧",
+"py": "jiājù",
+"en": "to aggravate / intensify"
+},
+{
+"e": "🩹",
+"fr": "atténuer",
+"zh": "缓解",
+"py": "huǎnjiě",
+"en": "to ease / alleviate"
+},
+{
+"e": "🔎",
+"fr": "examiner",
+"zh": "审查",
+"py": "shěnchá",
+"en": "to examine / review"
+},
+{
+"e": "⚪",
+"fr": "neutre",
+"zh": "中立",
+"py": "zhōnglì",
+"en": "neutral"
+},
+{
+"e": "🌫️",
+"fr": "flou",
+"zh": "模糊",
+"py": "móhu",
+"en": "vague / blurry"
+},
+{
+"e": "🎯",
+"fr": "pertinent",
+"zh": "相关",
+"py": "xiāngguān",
+"en": "relevant"
+},
+{
+"e": "🪨",
+"fr": "fiable",
+"zh": "可靠",
+"py": "kěkào",
+"en": "reliable"
+},
+{
+"e": "🔗",
+"fr": "cohérent",
+"zh": "一致",
+"py": "yízhì",
+"en": "consistent"
+},
+{
+"e": "🕰️",
+"fr": "obsolète",
+"zh": "过时",
+"py": "guòshí",
+"en": "outdated / obsolete"
+},
+{
+"e": "🐘",
+"fr": "considérable",
+"zh": "巨大",
+"py": "jùdà",
+"en": "huge / considerable"
+},
+{
+"e": "🧷",
+"fr": "provisoire",
+"zh": "临时",
+"py": "línshí",
+"en": "provisional / makeshift"
+}
+],
+"C2": [
+{
+"e": "🪞",
+"fr": "la nuance",
+"zh": "细微差别",
+"py": "xìwēi chābié",
+"en": "nuance"
+},
+{
+"e": "🎭",
+"fr": "l'hypocrisie",
+"zh": "虚伪",
+"py": "xūwěi",
+"en": "hypocrisy"
+},
+{
+"e": "🗣️",
+"fr": "l'éloquence",
+"zh": "口才",
+"py": "kǒucái",
+"en": "eloquence"
+},
+{
+"e": "🏔️",
+"fr": "la persévérance",
+"zh": "毅力",
+"py": "yìlì",
+"en": "perseverance / willpower"
+},
+{
+"e": "🫡",
+"fr": "l'intégrité",
+"zh": "正直",
+"py": "zhèngzhí",
+"en": "integrity / uprightness"
+},
+{
+"e": "👑",
+"fr": "la légitimité",
+"zh": "合法性",
+"py": "héfǎxìng",
+"en": "legitimacy"
+},
+{
+"e": "🗡️",
+"fr": "la vengeance",
+"zh": "报复",
+"py": "bàofù",
+"en": "revenge / retaliation"
+},
+{
+"e": "♾️",
+"fr": "le paradoxe",
+"zh": "悖论",
+"py": "bèilùn",
+"en": "paradox"
+},
+{
+"e": "🌈",
+"fr": "l'utopie",
+"zh": "乌托邦",
+"py": "wūtuōbāng",
+"en": "utopia"
+},
+{
+"e": "🎲",
+"fr": "l'incertitude",
+"zh": "不确定性",
+"py": "bú quèdìngxìng",
+"en": "uncertainty"
+},
+{
+"e": "📿",
+"fr": "le dogme",
+"zh": "教条",
+"py": "jiàotiáo",
+"en": "dogma"
+},
+{
+"e": "🌅",
+"fr": "l'essor",
+"zh": "兴起",
+"py": "xīngqǐ",
+"en": "rise / boom"
+},
+{
+"e": "🌪️",
+"fr": "le bouleversement",
+"zh": "剧变",
+"py": "jùbiàn",
+"en": "upheaval"
+},
+{
+"e": "🕳️",
+"fr": "la faille",
+"zh": "漏洞",
+"py": "lòudòng",
+"en": "loophole / flaw"
+},
+{
+"e": "🧲",
+"fr": "l'attrait",
+"zh": "吸引力",
+"py": "xīyǐnlì",
+"en": "appeal / attraction"
+},
+{
+"e": "🙏",
+"fr": "la gratitude",
+"zh": "感激",
+"py": "gǎnjī",
+"en": "gratitude"
+},
+{
+"e": "🥶",
+"fr": "l'indifférence",
+"zh": "冷漠",
+"py": "lěngmò",
+"en": "indifference / coldness"
+},
+{
+"e": "🪤",
+"fr": "le piège",
+"zh": "陷阱",
+"py": "xiànjǐng",
+"en": "trap"
+},
+{
+"e": "🌗",
+"fr": "le dilemme",
+"zh": "两难",
+"py": "liǎngnán",
+"en": "dilemma"
+},
+{
+"e": "🦉",
+"fr": "la sagesse",
+"zh": "智慧",
+"py": "zhìhuì",
+"en": "wisdom"
+},
+{
+"e": "🧿",
+"fr": "le préjugé",
+"zh": "偏见",
+"py": "piānjiàn",
+"en": "prejudice / bias"
+},
+{
+"e": "🎙️",
+"fr": "la rhétorique",
+"zh": "修辞",
+"py": "xiūcí",
+"en": "rhetoric"
+},
+{
+"e": "🧩",
+"fr": "l'ambiguïté",
+"zh": "歧义",
+"py": "qíyì",
+"en": "ambiguity (of meaning)"
+},
+{
+"e": "💡",
+"fr": "appréhender",
+"zh": "领会",
+"py": "lǐnghuì",
+"en": "to grasp / comprehend"
+},
+{
+"e": "📝",
+"fr": "élaborer",
+"zh": "制定",
+"py": "zhìdìng",
+"en": "to draw up / formulate"
+},
+{
+"e": "🧯",
+"fr": "enrayer",
+"zh": "遏制",
+"py": "èzhì",
+"en": "to curb / contain"
+},
+{
+"e": "🎐",
+"fr": "susciter",
+"zh": "引起",
+"py": "yǐnqǐ",
+"en": "to arouse / give rise to"
+},
+{
+"e": "🌬️",
+"fr": "dissiper",
+"zh": "消除",
+"py": "xiāochú",
+"en": "to dispel / eliminate"
+},
+{
+"e": "🕵️",
+"fr": "déceler",
+"zh": "察觉",
+"py": "chájué",
+"en": "to detect / perceive"
+},
+{
+"e": "🚧",
+"fr": "entraver",
+"zh": "阻碍",
+"py": "zǔ'ài",
+"en": "to hinder / obstruct"
+},
+{
+"e": "🌻",
+"fr": "s'épanouir",
+"zh": "蓬勃发展",
+"py": "péngbó fāzhǎn",
+"en": "to flourish / thrive"
+},
+{
+"e": "📢",
+"fr": "préconiser",
+"zh": "主张",
+"py": "zhǔzhāng",
+"en": "to advocate"
+},
+{
+"e": "🗝️",
+"fr": "déchiffrer",
+"zh": "破解",
+"py": "pòjiě",
+"en": "to decipher / crack"
+},
+{
+"e": "🫧",
+"fr": "éphémère",
+"zh": "短暂",
+"py": "duǎnzàn",
+"en": "ephemeral / brief"
+},
+{
+"e": "🗿",
+"fr": "inébranlable",
+"zh": "坚定不移",
+"py": "jiāndìng bù yí",
+"en": "unshakeable / steadfast"
+},
+{
+"e": "🪶",
+"fr": "subtil",
+"zh": "微妙",
+"py": "wēimiào",
+"en": "subtle / delicate"
+},
+{
+"e": "🎩",
+"fr": "prétentieux",
+"zh": "自负",
+"py": "zìfù",
+"en": "conceited / pretentious"
+},
+{
+"e": "🌀",
+"fr": "insaisissable",
+"zh": "难以捉摸",
+"py": "nányǐ zhuōmō",
+"en": "elusive / unpredictable"
+},
+{
+"e": "⚡",
+"fr": "véhément",
+"zh": "激烈",
+"py": "jīliè",
+"en": "vehement / fierce"
+},
+{
+"e": "🧭",
+"fr": "pragmatique",
+"zh": "务实",
+"py": "wùshí",
+"en": "pragmatic"
+},
+{
+"e": "🕯️",
+"fr": "implicite",
+"zh": "含蓄",
+"py": "hánxù",
+"en": "implicit / understated"
+},
+{
+"e": "📣",
+"fr": "explicite",
+"zh": "明确",
+"py": "míngquè",
+"en": "explicit / clear"
+},
+{
+"e": "🪨",
+"fr": "immuable",
+"zh": "一成不变",
+"py": "yì chéng bú biàn",
+"en": "immutable / unchanging"
+},
+{
+"e": "💎",
+"fr": "raffiné",
+"zh": "精致",
+"py": "jīngzhì",
+"en": "refined / exquisite"
+},
+{
+"e": "🌑",
+"fr": "obscur",
+"zh": "晦涩",
+"py": "huìsè",
+"en": "obscure / abstruse"
+},
+{
+"e": "🐦",
+"fr": "faire d'une pierre deux coups",
+"zh": "一举两得",
+"py": "yì jǔ liǎng dé",
+"en": "kill two birds with one stone"
+},
+{
+"e": "🐍",
+"fr": "en faire trop",
+"zh": "画蛇添足",
+"py": "huà shé tiān zú",
+"en": "overdo it (lit. draw legs on a snake)"
+},
+{
+"e": "🪜",
+"fr": "pas à pas",
+"zh": "循序渐进",
+"py": "xúnxù jiànjìn",
+"en": "step by step, in an orderly way"
+},
+{
+"e": "🎯",
+"fr": "mettre le doigt dessus",
+"zh": "一针见血",
+"py": "yì zhēn jiàn xiě",
+"en": "hit the nail on the head"
+},
+{
+"e": "🌦️",
+"fr": "après la pluie, le beau temps",
+"zh": "雨过天晴",
+"py": "yǔ guò tiān qíng",
+"en": "every cloud has a silver lining"
+}
+]
+}
+}

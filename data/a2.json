@@ -1,0 +1,1010 @@
+{
+"level": "A2",
+"units": [
+{
+"id": "a2u1",
+"lv": "A2",
+"t": "Chuyện đã xảy ra",
+"tfr": "Le passé",
+"tzh": "过去",
+"tpy": "guòqù",
+"e": "🕰️",
+"d": "Kể lại việc đã làm: hôm qua, cuối tuần, năm ngoái.",
+"items": [
+{
+"e": "🍽️",
+"fr": "J'ai déjà mangé.",
+"zh": "我 已经 吃 了。",
+"py": "wǒ yǐjīng chī le.",
+"en": "I've already eaten.",
+"g": "Passé composé = avoir + phân từ quá khứ (manger → mangé). Trung: động từ + 了 báo việc đã xong; 已经 = đã."
+},
+{
+"e": "🎬",
+"fr": "Hier, j'ai vu un film.",
+"zh": "昨天 我 看 了 一 部 电影。",
+"py": "zuótiān wǒ kàn le yí bù diànyǐng.",
+"en": "Yesterday I watched a film.",
+"g": "vu là phân từ của voir (bất quy tắc). 部 là lượng từ cho phim; 了 đứng ngay sau động từ khi tân ngữ có số lượng."
+},
+{
+"e": "🚆",
+"fr": "Je suis allé à Paris.",
+"zh": "我 去 了 巴黎。",
+"py": "wǒ qù le Bālí.",
+"en": "I went to Paris.",
+"g": "Một số động từ chuyển động (aller, venir, partir, sortir…) dùng être thay avoir. Người nói là nữ thì viết allée."
+},
+{
+"e": "🌏",
+"fr": "Je suis déjà allé en Chine.",
+"zh": "我 去 过 中国。",
+"py": "wǒ qù guo Zhōngguó.",
+"en": "I have been to China.",
+"g": "过 sau động từ = đã từng (nói về trải nghiệm). Pháp dùng déjà = đã từng, rồi."
+},
+{
+"e": "🦆",
+"fr": "Je n'ai jamais mangé de canard laqué.",
+"zh": "我 没 吃 过 烤鸭。",
+"py": "wǒ méi chī guo kǎoyā.",
+"en": "I've never eaten Peking duck.",
+"g": "Phủ định việc đã qua dùng 没, không dùng 不. Pháp: ne … jamais = chưa bao giờ; sau phủ định, un/une/du đổi thành de."
+},
+{
+"e": "📅",
+"fr": "la semaine dernière",
+"zh": "上 个 星期",
+"py": "shàng ge xīngqī",
+"en": "last week",
+"g": "上 = trước, 下 = sau: 下个星期 = tuần sau. Pháp: dernier (vừa qua), prochain (tới)."
+},
+{
+"e": "🗓️",
+"fr": "l'année dernière",
+"zh": "去年",
+"py": "qùnián",
+"en": "last year",
+"g": "今年 = năm nay, 明年 = năm sau."
+},
+{
+"e": "⏳",
+"fr": "il y a deux jours",
+"zh": "两 天 前",
+"py": "liǎng tiān qián",
+"en": "two days ago",
+"g": "il y a + khoảng thời gian = cách đây. Trung: khoảng thời gian + 前. Đếm dùng 两, không dùng 二."
+},
+{
+"e": "❓",
+"fr": "Qu'est-ce que tu as fait ce week-end ?",
+"zh": "你 周末 做 了 什么？",
+"py": "nǐ zhōumò zuò le shénme?",
+"en": "What did you do this weekend?",
+"g": "fait là phân từ của faire."
+},
+{
+"e": "😮‍💨",
+"fr": "J'étais fatigué.",
+"zh": "我 当时 很 累。",
+"py": "wǒ dāngshí hěn lèi.",
+"en": "I was tired.",
+"g": "Imparfait (j'étais) tả trạng thái, bối cảnh trong quá khứ; passé composé kể hành động. Tiếng Trung không chia thì, dùng từ chỉ thời gian như 当时 (lúc đó)."
+}
+]
+},
+{
+"id": "a2u2",
+"lv": "A2",
+"t": "Kế hoạch & tương lai",
+"tfr": "Les projets",
+"tzh": "计划",
+"tpy": "jìhuà",
+"e": "🗺️",
+"d": "Nói việc sắp làm, rủ rê, nhận lời và từ chối.",
+"items": [
+{
+"e": "💼",
+"fr": "Demain, je vais travailler.",
+"zh": "明天 我 要 上班。",
+"py": "míngtiān wǒ yào shàngbān.",
+"en": "Tomorrow I'm going to work.",
+"g": "Futur proche: aller + động từ nguyên mẫu = sắp làm gì. 要 + động từ = sẽ, sắp."
+},
+{
+"e": "✈️",
+"fr": "Je vais voyager en France.",
+"zh": "我 要 去 法国 旅行。",
+"py": "wǒ yào qù Fǎguó lǚxíng.",
+"en": "I'm going to travel to France.",
+"g": "en + nước giống cái (en France), au + nước giống đực (au Japon). Trung: 去 + nơi + việc làm ở đó."
+},
+{
+"e": "🌧️",
+"fr": "Il va pleuvoir.",
+"zh": "要 下雨 了。",
+"py": "yào xià yǔ le.",
+"en": "It's going to rain.",
+"g": "Khung 要 … 了 = sắp … rồi."
+},
+{
+"e": "🎓",
+"fr": "L'année prochaine, j'étudierai à l'étranger.",
+"zh": "明年 我 会 去 国外 读书。",
+"py": "míngnián wǒ huì qù guówài dúshū.",
+"en": "Next year I'll study abroad.",
+"g": "Futur simple: động từ nguyên mẫu + đuôi -ai, -as, -a… (étudier → j'étudierai). 会 = sẽ (dự định, dự đoán)."
+},
+{
+"e": "🌃",
+"fr": "Qu'est-ce que tu vas faire ce soir ?",
+"zh": "你 今天 晚上 做 什么？",
+"py": "nǐ jīntiān wǎnshang zuò shénme?",
+"en": "What are you doing tonight?",
+"g": "Có từ chỉ thời gian tương lai rồi thì tiếng Trung không cần thêm “sẽ”."
+},
+{
+"e": "🙋",
+"fr": "Tu veux venir avec moi ?",
+"zh": "你 想 跟 我 一起 去 吗？",
+"py": "nǐ xiǎng gēn wǒ yìqǐ qù ma?",
+"en": "Do you want to come with me?",
+"g": "跟 … 一起 = cùng với …. vouloir + động từ nguyên mẫu = muốn làm gì."
+},
+{
+"e": "😄",
+"fr": "Avec plaisir !",
+"zh": "好 啊！",
+"py": "hǎo a!",
+"en": "With pleasure!",
+"g": "啊 cuối câu làm lời đồng ý nghe vui vẻ, nhiệt tình."
+},
+{
+"e": "😔",
+"fr": "Désolé, je ne peux pas.",
+"zh": "不好意思， 我 去 不 了。",
+"py": "bù hǎoyìsi, wǒ qù bu liǎo.",
+"en": "Sorry, I can't.",
+"g": "Động từ + 不了 (liǎo) = không làm được. 不好意思 = ngại quá, xin lỗi nhẹ."
+},
+{
+"e": "⏰",
+"fr": "On se retrouve à huit heures ?",
+"zh": "我们 八 点 见 吧？",
+"py": "wǒmen bā diǎn jiàn ba?",
+"en": "Shall we meet at eight?",
+"g": "吧 cuối câu = đề nghị (nhé). on = chúng ta trong văn nói."
+},
+{
+"e": "📆",
+"fr": "le mois prochain",
+"zh": "下 个 月",
+"py": "xià ge yuè",
+"en": "next month",
+"g": "下个月 = tháng sau, 上个月 = tháng trước."
+}
+]
+},
+{
+"id": "a2u3",
+"lv": "A2",
+"t": "Sức khoẻ & đi khám",
+"tfr": "La santé",
+"tzh": "健康",
+"tpy": "jiànkāng",
+"e": "🩺",
+"d": "Tả triệu chứng, đặt lịch khám, hiểu lời dặn của bác sĩ.",
+"items": [
+{
+"e": "🤕",
+"fr": "J'ai mal à la tête.",
+"zh": "我 头 疼。",
+"py": "wǒ tóu téng.",
+"en": "I have a headache.",
+"g": "avoir mal à + bộ phận = đau ở đâu. Trung: bộ phận + 疼."
+},
+{
+"e": "🤢",
+"fr": "J'ai mal au ventre.",
+"zh": "我 肚子 疼。",
+"py": "wǒ dùzi téng.",
+"en": "I have a stomachache.",
+"g": "à + le gộp thành au: mal au ventre."
+},
+{
+"e": "🤒",
+"fr": "J'ai de la fièvre.",
+"zh": "我 发烧 了。",
+"py": "wǒ fāshāo le.",
+"en": "I have a fever.",
+"g": "de la = một ít (danh từ không đếm được, giống cái)."
+},
+{
+"e": "🤧",
+"fr": "J'ai un rhume.",
+"zh": "我 感冒 了。",
+"py": "wǒ gǎnmào le.",
+"en": "I have a cold.",
+"g": "了 cuối câu báo tình trạng mới xuất hiện."
+},
+{
+"e": "👩‍⚕️",
+"fr": "le médecin",
+"zh": "医生",
+"py": "yīshēng",
+"en": "doctor",
+"g": "看医生 = đi khám bác sĩ."
+},
+{
+"e": "💊",
+"fr": "le médicament",
+"zh": "药",
+"py": "yào",
+"en": "medicine",
+"g": "Tiếng Trung nói 吃药 (“ăn” thuốc) cho việc uống thuốc."
+},
+{
+"e": "🗓️",
+"fr": "Je voudrais prendre rendez-vous.",
+"zh": "我 想 预约。",
+"py": "wǒ xiǎng yùyuē.",
+"en": "I'd like to make an appointment.",
+"g": "prendre rendez-vous = đặt lịch hẹn. 预约 = hẹn trước."
+},
+{
+"e": "🛌",
+"fr": "Vous devez vous reposer.",
+"zh": "你 要 多 休息。",
+"py": "nǐ yào duō xiūxi.",
+"en": "You need to rest.",
+"g": "devoir + động từ = phải. 要 cũng có nghĩa cần, phải; 多 + động từ = làm nhiều hơn."
+},
+{
+"e": "🥤",
+"fr": "Buvez beaucoup d'eau.",
+"zh": "多 喝 水。",
+"py": "duō hē shuǐ.",
+"en": "Drink plenty of water.",
+"g": "Mệnh lệnh lịch sự dùng dạng vous và bỏ chủ ngữ: buvez. beaucoup de = nhiều."
+},
+{
+"e": "🙂",
+"fr": "Ça va mieux.",
+"zh": "好 多 了。",
+"py": "hǎo duō le.",
+"en": "I'm feeling better.",
+"g": "mieux = tốt hơn (so sánh của bien). Tính từ + 多了 = … hơn nhiều rồi."
+}
+]
+},
+{
+"id": "a2u4",
+"lv": "A2",
+"t": "Du lịch & đặt phòng",
+"tfr": "Voyager",
+"tzh": "旅行",
+"tpy": "lǚxíng",
+"e": "🧳",
+"d": "Đặt phòng, mua vé, hỏi giờ tàu, xin phép chụp ảnh.",
+"items": [
+{
+"e": "🛏️",
+"fr": "J'ai réservé une chambre.",
+"zh": "我 订 了 一 个 房间。",
+"py": "wǒ dìng le yí ge fángjiān.",
+"en": "I booked a room.",
+"g": "réserver → réservé (phân từ). 订 = đặt trước."
+},
+{
+"e": "🌙",
+"fr": "Pour combien de nuits ?",
+"zh": "住 几 个 晚上？",
+"py": "zhù jǐ ge wǎnshang?",
+"en": "For how many nights?",
+"g": "combien de + danh từ = bao nhiêu …. 住 = ở, lưu trú."
+},
+{
+"e": "2️⃣",
+"fr": "Deux nuits.",
+"zh": "两 个 晚上。",
+"py": "liǎng ge wǎnshang.",
+"en": "Two nights.",
+"g": "Nhớ dùng 两 khi đếm."
+},
+{
+"e": "🎫",
+"fr": "un billet aller-retour",
+"zh": "往返 票",
+"py": "wǎngfǎn piào",
+"en": "a return ticket",
+"g": "aller simple = vé một chiều; 单程票 dānchéng piào."
+},
+{
+"e": "🚄",
+"fr": "Le train part à quelle heure ?",
+"zh": "火车 几 点 出发？",
+"py": "huǒchē jǐ diǎn chūfā?",
+"en": "What time does the train leave?",
+"g": "Văn nói tiếng Pháp hay đặt cụm hỏi (à quelle heure) ở cuối câu."
+},
+{
+"e": "🛂",
+"fr": "le passeport",
+"zh": "护照",
+"py": "hùzhào",
+"en": "passport"
+},
+{
+"e": "🧳",
+"fr": "la valise",
+"zh": "行李箱",
+"py": "xínglixiāng",
+"en": "suitcase"
+},
+{
+"e": "🗺️",
+"fr": "Pouvez-vous me montrer sur la carte ?",
+"zh": "你 能 在 地图 上 给 我 指 一下 吗？",
+"py": "nǐ néng zài dìtú shang gěi wǒ zhǐ yíxià ma?",
+"en": "Can you show me on the map?",
+"g": "Đảo động từ lên trước chủ ngữ để hỏi lịch sự: Pouvez-vous. 给 + người + động từ = làm gì cho ai; 一下 làm câu nhẹ nhàng."
+},
+{
+"e": "📸",
+"fr": "On peut prendre des photos ici ?",
+"zh": "这儿 可以 拍照 吗？",
+"py": "zhèr kěyǐ pāizhào ma?",
+"en": "Can we take photos here?",
+"g": "可以 = được phép."
+},
+{
+"e": "🎉",
+"fr": "C'était super !",
+"zh": "太 好玩 了！",
+"py": "tài hǎowán le!",
+"en": "It was great fun!",
+"g": "C'était là imparfait của c'est, dùng để nhận xét chuyện đã qua."
+}
+]
+},
+{
+"id": "a2u5",
+"lv": "A2",
+"t": "Nhà cửa & thuê nhà",
+"tfr": "Le logement",
+"tzh": "住房",
+"tpy": "zhùfáng",
+"e": "🏠",
+"d": "Các phòng trong nhà, hỏi giá thuê, báo đồ hỏng.",
+"items": [
+{
+"e": "🏢",
+"fr": "l'appartement",
+"zh": "公寓",
+"py": "gōngyù",
+"en": "apartment"
+},
+{
+"e": "🛋️",
+"fr": "le salon",
+"zh": "客厅",
+"py": "kètīng",
+"en": "living room"
+},
+{
+"e": "🍳",
+"fr": "la cuisine",
+"zh": "厨房",
+"py": "chúfáng",
+"en": "kitchen",
+"g": "la cuisine vừa là nhà bếp vừa là việc nấu ăn (faire la cuisine)."
+},
+{
+"e": "🛏️",
+"fr": "la chambre",
+"zh": "卧室",
+"py": "wòshì",
+"en": "bedroom",
+"g": "la chambre cũng là phòng khách sạn (đã gặp ở chủ đề Du lịch)."
+},
+{
+"e": "🛁",
+"fr": "la salle de bains",
+"zh": "浴室",
+"py": "yùshì",
+"en": "bathroom"
+},
+{
+"e": "🔑",
+"fr": "Je voudrais louer un appartement.",
+"zh": "我 想 租 一 套 公寓。",
+"py": "wǒ xiǎng zū yí tào gōngyù.",
+"en": "I'd like to rent an apartment.",
+"g": "套 là lượng từ cho căn hộ. louer = thuê (và cũng = cho thuê)."
+},
+{
+"e": "💶",
+"fr": "Le loyer, c'est combien ?",
+"zh": "房租 多少 钱？",
+"py": "fángzū duōshao qián?",
+"en": "How much is the rent?",
+"g": "Văn nói Pháp hay nêu chủ đề trước rồi hỏi sau: Le loyer, c'est combien ?"
+},
+{
+"e": "🧺",
+"fr": "Il y a une machine à laver ?",
+"zh": "有 洗衣机 吗？",
+"py": "yǒu xǐyījī ma?",
+"en": "Is there a washing machine?",
+"g": "il y a = có (sự tồn tại), giống 有."
+},
+{
+"e": "🚇",
+"fr": "L'appartement est près du métro.",
+"zh": "公寓 离 地铁站 很 近。",
+"py": "gōngyù lí dìtiězhàn hěn jìn.",
+"en": "The apartment is near the metro.",
+"g": "près de + le → près du. A 离 B 很近 = A gần B; 很远 = xa."
+},
+{
+"e": "🔧",
+"fr": "Le chauffage ne marche pas.",
+"zh": "暖气 坏 了。",
+"py": "nuǎnqì huài le.",
+"en": "The heating doesn't work.",
+"g": "marcher = đi bộ, nhưng với máy móc = chạy, hoạt động. 坏了 = hỏng rồi."
+}
+]
+},
+{
+"id": "a2u6",
+"lv": "A2",
+"t": "Công việc & email",
+"tfr": "Le travail",
+"tzh": "工作",
+"tpy": "gōngzuò",
+"e": "💼",
+"d": "Nói về chỗ làm, họp hành, viết email ngắn.",
+"items": [
+{
+"e": "🏪",
+"fr": "Je travaille dans une entreprise familiale.",
+"zh": "我 在 一 家 家族 企业 工作。",
+"py": "wǒ zài yì jiā jiāzú qǐyè gōngzuò.",
+"en": "I work in a family business.",
+"g": "在 + nơi + 工作 = làm việc ở đâu. 家 là lượng từ cho công ty, cửa hàng."
+},
+{
+"e": "✉️",
+"fr": "Madame, Monsieur,",
+"zh": "您好！",
+"py": "nín hǎo!",
+"en": "Dear Sir or Madam,",
+"g": "Mở đầu email trang trọng tiếng Pháp khi không biết tên người nhận. 您 = ngài (kính trọng) thay cho 你."
+},
+{
+"e": "📎",
+"fr": "Je vous envoie le rapport en pièce jointe.",
+"zh": "附件 是 报告， 请 查收。",
+"py": "fùjiàn shì bàogào, qǐng cháshōu.",
+"en": "Please find the report attached.",
+"g": "vous đứng trước động từ: je vous envoie = tôi gửi cho ông/bà. 请查收 = xin kiểm tra và nhận, cụm rất hay dùng trong email."
+},
+{
+"e": "🤝",
+"fr": "Cordialement,",
+"zh": "祝 好",
+"py": "zhù hǎo",
+"en": "Best regards,",
+"g": "Cách kết email lịch sự. 祝好 = chúc mọi điều tốt."
+},
+{
+"e": "👥",
+"fr": "la réunion",
+"zh": "会议",
+"py": "huìyì",
+"en": "meeting"
+},
+{
+"e": "🕘",
+"fr": "La réunion commence à neuf heures.",
+"zh": "会议 九 点 开始。",
+"py": "huìyì jiǔ diǎn kāishǐ.",
+"en": "The meeting starts at nine.",
+"g": "Lại gặp quy tắc: Trung đặt giờ trước động từ, Pháp đặt à + giờ ở cuối."
+},
+{
+"e": "📊",
+"fr": "le rapport",
+"zh": "报告",
+"py": "bàogào",
+"en": "report"
+},
+{
+"e": "🧑‍💼",
+"fr": "le client",
+"zh": "客户",
+"py": "kèhù",
+"en": "client, customer"
+},
+{
+"e": "🧾",
+"fr": "la facture",
+"zh": "发票",
+"py": "fāpiào",
+"en": "invoice",
+"g": "发票 ở Trung Quốc là hoá đơn thuế chính thức."
+},
+{
+"e": "⏳",
+"fr": "Je suis occupé en ce moment.",
+"zh": "我 现在 很 忙。",
+"py": "wǒ xiànzài hěn máng.",
+"en": "I'm busy right now.",
+"g": "Người nói là nữ viết occupée."
+}
+]
+},
+{
+"id": "a2u7",
+"lv": "A2",
+"t": "So sánh & mô tả người",
+"tfr": "Décrire",
+"tzh": "描述",
+"tpy": "miáoshù",
+"e": "🧑‍🎨",
+"d": "Tả ngoại hình, tính cách; so sánh hơn, bằng, nhất.",
+"items": [
+{
+"e": "📏",
+"fr": "Il est grand.",
+"zh": "他 很 高。",
+"py": "tā hěn gāo.",
+"en": "He is tall.",
+"g": "Tính từ Pháp đổi theo giống: grand → grande (nữ)."
+},
+{
+"e": "😊",
+"fr": "Elle est gentille.",
+"zh": "她 很 善良。",
+"py": "tā hěn shànliáng.",
+"en": "She is kind.",
+"g": "gentil → gentille (nữ, gấp đôi l)."
+},
+{
+"e": "👓",
+"fr": "Il porte des lunettes.",
+"zh": "他 戴 眼镜。",
+"py": "tā dài yǎnjìng.",
+"en": "He wears glasses.",
+"g": "戴 dùng cho đồ đeo (kính, mũ, đồng hồ); 穿 dùng cho quần áo, giày."
+},
+{
+"e": "💇‍♀️",
+"fr": "Elle a les cheveux longs.",
+"zh": "她 的 头发 很 长。",
+"py": "tā de tóufa hěn cháng.",
+"en": "She has long hair.",
+"g": "Pháp dùng avoir: “cô ấy có tóc dài”; tính từ thường đứng sau danh từ."
+},
+{
+"e": "⚖️",
+"fr": "Paris est plus grand que Hanoï.",
+"zh": "巴黎 比 河内 大。",
+"py": "Bālí bǐ Hénèi dà.",
+"en": "Paris is bigger than Hanoi.",
+"g": "plus + tính từ + que = … hơn …. Trung: A 比 B + tính từ, KHÔNG thêm 很."
+},
+{
+"e": "🍵",
+"fr": "Le thé est moins cher que le café.",
+"zh": "茶 没有 咖啡 贵。",
+"py": "chá méiyǒu kāfēi guì.",
+"en": "Tea is cheaper than coffee.",
+"g": "moins … que = kém … hơn. A 没有 B + tính từ = A không … bằng B."
+},
+{
+"e": "🟰",
+"fr": "Il est aussi grand que moi.",
+"zh": "他 跟 我 一样 高。",
+"py": "tā gēn wǒ yíyàng gāo.",
+"en": "He is as tall as me.",
+"g": "aussi … que = … bằng. A 跟 B 一样 + tính từ."
+},
+{
+"e": "🏆",
+"fr": "C'est le plus beau jour de ma vie.",
+"zh": "这 是 我 最 开心 的 一 天。",
+"py": "zhè shì wǒ zuì kāixīn de yì tiān.",
+"en": "It's the best day of my life.",
+"g": "le plus + tính từ = … nhất. 最 + tính từ = nhất. Hai câu không dịch sát từng chữ: bản Trung nói “ngày vui nhất”."
+},
+{
+"e": "🗣️",
+"fr": "Il parle très bien français.",
+"zh": "他 法语 说 得 很 好。",
+"py": "tā Fǎyǔ shuō de hěn hǎo.",
+"en": "He speaks French very well.",
+"g": "Bổ ngữ mức độ: động từ + 得 + lời đánh giá (说得很好 = nói rất giỏi)."
+},
+{
+"e": "🤔",
+"fr": "Comment est-il ?",
+"zh": "他 是 个 什么样 的 人？",
+"py": "tā shì ge shénmeyàng de rén?",
+"en": "What is he like?",
+"g": "Comment est-il ? hỏi về tính cách hoặc ngoại hình. 什么样的 = như thế nào."
+}
+]
+}
+],
+"stories": [
+{
+"id": "s4",
+"after": "a2u1",
+"t": "Mon week-end · 我的周末",
+"e": "🛒",
+"lines": [
+{
+"fr": "Samedi, je suis allée au marché avec ma mère.",
+"zh": "星期六，我和妈妈去了市场。",
+"py": "Xīngqīliù, wǒ hé māma qù le shìchǎng.",
+"en": "On Saturday I went to the market with my mother.",
+"g": "allée có thêm e vì người kể là nữ."
+},
+{
+"fr": "Nous avons acheté des fruits et des légumes.",
+"zh": "我们买了水果和蔬菜。",
+"py": "Wǒmen mǎi le shuǐguǒ hé shūcài.",
+"en": "We bought fruit and vegetables.",
+"g": "des = số nhiều không xác định (một số)."
+},
+{
+"fr": "Il faisait très chaud.",
+"zh": "那天很热。",
+"py": "Nà tiān hěn rè.",
+"en": "It was very hot.",
+"g": "faisait là imparfait của faire, dùng tả thời tiết trong quá khứ."
+},
+{
+"fr": "L'après-midi, j'ai lu un livre en français.",
+"zh": "下午，我看了一本法语书。",
+"py": "Xiàwǔ, wǒ kàn le yì běn Fǎyǔ shū.",
+"en": "In the afternoon, I read a book in French.",
+"g": "lu là phân từ của lire. 本 là lượng từ cho sách."
+},
+{
+"fr": "C'était un peu difficile, mais intéressant.",
+"zh": "有点儿难，但是很有意思。",
+"py": "Yǒudiǎnr nán, dànshì hěn yǒu yìsi.",
+"en": "It was a bit difficult, but interesting.",
+"g": "有点儿 + tính từ = hơi … (thường mang ý chưa hài lòng). 但是 = nhưng."
+},
+{
+"fr": "Dimanche, je ne suis pas sortie.",
+"zh": "星期天，我没出门。",
+"py": "Xīngqītiān, wǒ méi chūmén.",
+"en": "On Sunday, I didn't go out.",
+"g": "Ở passé composé, ne … pas kẹp trợ động từ (suis). 没 phủ định việc đã qua."
+},
+{
+"fr": "J'ai fait la cuisine et j'ai regardé un film chinois.",
+"zh": "我做了饭，还看了一部中国电影。",
+"py": "Wǒ zuò le fàn, hái kàn le yí bù Zhōngguó diànyǐng.",
+"en": "I cooked and watched a Chinese film.",
+"g": "还 = còn, thêm nữa."
+},
+{
+"fr": "C'était un bon week-end !",
+"zh": "这是一个很好的周末！",
+"py": "Zhè shì yí ge hěn hǎo de zhōumò!",
+"en": "It was a good weekend!"
+}
+],
+"qs": [
+{
+"fr": "Avec qui est-elle allée au marché ?",
+"zh": "她和谁去了市场？",
+"py": "Tā hé shéi qù le shìchǎng?",
+"en": "Who did she go to the market with?",
+"o": [
+[
+"avec sa mère",
+"和妈妈",
+"hé māma"
+],
+[
+"avec son frère",
+"和哥哥",
+"hé gēge"
+],
+[
+"avec une amie",
+"和朋友",
+"hé péngyou"
+],
+[
+"seule",
+"一个人",
+"yí ge rén"
+]
+],
+"a": 0
+},
+{
+"fr": "Qu'est-ce qu'elle a fait dimanche ?",
+"zh": "她星期天做了什么？",
+"py": "Tā xīngqītiān zuò le shénme?",
+"en": "What did she do on Sunday?",
+"o": [
+[
+"Elle a fait la cuisine.",
+"她做了饭。",
+"Tā zuò le fàn."
+],
+[
+"Elle est allée au marché.",
+"她去了市场。",
+"Tā qù le shìchǎng."
+],
+[
+"Elle a travaillé.",
+"她上班了。",
+"Tā shàngbān le."
+],
+[
+"Elle a voyagé.",
+"她去旅行了。",
+"Tā qù lǚxíng le."
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "s5",
+"after": "a2u3",
+"t": "Chez le médecin · 看病",
+"e": "🩺",
+"lines": [
+{
+"fr": "Ce matin, Lan ne se sentait pas bien.",
+"zh": "今天早上，兰觉得不舒服。",
+"py": "Jīntiān zǎoshang, Lán juéde bù shūfu.",
+"en": "This morning, Lan didn't feel well.",
+"g": "se sentir = cảm thấy. 不舒服 = khó chịu, không khoẻ."
+},
+{
+"fr": "Elle avait mal à la tête et de la fièvre.",
+"zh": "她头疼，还发烧。",
+"py": "Tā tóu téng, hái fāshāo.",
+"en": "She had a headache and a fever."
+},
+{
+"fr": "Elle est allée chez le médecin.",
+"zh": "她去看医生了。",
+"py": "Tā qù kàn yīshēng le.",
+"en": "She went to the doctor.",
+"g": "chez + người = đến chỗ ai. 看医生 = đi khám."
+},
+{
+"fr": "« Depuis quand avez-vous de la fièvre ? »",
+"zh": "“你发烧多长时间了？”",
+"py": "“Nǐ fāshāo duō cháng shíjiān le?”",
+"en": "“How long have you had a fever?”",
+"g": "depuis = từ khi, đi với thì hiện tại. 多长时间了 = bao lâu rồi."
+},
+{
+"fr": "« Depuis hier soir. »",
+"zh": "“从昨天晚上开始。”",
+"py": "“Cóng zuótiān wǎnshang kāishǐ.”",
+"en": "“Since last night.”",
+"g": "从 … 开始 = bắt đầu từ …."
+},
+{
+"fr": "« Vous avez un rhume. Reposez-vous et buvez beaucoup d'eau. »",
+"zh": "“你感冒了。多休息，多喝水。”",
+"py": "“Nǐ gǎnmào le. Duō xiūxi, duō hē shuǐ.”",
+"en": "“You have a cold. Rest and drink plenty of water.”"
+},
+{
+"fr": "Deux jours après, elle allait mieux.",
+"zh": "两天以后，她好多了。",
+"py": "Liǎng tiān yǐhòu, tā hǎo duō le.",
+"en": "Two days later, she was better.",
+"g": "以后 = sau; 两天以后 = hai ngày sau."
+}
+],
+"qs": [
+{
+"fr": "Qu'est-ce qu'elle avait ?",
+"zh": "她怎么了？",
+"py": "Tā zěnme le?",
+"en": "What was wrong with her?",
+"o": [
+[
+"un rhume",
+"感冒了",
+"gǎnmào le"
+],
+[
+"mal au ventre",
+"肚子疼",
+"dùzi téng"
+],
+[
+"mal aux dents",
+"牙疼",
+"yá téng"
+],
+[
+"rien",
+"没事",
+"méi shì"
+]
+],
+"a": 0
+},
+{
+"fr": "Qu'est-ce que le médecin dit ?",
+"zh": "医生说什么？",
+"py": "Yīshēng shuō shénme?",
+"en": "What does the doctor say?",
+"o": [
+[
+"Reposez-vous.",
+"多休息。",
+"Duō xiūxi."
+],
+[
+"Allez au travail.",
+"去上班。",
+"Qù shàngbān."
+],
+[
+"Mangez du canard.",
+"吃烤鸭。",
+"Chī kǎoyā."
+],
+[
+"Partez en voyage.",
+"去旅行。",
+"Qù lǚxíng."
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "s6",
+"after": "a2u7",
+"t": "Mon ami Paul · 我的朋友保罗",
+"e": "🧑‍🤝‍🧑",
+"lines": [
+{
+"fr": "J'ai un ami français qui s'appelle Paul.",
+"zh": "我有一个法国朋友，叫保罗。",
+"py": "Wǒ yǒu yí ge Fǎguó péngyou, jiào Bǎoluó.",
+"en": "I have a French friend called Paul.",
+"g": "qui = người mà, nối hai câu thành một."
+},
+{
+"fr": "Il est grand et il porte des lunettes.",
+"zh": "他很高，戴眼镜。",
+"py": "Tā hěn gāo, dài yǎnjìng.",
+"en": "He is tall and wears glasses."
+},
+{
+"fr": "Il est plus âgé que moi.",
+"zh": "他比我大。",
+"py": "Tā bǐ wǒ dà.",
+"en": "He is older than me.",
+"g": "Nói tuổi bằng 比 … 大 = lớn tuổi hơn."
+},
+{
+"fr": "Il travaille à Shanghai depuis deux ans.",
+"zh": "他在上海工作两年了。",
+"py": "Tā zài Shànghǎi gōngzuò liǎng nián le.",
+"en": "He has been working in Shanghai for two years.",
+"g": "depuis + khoảng thời gian + thì hiện tại = đã … được bao lâu. Trung: khoảng thời gian + 了 cuối câu."
+},
+{
+"fr": "Il parle très bien chinois.",
+"zh": "他中文说得很好。",
+"py": "Tā Zhōngwén shuō de hěn hǎo.",
+"en": "He speaks Chinese very well."
+},
+{
+"fr": "L'année prochaine, il va venir au Vietnam.",
+"zh": "明年，他要来越南。",
+"py": "Míngnián, tā yào lái Yuènán.",
+"en": "Next year, he's going to come to Vietnam.",
+"g": "au + nước giống đực: au Vietnam."
+},
+{
+"fr": "Je vais lui montrer Hanoï.",
+"zh": "我要带他看看河内。",
+"py": "Wǒ yào dài tā kànkan Hénèi.",
+"en": "I'm going to show him Hanoi.",
+"g": "lui = cho anh ấy, đứng trước động từ. 带 = dẫn đi."
+}
+],
+"qs": [
+{
+"fr": "Où est-ce que Paul travaille ?",
+"zh": "保罗在哪儿工作？",
+"py": "Bǎoluó zài nǎr gōngzuò?",
+"en": "Where does Paul work?",
+"o": [
+[
+"à Shanghai",
+"在上海",
+"zài Shànghǎi"
+],
+[
+"à Paris",
+"在巴黎",
+"zài Bālí"
+],
+[
+"à Hanoï",
+"在河内",
+"zài Hénèi"
+],
+[
+"à Pékin",
+"在北京",
+"zài Běijīng"
+]
+],
+"a": 0
+},
+{
+"fr": "Qu'est-ce qu'il va faire l'année prochaine ?",
+"zh": "保罗明年要做什么？",
+"py": "Bǎoluó míngnián yào zuò shénme?",
+"en": "What is he going to do next year?",
+"o": [
+[
+"venir au Vietnam",
+"来越南",
+"lái Yuènán"
+],
+[
+"apprendre l'anglais",
+"学英语",
+"xué Yīngyǔ"
+],
+[
+"acheter une maison",
+"买房子",
+"mǎi fángzi"
+],
+[
+"changer de travail",
+"换工作",
+"huàn gōngzuò"
+]
+],
+"a": 0
+}
+]
+}
+],
+"roadmap": [
+{
+"lv": "B1",
+"t": "Phần 3 · Trung cấp",
+"units": [
+"Kể lại một câu chuyện dài",
+"Ý kiến: đồng ý / phản đối",
+"Giả định (nếu… thì…)",
+"Tin tức đơn giản",
+"Văn hoá Pháp & Trung",
+"Truyện phân cấp B1 (đọc dài)"
+]
+}
+]
+}

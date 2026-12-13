@@ -1,0 +1,1443 @@
+{
+ "level": "A1",
+ "units": [
+  {
+   "id": "ju1",
+   "lv": "A1",
+   "t": "Chào hỏi & lịch sự",
+   "e": "👋",
+   "d": "Những câu dùng hằng ngày ngay từ phút đầu gặp ai đó.",
+   "tde": "Begrüßung",
+   "tja": "あいさつ",
+   "tro": "aisatsu",
+   "items": [
+    {
+     "e": "👋",
+     "de": "Hallo",
+     "ja": "こんにちは",
+     "kana": "",
+     "ro": "konnichiwa",
+     "en": "Hello",
+     "g": "こんにちは viết は nhưng đọc “wa”. Hallo dùng cả ngày, thân mật; trang trọng hơn: Guten Tag."
+    },
+    {
+     "e": "☀️",
+     "de": "Guten Morgen",
+     "ja": "おはよう ございます",
+     "kana": "",
+     "ro": "ohayō gozaimasu",
+     "en": "Good morning",
+     "g": "ございます thêm vào cho lịch sự; với bạn bè chỉ nói おはよう. Đức viết hoa mọi danh từ: der Morgen (buổi sáng)."
+    },
+    {
+     "e": "🌙",
+     "de": "Guten Abend",
+     "ja": "こんばんは",
+     "kana": "",
+     "ro": "konbanwa",
+     "en": "Good evening",
+     "g": "der Abend = buổi tối. こんばんは cũng viết は đọc “wa”."
+    },
+    {
+     "e": "🚪",
+     "de": "Auf Wiedersehen",
+     "ja": "さようなら",
+     "kana": "",
+     "ro": "sayōnara",
+     "en": "Goodbye",
+     "g": "Wiedersehen = wieder (lại) + sehen (thấy) → “gặp lại”. Bạn bè thường nói Tschüss / じゃあね."
+    },
+    {
+     "e": "🙏",
+     "de": "Danke",
+     "ja": "ありがとう",
+     "kana": "",
+     "ro": "arigatō",
+     "en": "Thank you",
+     "g": "Lịch sự hơn: Danke schön / ありがとう ございます."
+    },
+    {
+     "e": "😌",
+     "de": "Bitte",
+     "ja": "どういたしまして",
+     "kana": "",
+     "ro": "dō itashimashite",
+     "en": "You're welcome",
+     "g": "Bitte vừa là “làm ơn” vừa là “không có gì” khi đáp lời cảm ơn."
+    },
+    {
+     "e": "🙇",
+     "de": "Entschuldigung",
+     "ja": "すみません",
+     "kana": "",
+     "ro": "sumimasen",
+     "en": "Excuse me / sorry",
+     "g": "すみません dùng để xin lỗi, gọi phục vụ, và cảm ơn khi làm phiền người khác."
+    },
+    {
+     "e": "✅",
+     "de": "Ja",
+     "ja": "はい",
+     "kana": "",
+     "ro": "hai",
+     "en": "Yes"
+    },
+    {
+     "e": "🚫",
+     "de": "Nein",
+     "ja": "いいえ",
+     "kana": "",
+     "ro": "iie",
+     "en": "No",
+     "g": "Người Nhật ít nói thẳng いいえ khi từ chối, hay dùng ちょっと… cho mềm."
+    },
+    {
+     "e": "🙂",
+     "de": "Wie geht's?",
+     "ja": "お元気 ですか",
+     "kana": "おげんき ですか",
+     "ro": "o-genki desu ka",
+     "en": "How are you?",
+     "g": "か cuối câu biến câu thành câu hỏi. Wie geht's = Wie geht es: “mọi việc đi thế nào?”"
+    }
+   ]
+  },
+  {
+   "id": "ju2",
+   "lv": "A1",
+   "t": "Giới thiệu bản thân",
+   "e": "🙋",
+   "d": "Nói tên, quê, nghề và việc đang học.",
+   "tde": "Sich vorstellen",
+   "tja": "じこしょうかい",
+   "tro": "jiko shōkai",
+   "items": [
+    {
+     "e": "🙋",
+     "de": "Ich heiße Lan.",
+     "ja": "わたし は ラン です",
+     "kana": "",
+     "ro": "watashi wa Ran desu",
+     "en": "My name is Lan.",
+     "g": "Nhật: [chủ đề] は [danh từ] です = “… là …”. Đức: động từ luôn đứng vị trí thứ 2 (Ich heiße …)."
+    },
+    {
+     "e": "🇻🇳",
+     "de": "Ich komme aus Vietnam.",
+     "ja": "ベトナム から 来ました",
+     "kana": "ベトナム から きました",
+     "ro": "Betonamu kara kimashita",
+     "en": "I'm from Vietnam.",
+     "g": "から = từ (đâu). 来ました là quá khứ lịch sự của 来る (đến). Tên nước ngoài viết katakana."
+    },
+    {
+     "e": "🎓",
+     "de": "Ich bin Studentin.",
+     "ja": "わたし は 学生 です",
+     "kana": "わたし は がくせい です",
+     "ro": "watashi wa gakusei desu",
+     "en": "I'm a student.",
+     "g": "Đức: nghề có dạng nữ thêm -in (Student → Studentin) và không dùng mạo từ sau bin. Nhật không phân biệt giống."
+    },
+    {
+     "e": "🧮",
+     "de": "Ich bin Buchhalterin.",
+     "ja": "わたし は 会計士 です",
+     "kana": "わたし は かいけいし です",
+     "ro": "watashi wa kaikeishi desu",
+     "en": "I'm an accountant.",
+     "g": "Buchhalter (nam) → Buchhalterin (nữ)."
+    },
+    {
+     "e": "🏙️",
+     "de": "Ich wohne in Hanoi.",
+     "ja": "ハノイ に 住んで います",
+     "kana": "ハノイ に すんで います",
+     "ro": "Hanoi ni sunde imasu",
+     "en": "I live in Hanoi.",
+     "g": "に chỉ nơi ở/tồn tại. ～ています = trạng thái đang kéo dài. Đức: wohnen in + nơi."
+    },
+    {
+     "e": "🎂",
+     "de": "Ich bin 24 Jahre alt.",
+     "ja": "24歳 です",
+     "kana": "にじゅうよんさい です",
+     "ro": "nijūyon-sai desu",
+     "en": "I'm 24 years old.",
+     "g": "歳 (さい) = tuổi; わたしは thường được lược khi đã rõ. Đức nói “24 năm già” (Jahre alt)."
+    },
+    {
+     "e": "📚",
+     "de": "Ich lerne Deutsch.",
+     "ja": "ドイツ語 を 勉強 して います",
+     "kana": "ドイツご を べんきょう して います",
+     "ro": "Doitsugo o benkyō shite imasu",
+     "en": "I'm learning German.",
+     "g": "を (đọc “o”) đánh dấu tân ngữ; động từ tiếng Nhật luôn đứng cuối câu (S-O-V). Đức giống tiếng Việt: S-V-O."
+    },
+    {
+     "e": "🌸",
+     "de": "Ich lerne auch Japanisch.",
+     "ja": "日本語 も 勉強 して います",
+     "kana": "にほんご も べんきょう して います",
+     "ro": "nihongo mo benkyō shite imasu",
+     "en": "I'm also learning Japanese.",
+     "g": "も = cũng, đứng thay chỗ を/は. auch = cũng, đứng sau động từ."
+    },
+    {
+     "e": "❔",
+     "de": "Wie heißen Sie?",
+     "ja": "お名前 は 何 ですか",
+     "kana": "おなまえ は なん ですか",
+     "ro": "o-namae wa nan desu ka",
+     "en": "What's your name?",
+     "g": "Sie viết hoa = ngài/bạn (trang trọng), động từ chia như ngôi “họ”. お trước 名前 là tiền tố kính trọng."
+    },
+    {
+     "e": "🤝",
+     "de": "Freut mich!",
+     "ja": "よろしく お願いします",
+     "kana": "よろしく おねがいします",
+     "ro": "yoroshiku onegai shimasu",
+     "en": "Nice to meet you.",
+     "g": "Câu kết khi tự giới thiệu. Mở đầu thì nói はじめまして (lần đầu gặp)."
+    }
+   ]
+  },
+  {
+   "id": "ju3",
+   "lv": "A1",
+   "t": "Số đếm",
+   "e": "🔢",
+   "d": "Từ 0 đến 10 và 100, dùng cho giá tiền, giờ, tuổi.",
+   "tde": "Zahlen",
+   "tja": "かず",
+   "tro": "kazu",
+   "items": [
+    {
+     "e": "0️⃣",
+     "de": "null",
+     "ja": "ゼロ",
+     "kana": "",
+     "ro": "zero",
+     "en": "zero",
+     "g": "Nhật còn đọc 0 là れい (零)."
+    },
+    {
+     "e": "1️⃣",
+     "de": "eins",
+     "ja": "一",
+     "kana": "いち",
+     "ro": "ichi",
+     "en": "one",
+     "g": "Đếm thì nói eins, trước danh từ dùng ein/eine: ein Apfel, eine Tasse."
+    },
+    {
+     "e": "2️⃣",
+     "de": "zwei",
+     "ja": "二",
+     "kana": "に",
+     "ro": "ni",
+     "en": "two",
+     "g": "Khi đọc số điện thoại người Đức hay nói zwo để khỏi nhầm với drei."
+    },
+    {
+     "e": "3️⃣",
+     "de": "drei",
+     "ja": "三",
+     "kana": "さん",
+     "ro": "san",
+     "en": "three"
+    },
+    {
+     "e": "4️⃣",
+     "de": "vier",
+     "ja": "四",
+     "kana": "よん",
+     "ro": "yon",
+     "en": "four",
+     "g": "四 có hai cách đọc: よん và し. し trùng âm với “chết” nên khi đếm hay dùng よん. Đức: v đọc như “ph”."
+    },
+    {
+     "e": "5️⃣",
+     "de": "fünf",
+     "ja": "五",
+     "kana": "ご",
+     "ro": "go",
+     "en": "five",
+     "g": "ü: môi tròn như “u”, lưỡi như “i”."
+    },
+    {
+     "e": "6️⃣",
+     "de": "sechs",
+     "ja": "六",
+     "kana": "ろく",
+     "ro": "roku",
+     "en": "six",
+     "g": "chs đọc như “x” (“zếch-x”)."
+    },
+    {
+     "e": "7️⃣",
+     "de": "sieben",
+     "ja": "七",
+     "kana": "なな",
+     "ro": "nana",
+     "en": "seven",
+     "g": "七 đọc なな hoặc しち. Đức: ie = “i” dài, s đầu từ đọc như “z”."
+    },
+    {
+     "e": "8️⃣",
+     "de": "acht",
+     "ja": "八",
+     "kana": "はち",
+     "ro": "hachi",
+     "en": "eight",
+     "g": "ch sau a đọc như “kh”."
+    },
+    {
+     "e": "9️⃣",
+     "de": "neun",
+     "ja": "九",
+     "kana": "きゅう",
+     "ro": "kyū",
+     "en": "nine",
+     "g": "九 đọc きゅう hoặc く. Đức: eu đọc như “oi”."
+    },
+    {
+     "e": "🔟",
+     "de": "zehn",
+     "ja": "十",
+     "kana": "じゅう",
+     "ro": "jū",
+     "en": "ten",
+     "g": "11–19 tiếng Nhật: 十 + số (十一 じゅういち). Đức: elf, zwölf, rồi -zehn: dreizehn, vierzehn…"
+    },
+    {
+     "e": "💯",
+     "de": "hundert",
+     "ja": "百",
+     "kana": "ひゃく",
+     "ro": "hyaku",
+     "en": "one hundred",
+     "g": "300 = さんびゃく, 600 = ろっぴゃく, 800 = はっぴゃく (âm biến đổi)."
+    }
+   ]
+  },
+  {
+   "id": "ju4",
+   "lv": "A1",
+   "t": "Gia đình",
+   "e": "👪",
+   "d": "Bố mẹ, anh chị em và cách giới thiệu người thân.",
+   "tde": "Familie",
+   "tja": "かぞく",
+   "tro": "kazoku",
+   "items": [
+    {
+     "e": "👪",
+     "de": "die Familie",
+     "ja": "家族",
+     "kana": "かぞく",
+     "ro": "kazoku",
+     "en": "family",
+     "g": "Đức có 3 giống: der (đực), die (cái), das (trung). Luôn học danh từ kèm mạo từ."
+    },
+    {
+     "e": "👨",
+     "de": "der Vater",
+     "ja": "父",
+     "kana": "ちち",
+     "ro": "chichi",
+     "en": "father",
+     "g": "Nhật có hai bộ từ: nói về bố mình là 父 (ちち), bố người khác là お父さん (おとうさん)."
+    },
+    {
+     "e": "👩",
+     "de": "die Mutter",
+     "ja": "母",
+     "kana": "はは",
+     "ro": "haha",
+     "en": "mother",
+     "g": "母 (mẹ mình) – お母さん (mẹ người khác, hoặc khi gọi mẹ)."
+    },
+    {
+     "e": "👦",
+     "de": "der Bruder",
+     "ja": "兄",
+     "kana": "あに",
+     "ro": "ani",
+     "en": "(older) brother",
+     "g": "Nhật tách anh trai 兄 (あに) và em trai 弟 (おとうと). Đức chỉ có Bruder."
+    },
+    {
+     "e": "👧",
+     "de": "die Schwester",
+     "ja": "姉",
+     "kana": "あね",
+     "ro": "ane",
+     "en": "(older) sister",
+     "g": "姉 (あね) = chị, 妹 (いもうと) = em gái."
+    },
+    {
+     "e": "👶",
+     "de": "das Kind",
+     "ja": "子ども",
+     "kana": "こども",
+     "ro": "kodomo",
+     "en": "child",
+     "g": "das Kind là giống trung; số nhiều: die Kinder."
+    },
+    {
+     "e": "🤝",
+     "de": "der Freund",
+     "ja": "友だち",
+     "kana": "ともだち",
+     "ro": "tomodachi",
+     "en": "friend",
+     "g": "der Freund (bạn nam) / die Freundin (bạn nữ). “mein Freund” cũng có thể hiểu là bạn trai."
+    },
+    {
+     "e": "👫",
+     "de": "die Geschwister",
+     "ja": "兄弟",
+     "kana": "きょうだい",
+     "ro": "kyōdai",
+     "en": "siblings",
+     "g": "Geschwister luôn ở số nhiều."
+    },
+    {
+     "e": "🧒",
+     "de": "Ich habe einen Bruder.",
+     "ja": "兄 が 一人 います",
+     "kana": "あに が ひとり います",
+     "ro": "ani ga hitori imasu",
+     "en": "I have an (older) brother.",
+     "g": "Đức: sau haben, der đổi thành einen (cách Akkusativ). Nhật: người và con vật dùng います (có); đếm người: 一人 ひとり, 二人 ふたり."
+    },
+    {
+     "e": "🖼️",
+     "de": "Das ist meine Mutter.",
+     "ja": "これ は 母 です",
+     "kana": "これ は はは です",
+     "ro": "kore wa haha desu",
+     "en": "This is my mother.",
+     "g": "Das ist … = これは … です (đây là …). mein đổi thành meine với danh từ giống cái."
+    }
+   ]
+  },
+  {
+   "id": "ju5",
+   "lv": "A1",
+   "t": "Ăn uống",
+   "e": "🍜",
+   "d": "Đồ ăn thức uống cơ bản và gọi món.",
+   "tde": "Essen und Trinken",
+   "tja": "たべもの と のみもの",
+   "tro": "tabemono to nomimono",
+   "items": [
+    {
+     "e": "💧",
+     "de": "das Wasser",
+     "ja": "水",
+     "kana": "みず",
+     "ro": "mizu",
+     "en": "water",
+     "g": "W tiếng Đức đọc như “v”: Wasser = “va-xơ”."
+    },
+    {
+     "e": "🍵",
+     "de": "der Tee",
+     "ja": "お茶",
+     "kana": "おちゃ",
+     "ro": "ocha",
+     "en": "tea",
+     "g": "お茶 thường là trà xanh; お là tiền tố lịch sự."
+    },
+    {
+     "e": "☕",
+     "de": "der Kaffee",
+     "ja": "コーヒー",
+     "kana": "",
+     "ro": "kōhī",
+     "en": "coffee",
+     "g": "Từ mượn nước ngoài viết katakana; ー kéo dài nguyên âm trước nó."
+    },
+    {
+     "e": "🍚",
+     "de": "der Reis",
+     "ja": "ご飯",
+     "kana": "ごはん",
+     "ro": "gohan",
+     "en": "rice",
+     "g": "ご飯 vừa là cơm vừa là “bữa ăn”: 朝ご飯 = bữa sáng. Đức: ei đọc “ai”."
+    },
+    {
+     "e": "🍞",
+     "de": "das Brot",
+     "ja": "パン",
+     "kana": "",
+     "ro": "pan",
+     "en": "bread"
+    },
+    {
+     "e": "🐟",
+     "de": "der Fisch",
+     "ja": "魚",
+     "kana": "さかな",
+     "ro": "sakana",
+     "en": "fish",
+     "g": "sch đọc như “s” uốn lưỡi, môi chu ra."
+    },
+    {
+     "e": "🥩",
+     "de": "das Fleisch",
+     "ja": "肉",
+     "kana": "にく",
+     "ro": "niku",
+     "en": "meat"
+    },
+    {
+     "e": "🍴",
+     "de": "Guten Appetit!",
+     "ja": "いただきます",
+     "kana": "",
+     "ro": "itadakimasu",
+     "en": "Enjoy your meal!",
+     "g": "いただきます nói trước khi ăn, ごちそうさまでした sau khi ăn. Guten Appetit là chúc người khác ăn ngon."
+    },
+    {
+     "e": "😋",
+     "de": "Das ist lecker!",
+     "ja": "おいしい です",
+     "kana": "",
+     "ro": "oishii desu",
+     "en": "It's delicious!",
+     "g": "Nhật: tính từ đuôi い + です là đủ câu. Đức: lecker là khẩu ngữ; trang trọng hơn: Das schmeckt gut."
+    },
+    {
+     "e": "🙋",
+     "de": "Wasser, bitte.",
+     "ja": "水 を ください",
+     "kana": "みず を ください",
+     "ro": "mizu o kudasai",
+     "en": "Water, please.",
+     "g": "～を ください = cho tôi … Đức chỉ cần thêm bitte."
+    }
+   ]
+  },
+  {
+   "id": "ju6",
+   "lv": "A1",
+   "t": "Mua sắm",
+   "e": "🛍️",
+   "d": "Hỏi giá, khen đắt rẻ, trả tiền.",
+   "tde": "Einkaufen",
+   "tja": "かいもの",
+   "tro": "kaimono",
+   "items": [
+    {
+     "e": "🏪",
+     "de": "das Geschäft",
+     "ja": "店",
+     "kana": "みせ",
+     "ro": "mise",
+     "en": "shop",
+     "g": "Đi mua sắm = einkaufen gehen / 買い物に 行く."
+    },
+    {
+     "e": "💴",
+     "de": "das Geld",
+     "ja": "お金",
+     "kana": "おかね",
+     "ro": "okane",
+     "en": "money"
+    },
+    {
+     "e": "💸",
+     "de": "Wie viel kostet das?",
+     "ja": "これ は いくら ですか",
+     "kana": "",
+     "ro": "kore wa ikura desu ka",
+     "en": "How much is this?",
+     "g": "いくら = bao nhiêu tiền. Đức: kosten = có giá, das = cái này."
+    },
+    {
+     "e": "💎",
+     "de": "teuer",
+     "ja": "高い",
+     "kana": "たかい",
+     "ro": "takai",
+     "en": "expensive",
+     "g": "高い còn nghĩa là “cao”. Đức tách riêng: teuer (đắt), hoch (cao)."
+    },
+    {
+     "e": "🪙",
+     "de": "billig",
+     "ja": "安い",
+     "kana": "やすい",
+     "ro": "yasui",
+     "en": "cheap"
+    },
+    {
+     "e": "🍎",
+     "de": "der Apfel",
+     "ja": "りんご",
+     "kana": "",
+     "ro": "ringo",
+     "en": "apple",
+     "g": "Số nhiều: die Äpfel. Nhiều danh từ Đức đổi a → ä ở số nhiều."
+    },
+    {
+     "e": "🛒",
+     "de": "kaufen",
+     "ja": "買う",
+     "kana": "かう",
+     "ro": "kau",
+     "en": "to buy",
+     "g": "Đây là dạng từ điển. Dạng lịch sự: 買います (かいます). Động từ Đức nguyên mẫu đuôi -en."
+    },
+    {
+     "e": "👉",
+     "de": "Ich nehme das.",
+     "ja": "これ に します",
+     "kana": "",
+     "ro": "kore ni shimasu",
+     "en": "I'll take this.",
+     "g": "～に します = chọn lấy … nehmen (lấy) → ich nehme."
+    },
+    {
+     "e": "💳",
+     "de": "Kann ich mit Karte zahlen?",
+     "ja": "カード で 払えますか",
+     "kana": "カード で はらえますか",
+     "ro": "kādo de haraemasu ka",
+     "en": "Can I pay by card?",
+     "g": "で = bằng (phương tiện). Đức: können ở vị trí 2, động từ chính zahlen bị đẩy xuống cuối câu."
+    },
+    {
+     "e": "🎁",
+     "de": "das Geschenk",
+     "ja": "プレゼント",
+     "kana": "",
+     "ro": "purezento",
+     "en": "present, gift"
+    }
+   ]
+  },
+  {
+   "id": "ju7",
+   "lv": "A1",
+   "t": "Thời gian",
+   "e": "⏰",
+   "d": "Hôm nay, ngày mai, giờ giấc và thứ trong tuần.",
+   "tde": "Zeit",
+   "tja": "じかん",
+   "tro": "jikan",
+   "items": [
+    {
+     "e": "📅",
+     "de": "heute",
+     "ja": "今日",
+     "kana": "きょう",
+     "ro": "kyō",
+     "en": "today",
+     "g": "今日 có cách đọc đặc biệt きょう, không ghép theo từng chữ."
+    },
+    {
+     "e": "🌅",
+     "de": "morgen",
+     "ja": "明日",
+     "kana": "あした",
+     "ro": "ashita",
+     "en": "tomorrow",
+     "g": "Chú ý: morgen (viết thường) = ngày mai; der Morgen (viết hoa) = buổi sáng."
+    },
+    {
+     "e": "⏪",
+     "de": "gestern",
+     "ja": "昨日",
+     "kana": "きのう",
+     "ro": "kinō",
+     "en": "yesterday"
+    },
+    {
+     "e": "⏰",
+     "de": "jetzt",
+     "ja": "今",
+     "kana": "いま",
+     "ro": "ima",
+     "en": "now"
+    },
+    {
+     "e": "⌛",
+     "de": "die Zeit",
+     "ja": "時間",
+     "kana": "じかん",
+     "ro": "jikan",
+     "en": "time",
+     "g": "z tiếng Đức đọc “ts”: Zeit = “tsai-t”."
+    },
+    {
+     "e": "🏖️",
+     "de": "das Wochenende",
+     "ja": "週末",
+     "kana": "しゅうまつ",
+     "ro": "shūmatsu",
+     "en": "weekend",
+     "g": "Woche (tuần) + Ende (cuối). Từ ghép Đức lấy giống của từ cuối: das Ende → das Wochenende."
+    },
+    {
+     "e": "🕐",
+     "de": "Wie spät ist es?",
+     "ja": "今 何時 ですか",
+     "kana": "いま なんじ ですか",
+     "ro": "ima nanji desu ka",
+     "en": "What time is it?",
+     "g": "何時 = mấy giờ. Đức: spät = muộn → “đã muộn đến đâu rồi?”"
+    },
+    {
+     "e": "🕒",
+     "de": "Es ist drei Uhr.",
+     "ja": "三時 です",
+     "kana": "さんじ です",
+     "ro": "sanji desu",
+     "en": "It's three o'clock.",
+     "g": "～時 (じ) = giờ. Chú ý: 四時 よじ, 七時 しちじ, 九時 くじ. Uhr = giờ / đồng hồ."
+    },
+    {
+     "e": "🌝",
+     "de": "der Montag",
+     "ja": "月曜日",
+     "kana": "げつようび",
+     "ro": "getsuyōbi",
+     "en": "Monday",
+     "g": "Thứ Hai đều gắn với mặt trăng: 月 (trăng) và Mond → Montag. 日曜日 = Chủ nhật (mặt trời)."
+    },
+    {
+     "e": "🔁",
+     "de": "jeden Tag",
+     "ja": "毎日",
+     "kana": "まいにち",
+     "ro": "mainichi",
+     "en": "every day",
+     "g": "毎 = mỗi. jeden Tag là dạng Akkusativ của jeder Tag, dùng như trạng từ."
+    }
+   ]
+  },
+  {
+   "id": "ju8",
+   "lv": "A1",
+   "t": "Đi lại",
+   "e": "🚆",
+   "d": "Phương tiện, hỏi đường và mua vé.",
+   "tde": "Unterwegs",
+   "tja": "こうつう",
+   "tro": "kōtsū",
+   "items": [
+    {
+     "e": "🚉",
+     "de": "der Bahnhof",
+     "ja": "駅",
+     "kana": "えき",
+     "ro": "eki",
+     "en": "station",
+     "g": "Bahn (đường ray) + Hof (sân) → nhà ga."
+    },
+    {
+     "e": "🚌",
+     "de": "der Bus",
+     "ja": "バス",
+     "kana": "",
+     "ro": "basu",
+     "en": "bus"
+    },
+    {
+     "e": "🚆",
+     "de": "der Zug",
+     "ja": "電車",
+     "kana": "でんしゃ",
+     "ro": "densha",
+     "en": "train",
+     "g": "電 (điện) + 車 (xe) = tàu điện."
+    },
+    {
+     "e": "🚗",
+     "de": "das Auto",
+     "ja": "車",
+     "kana": "くるま",
+     "ro": "kuruma",
+     "en": "car"
+    },
+    {
+     "e": "✈️",
+     "de": "der Flughafen",
+     "ja": "空港",
+     "kana": "くうこう",
+     "ro": "kūkō",
+     "en": "airport",
+     "g": "Flug (chuyến bay) + Hafen (cảng)."
+    },
+    {
+     "e": "🗺️",
+     "de": "Wo ist der Bahnhof?",
+     "ja": "駅 は どこ ですか",
+     "kana": "えき は どこ ですか",
+     "ro": "eki wa doko desu ka",
+     "en": "Where is the station?",
+     "g": "どこ = ở đâu. Câu hỏi có từ hỏi (wo, wer, was…) trong tiếng Đức: từ hỏi đầu câu, động từ thứ 2."
+    },
+    {
+     "e": "➡️",
+     "de": "rechts",
+     "ja": "右",
+     "kana": "みぎ",
+     "ro": "migi",
+     "en": "right"
+    },
+    {
+     "e": "⬅️",
+     "de": "links",
+     "ja": "左",
+     "kana": "ひだり",
+     "ro": "hidari",
+     "en": "left"
+    },
+    {
+     "e": "⬆️",
+     "de": "geradeaus",
+     "ja": "まっすぐ",
+     "kana": "",
+     "ro": "massugu",
+     "en": "straight ahead",
+     "g": "っ nhỏ = phụ âm kép, ngắt một nhịp: ma-s-sugu."
+    },
+    {
+     "e": "🎫",
+     "de": "Eine Fahrkarte nach Kyoto, bitte.",
+     "ja": "京都 まで 一枚 ください",
+     "kana": "きょうと まで いちまい ください",
+     "ro": "Kyōto made ichimai kudasai",
+     "en": "One ticket to Kyoto, please.",
+     "g": "まで = đến (đích). 一枚 = một tấm (đếm vật mỏng). nach + thành phố = đi đến."
+    }
+   ]
+  },
+  {
+   "id": "ju9",
+   "lv": "A1",
+   "t": "Một ngày của tôi",
+   "e": "🌞",
+   "d": "Động từ thường ngày và kể lịch sinh hoạt.",
+   "tde": "Mein Tag",
+   "tja": "わたし の 一日",
+   "tro": "watashi no ichinichi",
+   "items": [
+    {
+     "e": "🍴",
+     "de": "essen",
+     "ja": "食べる",
+     "kana": "たべる",
+     "ro": "taberu",
+     "en": "to eat",
+     "g": "Dạng từ điển; dạng lịch sự: 食べます."
+    },
+    {
+     "e": "🥤",
+     "de": "trinken",
+     "ja": "飲む",
+     "kana": "のむ",
+     "ro": "nomu",
+     "en": "to drink"
+    },
+    {
+     "e": "🚶",
+     "de": "gehen",
+     "ja": "行く",
+     "kana": "いく",
+     "ro": "iku",
+     "en": "to go"
+    },
+    {
+     "e": "😴",
+     "de": "schlafen",
+     "ja": "寝る",
+     "kana": "ねる",
+     "ro": "neru",
+     "en": "to sleep"
+    },
+    {
+     "e": "📖",
+     "de": "lesen",
+     "ja": "読む",
+     "kana": "よむ",
+     "ro": "yomu",
+     "en": "to read",
+     "g": "lesen → er/sie liest: một số động từ đổi e thành ie ở ngôi thứ ba."
+    },
+    {
+     "e": "💼",
+     "de": "arbeiten",
+     "ja": "働く",
+     "kana": "はたらく",
+     "ro": "hataraku",
+     "en": "to work"
+    },
+    {
+     "e": "⏰",
+     "de": "Ich stehe um sechs Uhr auf.",
+     "ja": "六時 に 起きます",
+     "kana": "ろくじ に おきます",
+     "ro": "rokuji ni okimasu",
+     "en": "I get up at six.",
+     "g": "aufstehen là động từ tách: tiền tố auf chạy xuống cuối câu. Nhật: giờ + に = vào lúc."
+    },
+    {
+     "e": "🍳",
+     "de": "Ich frühstücke zu Hause.",
+     "ja": "家 で 朝ご飯 を 食べます",
+     "kana": "いえ で あさごはん を たべます",
+     "ro": "ie de asagohan o tabemasu",
+     "en": "I have breakfast at home.",
+     "g": "で chỉ nơi hành động diễn ra (に là nơi tồn tại). zu Hause = ở nhà."
+    },
+    {
+     "e": "🏢",
+     "de": "Ich fahre mit dem Bus zur Arbeit.",
+     "ja": "バス で 会社 に 行きます",
+     "kana": "バス で かいしゃ に いきます",
+     "ro": "basu de kaisha ni ikimasu",
+     "en": "I go to work by bus.",
+     "g": "で = bằng (xe), に = tới (đích). mit + Dativ: der Bus → dem Bus; zur = zu der."
+    },
+    {
+     "e": "🌙",
+     "de": "Ich gehe um elf Uhr schlafen.",
+     "ja": "十一時 に 寝ます",
+     "kana": "じゅういちじ に ねます",
+     "ro": "jūichiji ni nemasu",
+     "en": "I go to bed at eleven.",
+     "g": "gehen + động từ nguyên mẫu ở cuối = đi (làm gì)."
+    }
+   ]
+  },
+  {
+   "id": "ju10",
+   "lv": "A1",
+   "t": "Khi chưa hiểu & khẩn cấp",
+   "e": "🆘",
+   "d": "Nhờ nói chậm, hỏi nhà vệ sinh, gọi cứu giúp.",
+   "tde": "Hilfe!",
+   "tja": "たすけて",
+   "tro": "tasukete",
+   "items": [
+    {
+     "e": "❓",
+     "de": "Ich verstehe nicht.",
+     "ja": "わかりません",
+     "kana": "",
+     "ro": "wakarimasen",
+     "en": "I don't understand.",
+     "g": "～ません = phủ định lịch sự. Đức: nicht thường đứng cuối câu ngắn."
+    },
+    {
+     "e": "🐢",
+     "de": "Langsamer, bitte.",
+     "ja": "ゆっくり お願いします",
+     "kana": "ゆっくり おねがいします",
+     "ro": "yukkuri onegai shimasu",
+     "en": "Slower, please.",
+     "g": "お願いします = làm ơn (nhờ ai làm gì)."
+    },
+    {
+     "e": "🔁",
+     "de": "Noch einmal, bitte.",
+     "ja": "もう 一度 お願いします",
+     "kana": "もう いちど おねがいします",
+     "ro": "mō ichido onegai shimasu",
+     "en": "Once more, please."
+    },
+    {
+     "e": "🇬🇧",
+     "de": "Sprechen Sie Englisch?",
+     "ja": "英語 が 話せますか",
+     "kana": "えいご が はなせますか",
+     "ro": "eigo ga hanasemasu ka",
+     "en": "Do you speak English?",
+     "g": "Câu hỏi có/không tiếng Đức: đưa động từ lên đầu. Nhật: が đi với thể khả năng (話せます = nói được)."
+    },
+    {
+     "e": "🆘",
+     "de": "Hilfe!",
+     "ja": "助けて",
+     "kana": "たすけて",
+     "ro": "tasukete",
+     "en": "Help!"
+    },
+    {
+     "e": "🚻",
+     "de": "Wo ist die Toilette?",
+     "ja": "トイレ は どこ ですか",
+     "kana": "",
+     "ro": "toire wa doko desu ka",
+     "en": "Where is the toilet?"
+    },
+    {
+     "e": "🏥",
+     "de": "das Krankenhaus",
+     "ja": "病院",
+     "kana": "びょういん",
+     "ro": "byōin",
+     "en": "hospital",
+     "g": "krank (ốm) + Haus (nhà)."
+    },
+    {
+     "e": "🤒",
+     "de": "Ich bin krank.",
+     "ja": "具合 が 悪い です",
+     "kana": "ぐあい が わるい です",
+     "ro": "guai ga warui desu",
+     "en": "I'm sick.",
+     "g": "Nghĩa đen tiếng Nhật: “tình trạng (cơ thể) xấu”."
+    },
+    {
+     "e": "🚓",
+     "de": "die Polizei",
+     "ja": "警察",
+     "kana": "けいさつ",
+     "ro": "keisatsu",
+     "en": "police",
+     "g": "Số khẩn cấp: Đức 110 cảnh sát, 112 cấp cứu; Nhật 110 cảnh sát, 119 cấp cứu và cứu hoả."
+    },
+    {
+     "e": "🚑",
+     "de": "Rufen Sie einen Krankenwagen!",
+     "ja": "救急車 を 呼んで ください",
+     "kana": "きゅうきゅうしゃ を よんで ください",
+     "ro": "kyūkyūsha o yonde kudasai",
+     "en": "Call an ambulance!",
+     "g": "～て ください = hãy (làm) … Đức: mệnh lệnh lịch sự = động từ + Sie ở đầu câu."
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "js1",
+   "after": "ju2",
+   "t": "Lan stellt sich vor · ランの じこしょうかい",
+   "e": "🙋‍♀️",
+   "lines": [
+    {
+     "de": "Hallo! Ich heiße Lan.",
+     "ja": "こんにちは！わたしはランです。",
+     "kana": "",
+     "ro": "Konnichiwa! Watashi wa Ran desu.",
+     "en": "Hello! My name is Lan."
+    },
+    {
+     "de": "Ich komme aus Vietnam.",
+     "ja": "ベトナムから来ました。",
+     "kana": "ベトナムからきました。",
+     "ro": "Betonamu kara kimashita.",
+     "en": "I'm from Vietnam."
+    },
+    {
+     "de": "Ich wohne in Hanoi.",
+     "ja": "ハノイに住んでいます。",
+     "kana": "ハノイにすんでいます。",
+     "ro": "Hanoi ni sunde imasu.",
+     "en": "I live in Hanoi."
+    },
+    {
+     "de": "Ich bin Buchhalterin.",
+     "ja": "わたしは会計士です。",
+     "kana": "わたしはかいけいしです。",
+     "ro": "Watashi wa kaikeishi desu.",
+     "en": "I'm an accountant.",
+     "g": "Buchhalterin: dạng nữ vì Lan là nữ."
+    },
+    {
+     "de": "Ich lerne Deutsch und Japanisch.",
+     "ja": "ドイツ語と日本語を勉強しています。",
+     "kana": "ドイツごとにほんごをべんきょうしています。",
+     "ro": "Doitsugo to nihongo o benkyō shite imasu.",
+     "en": "I'm learning German and Japanese.",
+     "g": "と = và (chỉ nối danh từ). und nối được cả câu."
+    },
+    {
+     "de": "Deutsch ist schwer, aber schön.",
+     "ja": "ドイツ語はむずかしいですが、きれいです。",
+     "kana": "ドイツごはむずかしいですが、きれいです。",
+     "ro": "Doitsugo wa muzukashii desu ga, kirei desu.",
+     "en": "German is hard, but beautiful.",
+     "g": "が cuối mệnh đề = nhưng; aber = nhưng. きれい = đẹp."
+    },
+    {
+     "de": "Freut mich!",
+     "ja": "よろしくお願いします。",
+     "kana": "よろしくおねがいします。",
+     "ro": "Yoroshiku onegai shimasu.",
+     "en": "Nice to meet you!"
+    }
+   ],
+   "qs": [
+    {
+     "de": "Woher kommt Lan?",
+     "ja": "ランさんはどこから来ましたか。",
+     "ro": "Ran-san wa doko kara kimashita ka?",
+     "en": "Where is Lan from?",
+     "o": [
+      [
+       "aus Vietnam",
+       "ベトナム",
+       "Betonamu"
+      ],
+      [
+       "aus Japan",
+       "日本",
+       "Nihon"
+      ],
+      [
+       "aus Deutschland",
+       "ドイツ",
+       "Doitsu"
+      ],
+      [
+       "aus China",
+       "中国",
+       "Chūgoku"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Was lernt Lan?",
+     "ja": "ランさんは何を勉強していますか。",
+     "ro": "Ran-san wa nani o benkyō shite imasu ka?",
+     "en": "What is Lan learning?",
+     "o": [
+      [
+       "Deutsch und Japanisch",
+       "ドイツ語と日本語",
+       "Doitsugo to nihongo"
+      ],
+      [
+       "Englisch",
+       "英語",
+       "eigo"
+      ],
+      [
+       "Chinesisch",
+       "中国語",
+       "Chūgokugo"
+      ],
+      [
+       "Französisch",
+       "フランス語",
+       "Furansugo"
+      ]
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "js2",
+   "after": "ju5",
+   "t": "Im Café · カフェで",
+   "e": "☕",
+   "lines": [
+    {
+     "de": "Lan geht ins Café.",
+     "ja": "ランさんはカフェに行きます。",
+     "kana": "ランさんはカフェにいきます。",
+     "ro": "Ran-san wa kafe ni ikimasu.",
+     "en": "Lan goes to the café.",
+     "g": "ins = in das. さん: hậu tố lịch sự sau tên người khác, không dùng cho chính mình."
+    },
+    {
+     "de": "„Einen Kaffee, bitte.“",
+     "ja": "「コーヒーをください。」",
+     "kana": "",
+     "ro": "“Kōhī o kudasai.”",
+     "en": "“A coffee, please.”",
+     "g": "der Kaffee → einen Kaffee (Akkusativ, vì là thứ được gọi)."
+    },
+    {
+     "de": "„Und ein Brot?“",
+     "ja": "「パンもいかがですか。」",
+     "kana": "",
+     "ro": "“Pan mo ikaga desu ka?”",
+     "en": "“And some bread?”",
+     "g": "いかがですか = mời … ạ / … thế nào ạ (rất lịch sự)."
+    },
+    {
+     "de": "„Nein, danke.“",
+     "ja": "「いいえ、けっこうです。」",
+     "kana": "",
+     "ro": "“Iie, kekkō desu.”",
+     "en": "“No, thank you.”",
+     "g": "けっこうです ở đây = không cần đâu ạ."
+    },
+    {
+     "de": "Der Kaffee ist heiß und lecker.",
+     "ja": "コーヒーは熱くておいしいです。",
+     "kana": "コーヒーはあつくておいしいです。",
+     "ro": "Kōhī wa atsukute oishii desu.",
+     "en": "The coffee is hot and delicious.",
+     "g": "Nối hai tính từ đuôi い: bỏ い, thêm くて (熱い → 熱くて)."
+    },
+    {
+     "de": "„Wie viel kostet das?“",
+     "ja": "「いくらですか。」",
+     "kana": "",
+     "ro": "“Ikura desu ka?”",
+     "en": "“How much is it?”"
+    },
+    {
+     "de": "„Drei Euro.“",
+     "ja": "「三ユーロです。」",
+     "kana": "「さんユーロです。」",
+     "ro": "“San yūro desu.”",
+     "en": "“Three euros.”"
+    },
+    {
+     "de": "„Danke schön!“",
+     "ja": "「ありがとうございました。」",
+     "kana": "",
+     "ro": "“Arigatō gozaimashita.”",
+     "en": "“Thank you very much!”",
+     "g": "ございました là dạng quá khứ: nhân viên nói khi khách đã mua xong."
+    }
+   ],
+   "qs": [
+    {
+     "de": "Was trinkt Lan?",
+     "ja": "ランさんは何を飲みますか。",
+     "ro": "Ran-san wa nani o nomimasu ka?",
+     "en": "What does Lan drink?",
+     "o": [
+      [
+       "Kaffee",
+       "コーヒー",
+       "kōhī"
+      ],
+      [
+       "Tee",
+       "お茶",
+       "ocha"
+      ],
+      [
+       "Wasser",
+       "水",
+       "mizu"
+      ],
+      [
+       "Milch",
+       "牛乳",
+       "gyūnyū"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Wie viel kostet der Kaffee?",
+     "ja": "コーヒーはいくらですか。",
+     "ro": "Kōhī wa ikura desu ka?",
+     "en": "How much is the coffee?",
+     "o": [
+      [
+       "drei Euro",
+       "三ユーロ",
+       "san yūro"
+      ],
+      [
+       "zehn Euro",
+       "十ユーロ",
+       "jū yūro"
+      ],
+      [
+       "ein Euro",
+       "一ユーロ",
+       "ichi yūro"
+      ],
+      [
+       "fünf Euro",
+       "五ユーロ",
+       "go yūro"
+      ]
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "js3",
+   "after": "ju9",
+   "t": "Lans Tag · ランさんの一日",
+   "e": "🌞",
+   "lines": [
+    {
+     "de": "Lan steht um sechs Uhr auf.",
+     "ja": "ランさんは六時に起きます。",
+     "kana": "ランさんはろくじにおきます。",
+     "ro": "Ran-san wa rokuji ni okimasu.",
+     "en": "Lan gets up at six."
+    },
+    {
+     "de": "Sie frühstückt zu Hause.",
+     "ja": "家で朝ご飯を食べます。",
+     "kana": "いえであさごはんをたべます。",
+     "ro": "Ie de asagohan o tabemasu.",
+     "en": "She has breakfast at home."
+    },
+    {
+     "de": "Dann fährt sie mit dem Bus zur Arbeit.",
+     "ja": "それから、バスで会社に行きます。",
+     "kana": "それから、バスでかいしゃにいきます。",
+     "ro": "Sore kara, basu de kaisha ni ikimasu.",
+     "en": "Then she takes the bus to work.",
+     "g": "Dann đứng đầu câu nên chủ ngữ sie lùi ra sau động từ: động từ vẫn ở vị trí 2."
+    },
+    {
+     "de": "Sie arbeitet bis fünf Uhr.",
+     "ja": "五時まで働きます。",
+     "kana": "ごじまではたらきます。",
+     "ro": "Goji made hatarakimasu.",
+     "en": "She works until five.",
+     "g": "まで = đến (mốc thời gian); bis = đến."
+    },
+    {
+     "de": "Am Abend liest sie ein Buch.",
+     "ja": "夜、本を読みます。",
+     "kana": "よる、ほんをよみます。",
+     "ro": "Yoru, hon o yomimasu.",
+     "en": "In the evening she reads a book."
+    },
+    {
+     "de": "Um elf Uhr geht sie schlafen.",
+     "ja": "十一時に寝ます。",
+     "kana": "じゅういちじにねます。",
+     "ro": "Jūichiji ni nemasu.",
+     "en": "At eleven she goes to bed."
+    }
+   ],
+   "qs": [
+    {
+     "de": "Wann steht Lan auf?",
+     "ja": "ランさんは何時に起きますか。",
+     "ro": "Ran-san wa nanji ni okimasu ka?",
+     "en": "When does Lan get up?",
+     "o": [
+      [
+       "um sechs Uhr",
+       "六時",
+       "rokuji"
+      ],
+      [
+       "um acht Uhr",
+       "八時",
+       "hachiji"
+      ],
+      [
+       "um elf Uhr",
+       "十一時",
+       "jūichiji"
+      ],
+      [
+       "um fünf Uhr",
+       "五時",
+       "goji"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Wie fährt sie zur Arbeit?",
+     "ja": "何で会社に行きますか。",
+     "ro": "Nan de kaisha ni ikimasu ka?",
+     "en": "How does she get to work?",
+     "o": [
+      [
+       "mit dem Bus",
+       "バスで",
+       "basu de"
+      ],
+      [
+       "mit dem Zug",
+       "電車で",
+       "densha de"
+      ],
+      [
+       "mit dem Auto",
+       "車で",
+       "kuruma de"
+      ],
+      [
+       "zu Fuß",
+       "歩いて",
+       "aruite"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Was macht sie am Abend?",
+     "ja": "夜、何をしますか。",
+     "ro": "Yoru, nani o shimasu ka?",
+     "en": "What does she do in the evening?",
+     "o": [
+      [
+       "Sie liest ein Buch.",
+       "本を読みます",
+       "hon o yomimasu"
+      ],
+      [
+       "Sie arbeitet.",
+       "働きます",
+       "hatarakimasu"
+      ],
+      [
+       "Sie kocht.",
+       "料理します",
+       "ryōri shimasu"
+      ],
+      [
+       "Sie schwimmt.",
+       "泳ぎます",
+       "oyogimasu"
+      ]
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ],
+ "roadmap": [
+  {
+   "lv": "A2",
+   "t": "Phần 2 · Sơ cấp",
+   "units": [
+    "Kể chuyện đã xảy ra (quá khứ: Perfekt / ～ました)",
+    "Kế hoạch & rủ rê (～ましょう, wollen)",
+    "Sức khoẻ, đi khám",
+    "Du lịch, khách sạn",
+    "Nhà cửa",
+    "Công việc",
+    "So sánh, mô tả người"
+   ]
+  },
+  {
+   "lv": "B1",
+   "t": "Phần 3 · Trung cấp",
+   "units": [
+    "Kể chuyện dài",
+    "Nêu ý kiến",
+    "Giả định (wenn… / ～たら)",
+    "Tin tức đơn giản",
+    "Văn hoá Đức & Nhật",
+    "Truyện phân cấp B1"
+   ]
+  }
+ ]
+}

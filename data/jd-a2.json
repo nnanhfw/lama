@@ -1,0 +1,1075 @@
+{
+ "level": "A2",
+ "units": [
+  {
+   "id": "ja2u1",
+   "lv": "A2",
+   "t": "Chuyện đã xảy ra",
+   "e": "⏮️",
+   "d": "Kể việc đã làm và đã từng trải qua.",
+   "tde": "Was ist passiert?",
+   "tja": "きのう の こと",
+   "tro": "kinō no koto",
+   "items": [
+    {
+     "e": "🍽️",
+     "de": "Ich habe schon gegessen.",
+     "ja": "もう 食べました",
+     "kana": "もう たべました",
+     "ro": "mō tabemashita",
+     "en": "I've already eaten.",
+     "g": "Perfekt tiếng Đức = haben/sein + phân từ II (gegessen) ở cuối câu. Nhật: ～ました = quá khứ lịch sự, もう = rồi."
+    },
+    {
+     "e": "🎬",
+     "de": "Gestern habe ich einen Film gesehen.",
+     "ja": "昨日 映画 を 見ました",
+     "kana": "きのう えいが を みました",
+     "ro": "kinō eiga o mimashita",
+     "en": "Yesterday I watched a film.",
+     "g": "Gestern đứng đầu câu nên chủ ngữ ich lùi ra sau: động từ habe vẫn ở vị trí 2."
+    },
+    {
+     "e": "🗼",
+     "de": "Ich bin nach Tokio gefahren.",
+     "ja": "東京 に 行きました",
+     "kana": "とうきょう に いきました",
+     "ro": "Tōkyō ni ikimashita",
+     "en": "I went to Tokyo.",
+     "g": "Động từ di chuyển (fahren, gehen, fliegen) dùng sein trong Perfekt: ich bin gefahren."
+    },
+    {
+     "e": "✈️",
+     "de": "Ich war schon einmal in Deutschland.",
+     "ja": "ドイツ に 行った こと が あります",
+     "kana": "ドイツ に いった こと が あります",
+     "ro": "Doitsu ni itta koto ga arimasu",
+     "en": "I've been to Germany before.",
+     "g": "～た ことが あります = đã từng. Đức: war (quá khứ của sein) + schon einmal (đã một lần)."
+    },
+    {
+     "e": "🍣",
+     "de": "Ich habe noch nie Sushi gegessen.",
+     "ja": "すし を 食べた こと が ありません",
+     "kana": "すし を たべた こと が ありません",
+     "ro": "sushi o tabeta koto ga arimasen",
+     "en": "I've never eaten sushi.",
+     "g": "noch nie = chưa bao giờ. Phủ định của ～たことがあります là ～たことがありません."
+    },
+    {
+     "e": "📆",
+     "de": "letzte Woche",
+     "ja": "先週",
+     "kana": "せんしゅう",
+     "ro": "senshū",
+     "en": "last week",
+     "g": "先 = trước: 先週 tuần trước, 先月 tháng trước."
+    },
+    {
+     "e": "🗓️",
+     "de": "letztes Jahr",
+     "ja": "去年",
+     "kana": "きょねん",
+     "ro": "kyonen",
+     "en": "last year",
+     "g": "letzt- đổi đuôi theo giống: letzte Woche (die), letztes Jahr (das), letzten Monat (der)."
+    },
+    {
+     "e": "⏪",
+     "de": "vor zwei Tagen",
+     "ja": "二日 前",
+     "kana": "ふつか まえ",
+     "ro": "futsuka mae",
+     "en": "two days ago",
+     "g": "vor + Dativ = cách đây (Tage → Tagen). 前 sau một khoảng thời gian = trước. 二日 đọc ふつか."
+    },
+    {
+     "e": "🏖️",
+     "de": "Was hast du am Wochenende gemacht?",
+     "ja": "週末 は 何 を しましたか",
+     "kana": "しゅうまつ は なに を しましたか",
+     "ro": "shūmatsu wa nani o shimashita ka",
+     "en": "What did you do at the weekend?",
+     "g": "machen → gemacht; する → しました."
+    },
+    {
+     "e": "😩",
+     "de": "Ich war müde.",
+     "ja": "疲れて いました",
+     "kana": "つかれて いました",
+     "ro": "tsukarete imashita",
+     "en": "I was tired.",
+     "g": "war = quá khứ của sein. 疲れています = đang ở trạng thái mệt; đổi います → いました là quá khứ."
+    }
+   ]
+  },
+  {
+   "id": "ja2u2",
+   "lv": "A2",
+   "t": "Kế hoạch & tương lai",
+   "e": "🧭",
+   "d": "Nói dự định, rủ rê, nhận lời và từ chối.",
+   "tde": "Pläne",
+   "tja": "よてい",
+   "tro": "yotei",
+   "items": [
+    {
+     "e": "💼",
+     "de": "Morgen arbeite ich.",
+     "ja": "明日 は 仕事 です",
+     "kana": "あした は しごと です",
+     "ro": "ashita wa shigoto desu",
+     "en": "Tomorrow I'm working.",
+     "g": "Tiếng Đức hay dùng thì hiện tại + từ chỉ thời gian để nói tương lai. Thể ます của Nhật cũng vừa là hiện tại vừa là tương lai."
+    },
+    {
+     "e": "🧳",
+     "de": "Ich werde nach Japan reisen.",
+     "ja": "日本 へ 旅行 する つもり です",
+     "kana": "にほん へ りょこう する つもり です",
+     "ro": "Nihon e ryokō suru tsumori desu",
+     "en": "I'm going to travel to Japan.",
+     "g": "werden + nguyên mẫu ở cuối = sẽ. ～つもりです = định (làm). へ chỉ hướng, đọc “e”."
+    },
+    {
+     "e": "🌧️",
+     "de": "Es wird regnen.",
+     "ja": "雨 が 降る でしょう",
+     "kana": "あめ が ふる でしょう",
+     "ro": "ame ga furu deshō",
+     "en": "It's going to rain.",
+     "g": "でしょう = có lẽ sẽ (dự đoán). Thời tiết tiếng Đức dùng chủ ngữ giả es."
+    },
+    {
+     "e": "🎓",
+     "de": "Nächstes Jahr möchte ich im Ausland studieren.",
+     "ja": "来年 留学 したい です",
+     "kana": "らいねん りゅうがく したい です",
+     "ro": "rainen ryūgaku shitai desu",
+     "en": "Next year I want to study abroad.",
+     "g": "～たい = muốn (làm). möchte ở vị trí 2, studieren xuống cuối câu."
+    },
+    {
+     "e": "🌆",
+     "de": "Was machst du heute Abend?",
+     "ja": "今晩 何 を しますか",
+     "kana": "こんばん なに を しますか",
+     "ro": "konban nani o shimasu ka",
+     "en": "What are you doing tonight?",
+     "g": "heute Abend = 今晩 = tối nay."
+    },
+    {
+     "e": "🙌",
+     "de": "Kommst du mit?",
+     "ja": "いっしょに 行きませんか",
+     "kana": "いっしょに いきませんか",
+     "ro": "issho ni ikimasen ka",
+     "en": "Do you want to come along?",
+     "g": "～ませんか = lời rủ lịch sự (“đi cùng không?”). mitkommen là động từ tách: mit chạy ra cuối."
+    },
+    {
+     "e": "😊",
+     "de": "Gerne!",
+     "ja": "ぜひ",
+     "kana": "",
+     "ro": "zehi",
+     "en": "I'd love to!",
+     "g": "Nhận lời nhiệt tình. Gerne = rất sẵn lòng."
+    },
+    {
+     "e": "🙏",
+     "de": "Tut mir leid, ich kann nicht.",
+     "ja": "すみません、 ちょっと…",
+     "kana": "",
+     "ro": "sumimasen, chotto…",
+     "en": "Sorry, I can't.",
+     "g": "Người Nhật từ chối khéo bằng ちょっと… bỏ lửng câu. Đức: kann ở vị trí 2, nicht ở cuối."
+    },
+    {
+     "e": "🕗",
+     "de": "Treffen wir uns um acht?",
+     "ja": "八時 に 会いましょうか",
+     "kana": "はちじ に あいましょうか",
+     "ro": "hachiji ni aimashō ka",
+     "en": "Shall we meet at eight?",
+     "g": "～ましょうか = mình … nhé? Câu hỏi có/không tiếng Đức đưa động từ lên đầu; sich treffen = gặp nhau."
+    },
+    {
+     "e": "📅",
+     "de": "nächsten Monat",
+     "ja": "来月",
+     "kana": "らいげつ",
+     "ro": "raigetsu",
+     "en": "next month",
+     "g": "来 = tới: 来週 tuần tới, 来月 tháng tới, 来年 năm tới."
+    }
+   ]
+  },
+  {
+   "id": "ja2u3",
+   "lv": "A2",
+   "t": "Sức khoẻ & đi khám",
+   "e": "🩺",
+   "d": "Tả triệu chứng, đặt lịch khám, nghe lời dặn.",
+   "tde": "Gesundheit",
+   "tja": "けんこう",
+   "tro": "kenkō",
+   "items": [
+    {
+     "e": "🤕",
+     "de": "Ich habe Kopfschmerzen.",
+     "ja": "頭 が 痛い です",
+     "kana": "あたま が いたい です",
+     "ro": "atama ga itai desu",
+     "en": "I have a headache.",
+     "g": "Bộ phận + が 痛い = đau … Đức ghép: Kopf (đầu) + Schmerzen (cơn đau)."
+    },
+    {
+     "e": "🤢",
+     "de": "Ich habe Bauchschmerzen.",
+     "ja": "お腹 が 痛い です",
+     "kana": "おなか が いたい です",
+     "ro": "onaka ga itai desu",
+     "en": "I have a stomach ache."
+    },
+    {
+     "e": "🌡️",
+     "de": "Ich habe Fieber.",
+     "ja": "熱 が あります",
+     "kana": "ねつ が あります",
+     "ro": "netsu ga arimasu",
+     "en": "I have a fever.",
+     "g": "Nghĩa đen tiếng Nhật: “có sốt”. Fieber không cần mạo từ."
+    },
+    {
+     "e": "🤧",
+     "de": "Ich bin erkältet.",
+     "ja": "風邪 を ひきました",
+     "kana": "かぜ を ひきました",
+     "ro": "kaze o hikimashita",
+     "en": "I have a cold.",
+     "g": "Nhật nói “kéo (bắt) cảm” (ひく). Đức: erkältet là tính từ “bị cảm”."
+    },
+    {
+     "e": "👩‍⚕️",
+     "de": "der Arzt",
+     "ja": "医者",
+     "kana": "いしゃ",
+     "ro": "isha",
+     "en": "doctor",
+     "g": "der Arzt (nam) / die Ärztin (nữ). Gọi bác sĩ Nhật lịch sự: 先生 (せんせい)."
+    },
+    {
+     "e": "💊",
+     "de": "das Medikament",
+     "ja": "薬",
+     "kana": "くすり",
+     "ro": "kusuri",
+     "en": "medicine",
+     "g": "Uống thuốc: 薬を 飲む (dùng “uống” cả với thuốc viên)."
+    },
+    {
+     "e": "📞",
+     "de": "Ich möchte einen Termin machen.",
+     "ja": "予約 を したい です",
+     "kana": "よやく を したい です",
+     "ro": "yoyaku o shitai desu",
+     "en": "I'd like to make an appointment.",
+     "g": "der Termin = cuộc hẹn → einen Termin (Akkusativ). 予約 = đặt trước."
+    },
+    {
+     "e": "🛌",
+     "de": "Sie müssen sich ausruhen.",
+     "ja": "ゆっくり 休んで ください",
+     "kana": "ゆっくり やすんで ください",
+     "ro": "yukkuri yasunde kudasai",
+     "en": "You need to rest.",
+     "g": "müssen + nguyên mẫu ở cuối = phải. ～て ください = hãy …"
+    },
+    {
+     "e": "🚰",
+     "de": "Trinken Sie viel Wasser.",
+     "ja": "水 を たくさん 飲んで ください",
+     "kana": "みず を たくさん のんで ください",
+     "ro": "mizu o takusan nonde kudasai",
+     "en": "Drink lots of water.",
+     "g": "たくさん = nhiều. Mệnh lệnh lịch sự tiếng Đức: động từ + Sie ở đầu câu."
+    },
+    {
+     "e": "😌",
+     "de": "Es geht mir besser.",
+     "ja": "よく なりました",
+     "kana": "",
+     "ro": "yoku narimashita",
+     "en": "I'm feeling better.",
+     "g": "～く なりました = đã trở nên … (いい → よく). besser là so sánh hơn của gut."
+    }
+   ]
+  },
+  {
+   "id": "ja2u4",
+   "lv": "A2",
+   "t": "Du lịch & đặt phòng",
+   "e": "🧳",
+   "d": "Khách sạn, vé tàu, hỏi đường và xin phép.",
+   "tde": "Reisen",
+   "tja": "りょこう",
+   "tro": "ryokō",
+   "items": [
+    {
+     "e": "🏨",
+     "de": "Ich habe ein Zimmer reserviert.",
+     "ja": "部屋 を 予約 しました",
+     "kana": "へや を よやく しました",
+     "ro": "heya o yoyaku shimashita",
+     "en": "I've booked a room.",
+     "g": "Động từ đuôi -ieren không thêm ge-: reservieren → reserviert."
+    },
+    {
+     "e": "🌙",
+     "de": "Für wie viele Nächte?",
+     "ja": "何泊 ですか",
+     "kana": "なんぱく ですか",
+     "ro": "nanpaku desu ka",
+     "en": "For how many nights?",
+     "g": "～泊 = số đêm: 一泊 いっぱく, 二泊 にはく, 三泊 さんぱく."
+    },
+    {
+     "e": "✌️",
+     "de": "Zwei Nächte.",
+     "ja": "二泊 です",
+     "kana": "にはく です",
+     "ro": "nihaku desu",
+     "en": "Two nights.",
+     "g": "die Nacht → số nhiều die Nächte."
+    },
+    {
+     "e": "🎟️",
+     "de": "eine Rückfahrkarte",
+     "ja": "往復 の 切符",
+     "kana": "おうふく の きっぷ",
+     "ro": "ōfuku no kippu",
+     "en": "a return ticket",
+     "g": "Rück (về) + Fahrkarte. 往復 = khứ hồi, 片道 (かたみち) = một chiều."
+    },
+    {
+     "e": "🚄",
+     "de": "Wann fährt der Zug ab?",
+     "ja": "電車 は 何時 に 出ますか",
+     "kana": "でんしゃ は なんじ に でますか",
+     "ro": "densha wa nanji ni demasu ka",
+     "en": "When does the train leave?",
+     "g": "abfahren là động từ tách: ab ra cuối câu. 出ます = rời đi."
+    },
+    {
+     "e": "🛂",
+     "de": "der Reisepass",
+     "ja": "パスポート",
+     "kana": "",
+     "ro": "pasupōto",
+     "en": "passport"
+    },
+    {
+     "e": "💼",
+     "de": "der Koffer",
+     "ja": "スーツケース",
+     "kana": "",
+     "ro": "sūtsukēsu",
+     "en": "suitcase"
+    },
+    {
+     "e": "🗺️",
+     "de": "Können Sie mir das auf der Karte zeigen?",
+     "ja": "地図 で 教えて ください",
+     "kana": "ちず で おしえて ください",
+     "ro": "chizu de oshiete kudasai",
+     "en": "Can you show me on the map?",
+     "g": "mir = cho tôi (Dativ). 教えて ください = hãy chỉ cho tôi."
+    },
+    {
+     "e": "📷",
+     "de": "Darf man hier fotografieren?",
+     "ja": "ここ で 写真 を 撮って も いい ですか",
+     "kana": "ここ で しゃしん を とって も いい ですか",
+     "ro": "koko de shashin o totte mo ii desu ka",
+     "en": "Can I take photos here?",
+     "g": "～ても いいですか = có được phép … không? dürfen = được phép; man = người ta."
+    },
+    {
+     "e": "🤩",
+     "de": "Es war super!",
+     "ja": "とても 楽しかった です",
+     "kana": "とても たのしかった です",
+     "ro": "totemo tanoshikatta desu",
+     "en": "It was great!",
+     "g": "Quá khứ tính từ đuôi い: 楽しい → 楽しかった."
+    }
+   ]
+  },
+  {
+   "id": "ja2u5",
+   "lv": "A2",
+   "t": "Nhà cửa & thuê nhà",
+   "e": "🏠",
+   "d": "Các phòng trong nhà, đi thuê và báo hỏng.",
+   "tde": "Wohnen",
+   "tja": "すまい",
+   "tro": "sumai",
+   "items": [
+    {
+     "e": "🏢",
+     "de": "die Wohnung",
+     "ja": "アパート",
+     "kana": "",
+     "ro": "apāto",
+     "en": "apartment",
+     "g": "アパート = căn hộ cho thuê bình dân; マンション là chung cư khang trang hơn."
+    },
+    {
+     "e": "🛋️",
+     "de": "das Wohnzimmer",
+     "ja": "居間",
+     "kana": "いま",
+     "ro": "ima",
+     "en": "living room",
+     "g": "Wohn (ở) + Zimmer (phòng). Nhà Nhật hiện đại hay gọi là リビング."
+    },
+    {
+     "e": "🍳",
+     "de": "die Küche",
+     "ja": "台所",
+     "kana": "だいどころ",
+     "ro": "daidokoro",
+     "en": "kitchen"
+    },
+    {
+     "e": "🛏️",
+     "de": "das Schlafzimmer",
+     "ja": "寝室",
+     "kana": "しんしつ",
+     "ro": "shinshitsu",
+     "en": "bedroom",
+     "g": "schlafen (ngủ) + Zimmer."
+    },
+    {
+     "e": "🛁",
+     "de": "das Badezimmer",
+     "ja": "お風呂",
+     "kana": "おふろ",
+     "ro": "ofuro",
+     "en": "bathroom",
+     "g": "Nhà Nhật thường tách phòng tắm (お風呂) và nhà vệ sinh (トイレ)."
+    },
+    {
+     "e": "🔑",
+     "de": "Ich möchte eine Wohnung mieten.",
+     "ja": "アパート を 借りたい です",
+     "kana": "アパート を かりたい です",
+     "ro": "apāto o karitai desu",
+     "en": "I'd like to rent an apartment.",
+     "g": "mieten = thuê; 借りる = mượn, thuê."
+    },
+    {
+     "e": "💶",
+     "de": "Wie hoch ist die Miete?",
+     "ja": "家賃 は いくら ですか",
+     "kana": "やちん は いくら ですか",
+     "ro": "yachin wa ikura desu ka",
+     "en": "How much is the rent?",
+     "g": "die Miete = tiền thuê. Hỏi mức tiền tiếng Đức hay dùng Wie hoch…? (“cao bao nhiêu”)."
+    },
+    {
+     "e": "🧺",
+     "de": "Gibt es eine Waschmaschine?",
+     "ja": "洗濯機 は ありますか",
+     "kana": "せんたくき は ありますか",
+     "ro": "sentakuki wa arimasu ka",
+     "en": "Is there a washing machine?",
+     "g": "Es gibt + Akkusativ = có. Đồ vật dùng あります, người và con vật dùng います."
+    },
+    {
+     "e": "🚇",
+     "de": "Die Wohnung liegt nahe am Bahnhof.",
+     "ja": "駅 から 近い です",
+     "kana": "えき から ちかい です",
+     "ro": "eki kara chikai desu",
+     "en": "The apartment is near the station.",
+     "g": "Nhật nói “gần tính từ ga” (から 近い). Đức: liegen = nằm (ở đâu); nahe an = gần."
+    },
+    {
+     "e": "🥶",
+     "de": "Die Heizung funktioniert nicht.",
+     "ja": "暖房 が 壊れて います",
+     "kana": "だんぼう が こわれて います",
+     "ro": "danbō ga kowarete imasu",
+     "en": "The heating doesn't work.",
+     "g": "壊れています = đang bị hỏng (trạng thái)."
+    }
+   ]
+  },
+  {
+   "id": "ja2u6",
+   "lv": "A2",
+   "t": "Công việc & email",
+   "e": "📧",
+   "d": "Câu quen dùng ở công ty và trong email trang trọng.",
+   "tde": "Arbeit",
+   "tja": "しごと",
+   "tro": "shigoto",
+   "items": [
+    {
+     "e": "🏪",
+     "de": "Ich arbeite in einem Familienunternehmen.",
+     "ja": "家族 の 会社 で 働いて います",
+     "kana": "かぞく の かいしゃ で はたらいて います",
+     "ro": "kazoku no kaisha de hataraite imasu",
+     "en": "I work in a family business.",
+     "g": "in + Dativ: das Unternehmen → in einem Unternehmen. の nối hai danh từ = “của”."
+    },
+    {
+     "e": "✉️",
+     "de": "Sehr geehrte Damen und Herren,",
+     "ja": "お世話に なって おります。",
+     "kana": "おせわに なって おります。",
+     "ro": "osewa ni natte orimasu.",
+     "en": "Dear Sir or Madam,",
+     "g": "Hai câu mở đầu email công việc. Câu Nhật nghĩa đen: “luôn được quý vị giúp đỡ”, dùng cả với khách quen."
+    },
+    {
+     "e": "📎",
+     "de": "Im Anhang sende ich Ihnen den Bericht.",
+     "ja": "報告書 を 添付 します",
+     "kana": "ほうこくしょ を てんぷ します",
+     "ro": "hōkokusho o tenpu shimasu",
+     "en": "Please find the report attached.",
+     "g": "Im Anhang đứng đầu nên sende ở vị trí 2. Ihnen = cho ông/bà (Dativ của Sie). 添付 = đính kèm."
+    },
+    {
+     "e": "✍️",
+     "de": "Mit freundlichen Grüßen",
+     "ja": "よろしく お願いいたします",
+     "kana": "よろしく おねがいいたします",
+     "ro": "yoroshiku onegai itashimasu",
+     "en": "Kind regards",
+     "g": "Câu kết email trang trọng. いたします khiêm nhường hơn します."
+    },
+    {
+     "e": "👥",
+     "de": "die Besprechung",
+     "ja": "会議",
+     "kana": "かいぎ",
+     "ro": "kaigi",
+     "en": "meeting"
+    },
+    {
+     "e": "🕘",
+     "de": "Die Besprechung beginnt um neun Uhr.",
+     "ja": "会議 は 九時 から です",
+     "kana": "かいぎ は くじ から です",
+     "ro": "kaigi wa kuji kara desu",
+     "en": "The meeting starts at nine.",
+     "g": "から = bắt đầu từ (giờ). 九時 đọc くじ."
+    },
+    {
+     "e": "📊",
+     "de": "der Bericht",
+     "ja": "報告書",
+     "kana": "ほうこくしょ",
+     "ro": "hōkokusho",
+     "en": "report"
+    },
+    {
+     "e": "🤝",
+     "de": "der Kunde",
+     "ja": "お客様",
+     "kana": "おきゃくさま",
+     "ro": "okyakusama",
+     "en": "customer",
+     "g": "様 (さま) là kính ngữ, lịch sự hơn さん. der Kunde (nam) / die Kundin (nữ)."
+    },
+    {
+     "e": "🧾",
+     "de": "die Rechnung",
+     "ja": "請求書",
+     "kana": "せいきゅうしょ",
+     "ro": "seikyūsho",
+     "en": "invoice",
+     "g": "die Rechnung vừa là hoá đơn thanh toán, vừa là “tính tiền” ở nhà hàng."
+    },
+    {
+     "e": "⏳",
+     "de": "Ich bin gerade beschäftigt.",
+     "ja": "今 忙しい です",
+     "kana": "いま いそがしい です",
+     "ro": "ima isogashii desu",
+     "en": "I'm busy right now.",
+     "g": "gerade = đúng lúc này."
+    }
+   ]
+  },
+  {
+   "id": "ja2u7",
+   "lv": "A2",
+   "t": "So sánh & mô tả người",
+   "e": "🪞",
+   "d": "Tả ngoại hình, tính cách và so sánh hơn, nhất.",
+   "tde": "Beschreiben",
+   "tja": "せつめい",
+   "tro": "setsumei",
+   "items": [
+    {
+     "e": "🧍",
+     "de": "Er ist groß.",
+     "ja": "彼 は 背 が 高い です",
+     "kana": "かれ は せ が たかい です",
+     "ro": "kare wa se ga takai desu",
+     "en": "He is tall.",
+     "g": "Người cao tiếng Nhật là 背が 高い (“lưng cao”). Đức: groß dùng cho cả người cao và vật to."
+    },
+    {
+     "e": "🥰",
+     "de": "Sie ist nett.",
+     "ja": "彼女 は 優しい です",
+     "kana": "かのじょ は やさしい です",
+     "ro": "kanojo wa yasashii desu",
+     "en": "She is kind."
+    },
+    {
+     "e": "👓",
+     "de": "Er trägt eine Brille.",
+     "ja": "彼 は 眼鏡 を かけて います",
+     "kana": "かれ は めがね を かけて います",
+     "ro": "kare wa megane o kakete imasu",
+     "en": "He wears glasses.",
+     "g": "Nhật có động từ riêng cho từng món: 眼鏡を かける, 帽子を かぶる, 靴を はく. Đức dùng tragen cho tất cả."
+    },
+    {
+     "e": "💇‍♀️",
+     "de": "Sie hat lange Haare.",
+     "ja": "彼女 は 髪 が 長い です",
+     "kana": "かのじょ は かみ が ながい です",
+     "ro": "kanojo wa kami ga nagai desu",
+     "en": "She has long hair.",
+     "g": "A は B が + tính từ = A có B (thế nào). Haare thường ở số nhiều."
+    },
+    {
+     "e": "🏙️",
+     "de": "Tokio ist größer als Hanoi.",
+     "ja": "東京 は ハノイ より 大きい です",
+     "kana": "とうきょう は ハノイ より おおきい です",
+     "ro": "Tōkyō wa Hanoi yori ōkii desu",
+     "en": "Tokyo is bigger than Hanoi.",
+     "g": "Đức: tính từ + -er + als (groß → größer). Nhật: B より = hơn B, tính từ giữ nguyên."
+    },
+    {
+     "e": "🍵",
+     "de": "Tee ist billiger als Kaffee.",
+     "ja": "お茶 は コーヒー より 安い です",
+     "kana": "おちゃ は コーヒー より やすい です",
+     "ro": "ocha wa kōhī yori yasui desu",
+     "en": "Tea is cheaper than coffee."
+    },
+    {
+     "e": "📏",
+     "de": "Er ist so groß wie ich.",
+     "ja": "彼 は わたし と 同じ ぐらい 背 が 高い です",
+     "kana": "かれ は わたし と おなじ ぐらい せ が たかい です",
+     "ro": "kare wa watashi to onaji gurai se ga takai desu",
+     "en": "He is as tall as me.",
+     "g": "so … wie = … bằng …; と 同じ ぐらい = khoảng bằng với."
+    },
+    {
+     "e": "🌟",
+     "de": "Das ist der schönste Tag meines Lebens.",
+     "ja": "人生 で 一番 いい 日 です",
+     "kana": "じんせい で いちばん いい ひ です",
+     "ro": "jinsei de ichiban ii hi desu",
+     "en": "It's the best day of my life.",
+     "g": "Cao nhất: Đức thêm -ste (schön → der schönste); Nhật đặt 一番 trước tính từ."
+    },
+    {
+     "e": "🗣️",
+     "de": "Er spricht sehr gut Deutsch.",
+     "ja": "彼 は ドイツ語 が とても 上手 です",
+     "kana": "かれ は ドイツご が とても じょうず です",
+     "ro": "kare wa doitsugo ga totemo jōzu desu",
+     "en": "He speaks German very well.",
+     "g": "～が 上手 = giỏi … Không dùng 上手 để tự khen mình; nói về mình thì dùng 得意 (とくい)."
+    },
+    {
+     "e": "🤔",
+     "de": "Wie ist er?",
+     "ja": "どんな 人 ですか",
+     "kana": "どんな ひと ですか",
+     "ro": "donna hito desu ka",
+     "en": "What is he like?",
+     "g": "どんな = như thế nào (đứng trước danh từ)."
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "js4",
+   "after": "ja2u1",
+   "t": "Lans Wochenende · ランさんの週末",
+   "e": "⛩️",
+   "lines": [
+    {
+     "de": "Am Samstag bin ich nach Kyoto gefahren.",
+     "ja": "土曜日に京都へ行きました。",
+     "kana": "どようびにきょうとへいきました。",
+     "ro": "Doyōbi ni Kyōto e ikimashita.",
+     "en": "On Saturday I went to Kyoto.",
+     "g": "Am Samstag đứng đầu câu nên bin ở vị trí 2, ich lùi ra sau."
+    },
+    {
+     "de": "Ich habe viele Tempel gesehen.",
+     "ja": "お寺をたくさん見ました。",
+     "kana": "おてらをたくさんみました。",
+     "ro": "O-tera o takusan mimashita.",
+     "en": "I saw lots of temples.",
+     "g": "sehen → gesehen."
+    },
+    {
+     "de": "Mittags habe ich Ramen gegessen.",
+     "ja": "昼ご飯にラーメンを食べました。",
+     "kana": "ひるごはんにラーメンをたべました。",
+     "ro": "Hirugohan ni rāmen o tabemashita.",
+     "en": "For lunch I ate ramen."
+    },
+    {
+     "de": "Das war sehr lecker!",
+     "ja": "とてもおいしかったです。",
+     "kana": "",
+     "ro": "Totemo oishikatta desu.",
+     "en": "It was very tasty!",
+     "g": "おいしい → おいしかった (quá khứ)."
+    },
+    {
+     "de": "Am Abend war ich sehr müde.",
+     "ja": "夜はとても疲れていました。",
+     "kana": "よるはとてもつかれていました。",
+     "ro": "Yoru wa totemo tsukarete imashita.",
+     "en": "In the evening I was very tired."
+    },
+    {
+     "de": "Am Sonntag habe ich zu Hause ein Buch gelesen.",
+     "ja": "日曜日は家で本を読みました。",
+     "kana": "にちようびはいえでほんをよみました。",
+     "ro": "Nichiyōbi wa ie de hon o yomimashita.",
+     "en": "On Sunday I read a book at home."
+    }
+   ],
+   "qs": [
+    {
+     "de": "Wohin ist Lan am Samstag gefahren?",
+     "ja": "ランさんは土曜日にどこへ行きましたか。",
+     "ro": "Ran-san wa doyōbi ni doko e ikimashita ka?",
+     "en": "Where did Lan go on Saturday?",
+     "o": [
+      [
+       "nach Kyoto",
+       "京都",
+       "Kyōto"
+      ],
+      [
+       "nach Tokio",
+       "東京",
+       "Tōkyō"
+      ],
+      [
+       "nach Osaka",
+       "大阪",
+       "Ōsaka"
+      ],
+      [
+       "nach Berlin",
+       "ベルリン",
+       "Berurin"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Was hat Lan mittags gegessen?",
+     "ja": "ランさんは昼ご飯に何を食べましたか。",
+     "ro": "Ran-san wa hirugohan ni nani o tabemashita ka?",
+     "en": "What did Lan eat for lunch?",
+     "o": [
+      [
+       "Ramen",
+       "ラーメン",
+       "rāmen"
+      ],
+      [
+       "Sushi",
+       "すし",
+       "sushi"
+      ],
+      [
+       "Brot",
+       "パン",
+       "pan"
+      ],
+      [
+       "Reis",
+       "ご飯",
+       "gohan"
+      ]
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "js5",
+   "after": "ja2u3",
+   "t": "Beim Arzt · 病院で",
+   "e": "🩺",
+   "lines": [
+    {
+     "de": "„Was fehlt Ihnen?“",
+     "ja": "「どうしましたか。」",
+     "kana": "",
+     "ro": "“Dō shimashita ka?”",
+     "en": "“What's the matter?”",
+     "g": "Câu bác sĩ hay hỏi: “Ông/bà bị làm sao?”"
+    },
+    {
+     "de": "„Ich habe Kopfschmerzen und Fieber.“",
+     "ja": "「頭が痛くて、熱があります。」",
+     "kana": "「あたまがいたくて、ねつがあります。」",
+     "ro": "“Atama ga itakute, netsu ga arimasu.”",
+     "en": "“I have a headache and a fever.”",
+     "g": "痛い → 痛くて để nối sang vế sau."
+    },
+    {
+     "de": "„Seit wann?“",
+     "ja": "「いつからですか。」",
+     "kana": "",
+     "ro": "“Itsu kara desu ka?”",
+     "en": "“Since when?”",
+     "g": "seit = từ (lúc nào) đến giờ, đi với thì hiện tại."
+    },
+    {
+     "de": "„Seit gestern.“",
+     "ja": "「昨日からです。」",
+     "kana": "「きのうからです。」",
+     "ro": "“Kinō kara desu.”",
+     "en": "“Since yesterday.”"
+    },
+    {
+     "de": "„Sie sind erkältet. Hier ist ein Medikament.“",
+     "ja": "「風邪ですね。薬を出します。」",
+     "kana": "「かぜですね。くすりをだします。」",
+     "ro": "“Kaze desu ne. Kusuri o dashimasu.”",
+     "en": "“You have a cold. Here is some medicine.”",
+     "g": "ね cuối câu: xác nhận nhẹ (“… nhỉ / … đấy”)."
+    },
+    {
+     "de": "„Trinken Sie viel Wasser und ruhen Sie sich aus.“",
+     "ja": "「水をたくさん飲んで、ゆっくり休んでください。」",
+     "kana": "「みずをたくさんのんで、ゆっくりやすんでください。」",
+     "ro": "“Mizu o takusan nonde, yukkuri yasunde kudasai.”",
+     "en": "“Drink lots of water and rest.”",
+     "g": "Thể て nối hai lời dặn: 飲んで、休んでください."
+    },
+    {
+     "de": "Drei Tage später geht es Lan besser.",
+     "ja": "三日後、ランさんはよくなりました。",
+     "kana": "みっかご、ランさんはよくなりました。",
+     "ro": "Mikka go, Ran-san wa yoku narimashita.",
+     "en": "Three days later Lan feels better."
+    }
+   ],
+   "qs": [
+    {
+     "de": "Was hat Lan?",
+     "ja": "ランさんはどうしましたか。",
+     "ro": "Ran-san wa dō shimashita ka?",
+     "en": "What's wrong with Lan?",
+     "o": [
+      [
+       "Kopfschmerzen und Fieber",
+       "頭が痛くて熱がある",
+       "atama ga itakute netsu ga aru"
+      ],
+      [
+       "Bauchschmerzen",
+       "お腹が痛い",
+       "onaka ga itai"
+      ],
+      [
+       "Sie ist nur müde.",
+       "疲れているだけ",
+       "tsukarete iru dake"
+      ],
+      [
+       "Nichts",
+       "何もない",
+       "nani mo nai"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Seit wann ist sie krank?",
+     "ja": "いつから具合が悪いですか。",
+     "ro": "Itsu kara guai ga warui desu ka?",
+     "en": "Since when has she been ill?",
+     "o": [
+      [
+       "seit gestern",
+       "昨日から",
+       "kinō kara"
+      ],
+      [
+       "seit einer Woche",
+       "一週間前から",
+       "isshūkan mae kara"
+      ],
+      [
+       "seit heute",
+       "今日から",
+       "kyō kara"
+      ],
+      [
+       "seit Montag",
+       "月曜日から",
+       "getsuyōbi kara"
+      ]
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "js6",
+   "after": "ja2u7",
+   "t": "Mein Freund Kenta · 友だちのケンタ",
+   "e": "🧑",
+   "lines": [
+    {
+     "de": "Das ist mein Freund Kenta.",
+     "ja": "こちらは友だちのケンタさんです。",
+     "kana": "こちらはともだちのケンタさんです。",
+     "ro": "Kochira wa tomodachi no Kenta-san desu.",
+     "en": "This is my friend Kenta.",
+     "g": "こちら lịch sự hơn これ khi giới thiệu người."
+    },
+    {
+     "de": "Er ist groß und trägt eine Brille.",
+     "ja": "背が高くて、眼鏡をかけています。",
+     "kana": "せがたかくて、めがねをかけています。",
+     "ro": "Se ga takakute, megane o kakete imasu.",
+     "en": "He is tall and wears glasses."
+    },
+    {
+     "de": "Er ist sehr nett.",
+     "ja": "とても優しいです。",
+     "kana": "とてもやさしいです。",
+     "ro": "Totemo yasashii desu.",
+     "en": "He is very kind."
+    },
+    {
+     "de": "Kenta ist älter als ich.",
+     "ja": "ケンタさんはわたしより年上です。",
+     "kana": "ケンタさんはわたしよりとしうえです。",
+     "ro": "Kenta-san wa watashi yori toshiue desu.",
+     "en": "Kenta is older than me.",
+     "g": "alt → älter: nhiều tính từ ngắn thêm Umlaut khi so sánh. 年上 = lớn tuổi hơn."
+    },
+    {
+     "de": "Er spricht sehr gut Deutsch.",
+     "ja": "ドイツ語がとても上手です。",
+     "kana": "ドイツごがとてもじょうずです。",
+     "ro": "Doitsugo ga totemo jōzu desu.",
+     "en": "He speaks German very well."
+    },
+    {
+     "de": "Er ist mein bester Freund.",
+     "ja": "一番の友だちです。",
+     "kana": "いちばんのともだちです。",
+     "ro": "Ichiban no tomodachi desu.",
+     "en": "He is my best friend.",
+     "g": "gut → besser → der beste (bất quy tắc)."
+    }
+   ],
+   "qs": [
+    {
+     "de": "Wie sieht Kenta aus?",
+     "ja": "ケンタさんはどんな人ですか。",
+     "ro": "Kenta-san wa donna hito desu ka?",
+     "en": "What does Kenta look like?",
+     "o": [
+      [
+       "Er ist groß und trägt eine Brille.",
+       "背が高くて眼鏡をかけている",
+       "se ga takakute megane o kakete iru"
+      ],
+      [
+       "Er ist klein.",
+       "背が低い",
+       "se ga hikui"
+      ],
+      [
+       "Er hat lange Haare.",
+       "髪が長い",
+       "kami ga nagai"
+      ],
+      [
+       "Er trägt einen Hut.",
+       "帽子をかぶっている",
+       "bōshi o kabutte iru"
+      ]
+     ],
+     "a": 0
+    },
+    {
+     "de": "Welche Sprache spricht Kenta gut?",
+     "ja": "ケンタさんは何語が上手ですか。",
+     "ro": "Kenta-san wa nanigo ga jōzu desu ka?",
+     "en": "Which language does Kenta speak well?",
+     "o": [
+      [
+       "Deutsch",
+       "ドイツ語",
+       "Doitsugo"
+      ],
+      [
+       "Englisch",
+       "英語",
+       "eigo"
+      ],
+      [
+       "Französisch",
+       "フランス語",
+       "Furansugo"
+      ],
+      [
+       "Chinesisch",
+       "中国語",
+       "Chūgokugo"
+      ]
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ],
+ "roadmap": [
+  {
+   "lv": "B1",
+   "t": "Phần 3 · Trung cấp",
+   "units": [
+    "Kể chuyện dài",
+    "Nêu ý kiến",
+    "Giả định (wenn… / ～たら)",
+    "Tin tức đơn giản",
+    "Văn hoá Đức & Nhật",
+    "Truyện phân cấp B1"
+   ]
+  }
+ ]
+}

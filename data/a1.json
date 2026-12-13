@@ -1,0 +1,1295 @@
+{
+"level": "A1",
+"units": [
+{
+"id": "u1",
+"t": "Chào hỏi & lịch sự",
+"e": "👋",
+"d": "Những câu dùng hằng ngày ngay từ phút đầu gặp ai đó.",
+"items": [
+{
+"e": "👋",
+"fr": "Bonjour",
+"zh": "你好",
+"py": "nǐ hǎo",
+"g": "你好 = 你 (bạn) + 好 (tốt). Bonjour = bon (tốt) + jour (ngày). Cả hai đều là “chúc điều tốt”.",
+"en": "Hello"
+},
+{
+"e": "🌙",
+"fr": "Bonsoir",
+"zh": "晚上 好",
+"py": "wǎnshang hǎo",
+"g": "Pháp: soir = buổi tối. Trung: thời điểm + 好 → 晚上好 (tối), 早上好 (sáng).",
+"en": "Good evening"
+},
+{
+"e": "🙋",
+"fr": "Au revoir",
+"zh": "再见",
+"py": "zàijiàn",
+"g": "再 = lại, 见 = gặp → “gặp lại”. Au revoir cũng có nghĩa đen là “hẹn gặp lại”.",
+"en": "Goodbye"
+},
+{
+"e": "📅",
+"fr": "À demain",
+"zh": "明天 见",
+"py": "míngtiān jiàn",
+"g": "Pháp: à + thời điểm = hẹn đến lúc đó (à bientôt = hẹn sớm gặp). Trung: thời điểm + 见.",
+"en": "See you tomorrow"
+},
+{
+"e": "🙏",
+"fr": "Merci",
+"zh": "谢谢",
+"py": "xièxie",
+"g": "Âm thứ hai của 谢谢 đọc nhẹ (thanh nhẹ, không dấu).",
+"en": "Thank you"
+},
+{
+"e": "😌",
+"fr": "De rien",
+"zh": "不 客气",
+"py": "bú kèqi",
+"g": "不 vốn đọc bù, nhưng đứng trước một âm thanh 4 thì đổi thành bú.",
+"en": "You're welcome"
+},
+{
+"e": "🙇",
+"fr": "Pardon",
+"zh": "对不起",
+"py": "duìbuqǐ",
+"g": "Pardon dùng khi lỡ va phải ai, ngắt lời. Xin lỗi sâu hơn: Je suis désolé(e).",
+"en": "Sorry"
+},
+{
+"e": "🤲",
+"fr": "S'il vous plaît",
+"zh": "请",
+"py": "qǐng",
+"g": "S'il vous plaît thường đứng cuối câu. 请 đứng đầu câu: 请坐 = mời ngồi.",
+"en": "Please"
+},
+{
+"e": "✅",
+"fr": "Oui",
+"zh": "是 的",
+"py": "shì de",
+"g": "Tiếng Trung hay trả lời “có” bằng cách nhắc lại động từ của câu hỏi; 是的 là cách nói chung.",
+"en": "Yes"
+},
+{
+"e": "❌",
+"fr": "Non",
+"zh": "不",
+"py": "bù",
+"g": "不 đặt trước động từ hoặc tính từ để phủ định: 不好 = không tốt.",
+"en": "No"
+}
+],
+"tfr": "Salutations",
+"tzh": "问候",
+"tpy": "wènhòu"
+},
+{
+"id": "u2",
+"t": "Giới thiệu bản thân",
+"e": "🪪",
+"d": "Tên, quốc tịch, nghề nghiệp, tuổi, nơi sống.",
+"items": [
+{
+"e": "😊",
+"fr": "Comment allez-vous ?",
+"zh": "你 好 吗？",
+"py": "nǐ hǎo ma?",
+"g": "吗 đặt cuối câu biến câu kể thành câu hỏi có/không. Pháp: allez là dạng của aller (đi) với vous — nghĩa đen “bạn đi thế nào”.",
+"en": "How are you?"
+},
+{
+"e": "👍",
+"fr": "Je vais bien, merci.",
+"zh": "我 很 好，谢谢。",
+"py": "wǒ hěn hǎo, xièxie.",
+"g": "很 thường đứng trước tính từ làm vị ngữ, nhiều khi không mang nghĩa “rất”. Je vais = tôi đi (aller) → “tôi ổn”.",
+"en": "I'm fine, thank you."
+},
+{
+"e": "🪪",
+"fr": "Je m'appelle Lan.",
+"zh": "我 叫 Lan。",
+"py": "wǒ jiào Lan.",
+"g": "Pháp: me đứng trước nguyên âm thì rút thành m'. 叫 = gọi là. Thay Lan bằng tên bạn.",
+"en": "My name is Lan."
+},
+{
+"e": "❓",
+"fr": "Comment vous appelez-vous ?",
+"zh": "你 叫 什么 名字？",
+"py": "nǐ jiào shénme míngzi?",
+"g": "Tiếng Trung: từ để hỏi (什么) đứng đúng chỗ của câu trả lời, không đưa lên đầu câu như tiếng Pháp (Comment … ?).",
+"en": "What's your name?"
+},
+{
+"e": "🤝",
+"fr": "Enchanté.",
+"zh": "很 高兴 认识 你。",
+"py": "hěn gāoxìng rènshi nǐ.",
+"g": "Nữ viết Enchantée, đọc giống hệt. 认识 = quen biết.",
+"en": "Nice to meet you."
+},
+{
+"e": "🇻🇳",
+"fr": "Je suis vietnamien.",
+"zh": "我 是 越南 人。",
+"py": "wǒ shì Yuènán rén.",
+"g": "Pháp: tính từ quốc tịch đổi theo giống, nữ nói vietnamienne. Trung: tên nước + 人 = người nước đó.",
+"en": "I'm Vietnamese."
+},
+{
+"e": "🧮",
+"fr": "Je suis comptable.",
+"zh": "我 是 会计。",
+"py": "wǒ shì kuàijì.",
+"g": "Pháp: nói nghề nghiệp sau être không cần un/une. 是 nối hai danh từ: A 是 B = A là B.",
+"en": "I'm an accountant."
+},
+{
+"e": "🎂",
+"fr": "J'ai vingt-quatre ans.",
+"zh": "我 二十四 岁。",
+"py": "wǒ èrshísì suì.",
+"g": "Pháp nói tuổi bằng avoir (có): “tôi có 24 năm”. Trung nói tuổi không cần 是.",
+"en": "I'm 24 years old."
+},
+{
+"e": "🏙️",
+"fr": "J'habite à Hanoï.",
+"zh": "我 住 在 河内。",
+"py": "wǒ zhù zài Hénèi.",
+"g": "Pháp: à + tên thành phố. Trung: 住在 + nơi chốn = sống ở.",
+"en": "I live in Hanoi."
+},
+{
+"e": "📚",
+"fr": "J'apprends le français et le chinois.",
+"zh": "我 学 法语 和 中文。",
+"py": "wǒ xué Fǎyǔ hé Zhōngwén.",
+"g": "Pháp: tên ngôn ngữ viết thường, có le phía trước. 和 chỉ nối danh từ, không nối hai mệnh đề.",
+"en": "I'm learning French and Chinese."
+}
+],
+"tfr": "Se présenter",
+"tzh": "自我介绍",
+"tpy": "zìwǒ jièshào"
+},
+{
+"id": "u3",
+"t": "Số đếm",
+"e": "🔢",
+"d": "Đếm 1–10, 20, 100 — nền cho giá tiền, giờ, tuổi.",
+"items": [
+{
+"e": "1️⃣",
+"fr": "un",
+"zh": "一",
+"py": "yī",
+"g": "Pháp: un (giống đực), une (giống cái). 一 đổi thanh khi ghép: 一个 yí ge, 一杯 yì bēi.",
+"en": "one"
+},
+{
+"e": "2️⃣",
+"fr": "deux",
+"zh": "二",
+"py": "èr",
+"g": "Khi đếm đồ vật, tiếng Trung dùng 两 liǎng thay 二: 两个人 = hai người.",
+"en": "two"
+},
+{
+"e": "3️⃣",
+"fr": "trois",
+"zh": "三",
+"py": "sān",
+"en": "three"
+},
+{
+"e": "4️⃣",
+"fr": "quatre",
+"zh": "四",
+"py": "sì",
+"en": "four"
+},
+{
+"e": "5️⃣",
+"fr": "cinq",
+"zh": "五",
+"py": "wǔ",
+"en": "five"
+},
+{
+"e": "6️⃣",
+"fr": "six",
+"zh": "六",
+"py": "liù",
+"en": "six"
+},
+{
+"e": "7️⃣",
+"fr": "sept",
+"zh": "七",
+"py": "qī",
+"g": "sept đọc như “xét”, chữ p câm.",
+"en": "seven"
+},
+{
+"e": "8️⃣",
+"fr": "huit",
+"zh": "八",
+"py": "bā",
+"en": "eight"
+},
+{
+"e": "9️⃣",
+"fr": "neuf",
+"zh": "九",
+"py": "jiǔ",
+"en": "nine"
+},
+{
+"e": "🔟",
+"fr": "dix",
+"zh": "十",
+"py": "shí",
+"g": "Trung ghép số giống tiếng Việt: 十一 = 11, 二十 = 20, 二十五 = 25.",
+"en": "ten"
+},
+{
+"e": "🎟️",
+"fr": "vingt",
+"zh": "二十",
+"py": "èrshí",
+"g": "Pháp: 21 = vingt et un, 22 = vingt-deux, 24 = vingt-quatre.",
+"en": "twenty"
+},
+{
+"e": "💯",
+"fr": "cent",
+"zh": "一百",
+"py": "yìbǎi",
+"g": "Pháp: cent không cần un phía trước. Trung bắt buộc có 一: 一百.",
+"en": "one hundred"
+}
+],
+"tfr": "Les nombres",
+"tzh": "数字",
+"tpy": "shùzì"
+},
+{
+"id": "u4",
+"t": "Gia đình",
+"e": "👨‍👩‍👧",
+"d": "Người thân và cách nói “của tôi”.",
+"items": [
+{
+"e": "👨",
+"fr": "le père",
+"zh": "爸爸",
+"py": "bàba",
+"g": "Danh từ tiếng Pháp có giống: le (đực), la (cái). Luôn học danh từ kèm le/la.",
+"en": "father"
+},
+{
+"e": "👩",
+"fr": "la mère",
+"zh": "妈妈",
+"py": "māma",
+"en": "mother"
+},
+{
+"e": "👦",
+"fr": "le grand frère",
+"zh": "哥哥",
+"py": "gēge",
+"g": "Trung tách anh trai 哥哥 / em trai 弟弟 dìdi. Pháp dùng frère + grand (lớn) / petit (nhỏ).",
+"en": "older brother"
+},
+{
+"e": "👧",
+"fr": "la petite sœur",
+"zh": "妹妹",
+"py": "mèimei",
+"g": "Chị gái: la grande sœur / 姐姐 jiějie.",
+"en": "younger sister"
+},
+{
+"e": "👶",
+"fr": "l'enfant",
+"zh": "孩子",
+"py": "háizi",
+"g": "le/la đứng trước nguyên âm thì rút thành l'.",
+"en": "child"
+},
+{
+"e": "👴",
+"fr": "le grand-père",
+"zh": "爷爷",
+"py": "yéye",
+"g": "Trung phân biệt nội/ngoại: ông ngoại là 外公 wàigōng. Pháp chỉ có grand-père.",
+"en": "grandfather"
+},
+{
+"e": "🏡",
+"fr": "la famille",
+"zh": "家人",
+"py": "jiārén",
+"g": "家 = nhà, 家人 = người trong nhà.",
+"en": "family"
+},
+{
+"e": "👪",
+"fr": "Nous sommes quatre dans ma famille.",
+"zh": "我 家 有 四 口 人。",
+"py": "wǒ jiā yǒu sì kǒu rén.",
+"g": "口 là lượng từ đếm người trong gia đình. Pháp nói “chúng tôi là bốn (người) trong gia đình tôi”.",
+"en": "There are four people in my family."
+},
+{
+"e": "🧑‍🤝‍🧑",
+"fr": "Tu as des frères et sœurs ?",
+"zh": "你 有 兄弟 姐妹 吗？",
+"py": "nǐ yǒu xiōngdì jiěmèi ma?",
+"g": "Pháp: tu dùng với bạn bè, người ngang hàng; vous lịch sự hoặc số nhiều. 有 = có.",
+"en": "Do you have brothers and sisters?"
+},
+{
+"e": "❤️",
+"fr": "J'aime ma famille.",
+"zh": "我 爱 我 的 家人。",
+"py": "wǒ ài wǒ de jiārén.",
+"g": "的 nối người sở hữu với vật: 我的 = của tôi. Pháp: ma + danh từ giống cái, mon + giống đực.",
+"en": "I love my family."
+}
+],
+"tfr": "La famille",
+"tzh": "家人",
+"tpy": "jiārén"
+},
+{
+"id": "u5",
+"t": "Ăn uống",
+"e": "🍽️",
+"d": "Gọi món, khen ngon, tính tiền.",
+"items": [
+{
+"e": "💧",
+"fr": "l'eau",
+"zh": "水",
+"py": "shuǐ",
+"g": "l'eau là giống cái (la eau → l'eau).",
+"en": "water"
+},
+{
+"e": "☕",
+"fr": "le café",
+"zh": "咖啡",
+"py": "kāfēi",
+"en": "coffee"
+},
+{
+"e": "🍵",
+"fr": "le thé",
+"zh": "茶",
+"py": "chá",
+"en": "tea"
+},
+{
+"e": "🍞",
+"fr": "le pain",
+"zh": "面包",
+"py": "miànbāo",
+"en": "bread"
+},
+{
+"e": "🍚",
+"fr": "le riz",
+"zh": "米饭",
+"py": "mǐfàn",
+"en": "(cooked) rice"
+},
+{
+"e": "🍎",
+"fr": "la pomme",
+"zh": "苹果",
+"py": "píngguǒ",
+"en": "apple"
+},
+{
+"e": "🥤",
+"fr": "Qu'est-ce que vous voulez boire ?",
+"zh": "你 想 喝 什么？",
+"py": "nǐ xiǎng hē shénme?",
+"g": "Qu'est-ce que … ? = “cái gì mà …” mở đầu câu hỏi. 想 + động từ = muốn làm gì.",
+"en": "What would you like to drink?"
+},
+{
+"e": "☕",
+"fr": "Un café, s'il vous plaît.",
+"zh": "我 要 一 杯 咖啡。",
+"py": "wǒ yào yì bēi kāfēi.",
+"g": "Trung: số + lượng từ + danh từ (一杯咖啡 = một cốc cà phê). Pháp: un (đực) / une (cái).",
+"en": "A coffee, please."
+},
+{
+"e": "😋",
+"fr": "C'est délicieux !",
+"zh": "很 好吃！",
+"py": "hěn hǎochī!",
+"g": "好吃 = ngon (đồ ăn), 好喝 hǎohē = ngon (đồ uống). C'est = ce + est = “đó là”.",
+"en": "It's delicious!"
+},
+{
+"e": "🧾",
+"fr": "L'addition, s'il vous plaît.",
+"zh": "买单。",
+"py": "mǎidān.",
+"g": "Ở Pháp phải gọi tính tiền; người phục vụ thường không tự mang hoá đơn ra.",
+"en": "The bill, please."
+}
+],
+"tfr": "Manger et boire",
+"tzh": "吃喝",
+"tpy": "chī hē"
+},
+{
+"id": "u6",
+"t": "Mua sắm",
+"e": "🛍️",
+"d": "Hỏi giá, mặc cả nhẹ, thanh toán.",
+"items": [
+{
+"e": "💰",
+"fr": "C'est combien ?",
+"zh": "多少 钱？",
+"py": "duōshao qián?",
+"g": "多少 = bao nhiêu (số lớn, không biết trước). Pháp: combien = bao nhiêu.",
+"en": "How much is it?"
+},
+{
+"e": "👉",
+"fr": "Je prends ça.",
+"zh": "我 要 这个。",
+"py": "wǒ yào zhège.",
+"g": "这个 = cái này, 那个 nàge = cái kia. ça = cái đó (văn nói).",
+"en": "I'll take this one."
+},
+{
+"e": "😮",
+"fr": "C'est trop cher.",
+"zh": "太 贵 了。",
+"py": "tài guì le.",
+"g": "Khung 太 … 了 = quá …. Pháp: trop + tính từ = quá ….",
+"en": "It's too expensive."
+},
+{
+"e": "🏷️",
+"fr": "pas cher",
+"zh": "便宜",
+"py": "piányi",
+"g": "Pháp hay nói “không đắt” thay cho “rẻ”.",
+"en": "cheap"
+},
+{
+"e": "💳",
+"fr": "Je peux payer par carte ?",
+"zh": "可以 刷卡 吗？",
+"py": "kěyǐ shuākǎ ma?",
+"g": "Je peux + động từ nguyên mẫu = tôi có thể …. 可以 = được phép.",
+"en": "Can I pay by card?"
+},
+{
+"e": "💵",
+"fr": "en espèces",
+"zh": "现金",
+"py": "xiànjīn",
+"en": "cash"
+},
+{
+"e": "👀",
+"fr": "Je regarde seulement.",
+"zh": "我 只是 看看。",
+"py": "wǒ zhǐshì kànkan.",
+"g": "Lặp động từ (看看) làm câu nhẹ đi: “xem qua”. Pháp: regarde là regarder chia theo je.",
+"en": "I'm just looking."
+},
+{
+"e": "📏",
+"fr": "Vous avez plus grand ?",
+"zh": "有 大 一点 的 吗？",
+"py": "yǒu dà yìdiǎn de ma?",
+"g": "Pháp: plus + tính từ = … hơn. Trung: tính từ + 一点 = … hơn một chút.",
+"en": "Do you have a bigger size?"
+},
+{
+"e": "👕",
+"fr": "les vêtements",
+"zh": "衣服",
+"py": "yīfu",
+"g": "les = số nhiều cho cả giống đực và cái. Danh từ tiếng Trung không đổi khi số nhiều.",
+"en": "clothes"
+},
+{
+"e": "👟",
+"fr": "les chaussures",
+"zh": "鞋",
+"py": "xié",
+"en": "shoes"
+}
+],
+"tfr": "Faire les courses",
+"tzh": "购物",
+"tpy": "gòuwù"
+},
+{
+"id": "u7",
+"t": "Thời gian",
+"e": "🕒",
+"d": "Hôm nay, ngày mai, giờ giấc, các thứ.",
+"items": [
+{
+"e": "📆",
+"fr": "aujourd'hui",
+"zh": "今天",
+"py": "jīntiān",
+"g": "天 = ngày: 今天 / 明天 / 昨天.",
+"en": "today"
+},
+{
+"e": "⏭️",
+"fr": "demain",
+"zh": "明天",
+"py": "míngtiān",
+"en": "tomorrow"
+},
+{
+"e": "⏮️",
+"fr": "hier",
+"zh": "昨天",
+"py": "zuótiān",
+"g": "hier: chữ h câm, đọc gần như “i-e”.",
+"en": "yesterday"
+},
+{
+"e": "🌅",
+"fr": "le matin",
+"zh": "早上",
+"py": "zǎoshang",
+"en": "morning"
+},
+{
+"e": "🌆",
+"fr": "le soir",
+"zh": "晚上",
+"py": "wǎnshang",
+"en": "evening"
+},
+{
+"e": "🕐",
+"fr": "Quelle heure est-il ?",
+"zh": "现在 几 点？",
+"py": "xiànzài jǐ diǎn?",
+"g": "几 hỏi số nhỏ (thường dưới 10). Pháp đảo động từ lên trước chủ ngữ khi hỏi: est-il.",
+"en": "What time is it?"
+},
+{
+"e": "🕒",
+"fr": "Il est trois heures.",
+"zh": "三 点。",
+"py": "sān diǎn.",
+"g": "Pháp dùng il est + giờ; il ở đây không có nghĩa, chỉ đứng làm chủ ngữ.",
+"en": "It's three o'clock."
+},
+{
+"e": "🗓️",
+"fr": "lundi",
+"zh": "星期一",
+"py": "xīngqīyī",
+"g": "Trung: 星期 + số. Thứ hai = 星期一 … thứ bảy = 星期六, chủ nhật = 星期天. Pháp không viết hoa tên thứ.",
+"en": "Monday"
+},
+{
+"e": "🏖️",
+"fr": "le week-end",
+"zh": "周末",
+"py": "zhōumò",
+"en": "weekend"
+},
+{
+"e": "❔",
+"fr": "On est quel jour aujourd'hui ?",
+"zh": "今天 星期 几？",
+"py": "jīntiān xīngqī jǐ?",
+"g": "on = “chúng ta / người ta”, rất hay dùng trong văn nói. Trung: thay số bằng 几 để hỏi.",
+"en": "What day is it today?"
+}
+],
+"tfr": "L'heure et les jours",
+"tzh": "时间",
+"tpy": "shíjiān"
+},
+{
+"id": "u8",
+"t": "Đi lại",
+"e": "🚉",
+"d": "Hỏi đường, phương tiện, nơi chốn.",
+"items": [
+{
+"e": "🚻",
+"fr": "Où sont les toilettes ?",
+"zh": "洗手间 在 哪儿？",
+"py": "xǐshǒujiān zài nǎr?",
+"g": "Pháp: toilettes luôn ở số nhiều nên dùng sont. Trung: … 在哪儿 = … ở đâu.",
+"en": "Where is the toilet?"
+},
+{
+"e": "🚉",
+"fr": "la gare",
+"zh": "火车站",
+"py": "huǒchēzhàn",
+"g": "火车 = tàu hoả, 站 = trạm.",
+"en": "train station"
+},
+{
+"e": "🏨",
+"fr": "l'hôtel",
+"zh": "酒店",
+"py": "jiǔdiàn",
+"g": "hôtel: chữ h câm nên le → l'.",
+"en": "hotel"
+},
+{
+"e": "✈️",
+"fr": "l'aéroport",
+"zh": "机场",
+"py": "jīchǎng",
+"en": "airport"
+},
+{
+"e": "🚕",
+"fr": "le taxi",
+"zh": "出租车",
+"py": "chūzūchē",
+"en": "taxi"
+},
+{
+"e": "⬅️",
+"fr": "à gauche",
+"zh": "左边",
+"py": "zuǒbian",
+"en": "on the left"
+},
+{
+"e": "➡️",
+"fr": "à droite",
+"zh": "右边",
+"py": "yòubian",
+"en": "on the right"
+},
+{
+"e": "⬆️",
+"fr": "tout droit",
+"zh": "一直 走",
+"py": "yìzhí zǒu",
+"g": "Dễ nhầm: à droite = bên phải, tout droit = đi thẳng.",
+"en": "straight ahead"
+},
+{
+"e": "📍",
+"fr": "C'est loin ?",
+"zh": "远 吗？",
+"py": "yuǎn ma?",
+"g": "Văn nói tiếng Pháp chỉ cần lên giọng cuối câu là thành câu hỏi.",
+"en": "Is it far?"
+},
+{
+"e": "🧳",
+"fr": "Je voudrais aller à l'aéroport.",
+"zh": "我 想 去 机场。",
+"py": "wǒ xiǎng qù jīchǎng.",
+"g": "Je voudrais = tôi muốn (lịch sự). Trung: 去 + nơi chốn = đi đến đâu, không cần giới từ.",
+"en": "I'd like to go to the airport."
+}
+],
+"tfr": "Se déplacer",
+"tzh": "出行",
+"tpy": "chūxíng"
+},
+{
+"id": "u9",
+"t": "Một ngày của tôi",
+"e": "⏰",
+"d": "Thói quen hằng ngày, sở thích, thời tiết.",
+"items": [
+{
+"e": "⏰",
+"fr": "Je me lève à six heures.",
+"zh": "我 六 点 起床。",
+"py": "wǒ liù diǎn qǐchuáng.",
+"g": "Trung: thời gian đứng TRƯỚC động từ. Pháp: thời gian đứng sau, có à. se lever = tự đứng dậy (động từ có me/se).",
+"en": "I get up at six."
+},
+{
+"e": "🥐",
+"fr": "Je prends le petit-déjeuner.",
+"zh": "我 吃 早饭。",
+"py": "wǒ chī zǎofàn.",
+"g": "Pháp dùng prendre (lấy, dùng) cho bữa ăn và đồ uống.",
+"en": "I have breakfast."
+},
+{
+"e": "💼",
+"fr": "Je vais au travail.",
+"zh": "我 去 上班。",
+"py": "wǒ qù shàngbān.",
+"g": "Pháp: à + le gộp thành au. 上班 = đi làm (vào ca).",
+"en": "I go to work."
+},
+{
+"e": "📖",
+"fr": "Je lis un livre.",
+"zh": "我 看 书。",
+"py": "wǒ kàn shū.",
+"g": "Tiếng Trung dùng 看 (xem) cho việc đọc sách.",
+"en": "I'm reading a book."
+},
+{
+"e": "🎵",
+"fr": "J'aime la musique.",
+"zh": "我 喜欢 音乐。",
+"py": "wǒ xǐhuan yīnyuè.",
+"g": "Sau aimer, danh từ luôn có le/la: j'aime la musique (không nói j'aime musique).",
+"en": "I like music."
+},
+{
+"e": "🍳",
+"fr": "Je fais la cuisine.",
+"zh": "我 做 饭。",
+"py": "wǒ zuò fàn.",
+"g": "faire = làm; faire la cuisine = nấu ăn. 做 = làm.",
+"en": "I cook."
+},
+{
+"e": "📺",
+"fr": "Je ne regarde pas la télé.",
+"zh": "我 不 看 电视。",
+"py": "wǒ bú kàn diànshì.",
+"g": "Pháp phủ định bằng cách kẹp động từ: ne … pas. Trung: 不 đặt trước động từ.",
+"en": "I don't watch TV."
+},
+{
+"e": "😴",
+"fr": "Je me couche à onze heures.",
+"zh": "我 十一 点 睡觉。",
+"py": "wǒ shíyī diǎn shuìjiào.",
+"g": "Cùng khuôn với câu dậy lúc sáu giờ: Trung thời gian trước động từ, Pháp à + giờ ở cuối.",
+"en": "I go to bed at eleven."
+},
+{
+"e": "🌧️",
+"fr": "Il pleut aujourd'hui.",
+"zh": "今天 下雨。",
+"py": "jīntiān xià yǔ.",
+"g": "Pháp nói thời tiết với il (không có nghĩa). 下雨 = mưa rơi xuống.",
+"en": "It's raining today."
+},
+{
+"e": "☀️",
+"fr": "Il fait beau.",
+"zh": "天气 很 好。",
+"py": "tiānqì hěn hǎo.",
+"g": "Pháp: il fait + tính từ cho thời tiết (il fait chaud = trời nóng).",
+"en": "The weather is nice."
+}
+],
+"tfr": "Ma journée",
+"tzh": "我的一天",
+"tpy": "wǒ de yì tiān"
+},
+{
+"id": "u10",
+"t": "Khi chưa hiểu & khẩn cấp",
+"e": "🆘",
+"d": "Cứu cánh khi bí từ hoặc gặp sự cố.",
+"items": [
+{
+"e": "🤔",
+"fr": "Je ne comprends pas.",
+"zh": "我 听 不 懂。",
+"py": "wǒ tīng bu dǒng.",
+"g": "听不懂 = nghe mà không hiểu: động từ + 不 + kết quả. 看不懂 = đọc không hiểu.",
+"en": "I don't understand."
+},
+{
+"e": "🐢",
+"fr": "Plus lentement, s'il vous plaît.",
+"zh": "请 说 慢 一点。",
+"py": "qǐng shuō màn yìdiǎn.",
+"g": "plus + trạng từ = … hơn. Tính từ + 一点 = … hơn chút.",
+"en": "Slower, please."
+},
+{
+"e": "🔁",
+"fr": "Vous pouvez répéter ?",
+"zh": "请 再 说 一 遍。",
+"py": "qǐng zài shuō yí biàn.",
+"g": "Vous pouvez + động từ nguyên mẫu = bạn có thể …? 遍 = lượt (từ đầu đến cuối).",
+"en": "Can you repeat that?"
+},
+{
+"e": "🗣️",
+"fr": "Vous parlez anglais ?",
+"zh": "你 会 说 英语 吗？",
+"py": "nǐ huì shuō Yīngyǔ ma?",
+"g": "会 = biết (kỹ năng phải học mới có).",
+"en": "Do you speak English?"
+},
+{
+"e": "🏷️",
+"fr": "Comment ça s'appelle ?",
+"zh": "这个 叫 什么？",
+"py": "zhège jiào shénme?",
+"g": "Cùng khuôn với hỏi tên người: s'appeler / 叫.",
+"en": "What is this called?"
+},
+{
+"e": "🆘",
+"fr": "Au secours !",
+"zh": "救命！",
+"py": "jiùmìng!",
+"en": "Help!"
+},
+{
+"e": "🏥",
+"fr": "l'hôpital",
+"zh": "医院",
+"py": "yīyuàn",
+"en": "hospital"
+},
+{
+"e": "🚓",
+"fr": "Appelez la police !",
+"zh": "快 报警！",
+"py": "kuài bàojǐng!",
+"g": "Câu mệnh lệnh tiếng Pháp bỏ chủ ngữ: appelez = hãy gọi. 快 = nhanh lên.",
+"en": "Call the police!"
+},
+{
+"e": "🤒",
+"fr": "Je suis malade.",
+"zh": "我 生病 了。",
+"py": "wǒ shēngbìng le.",
+"g": "了 cuối câu báo một tình trạng mới xảy ra.",
+"en": "I'm sick."
+},
+{
+"e": "🧭",
+"fr": "Je suis perdu.",
+"zh": "我 迷路 了。",
+"py": "wǒ mílù le.",
+"g": "Nữ viết perdue, đọc giống hệt.",
+"en": "I'm lost."
+}
+],
+"tfr": "À l'aide !",
+"tzh": "求助",
+"tpy": "qiúzhù"
+}
+],
+"stories": [
+{
+"id": "s1",
+"after": "u2",
+"t": "Lan se présente · 兰的自我介绍",
+"e": "🙋‍♀️",
+"lines": [
+{
+"fr": "Bonjour ! Je m'appelle Lan.",
+"zh": "你好！我叫兰。",
+"py": "Nǐ hǎo! Wǒ jiào Lán.",
+"en": "Hello! My name is Lan."
+},
+{
+"fr": "Je suis vietnamienne.",
+"zh": "我是越南人。",
+"py": "Wǒ shì Yuènán rén.",
+"g": "vietnamienne: dạng giống cái vì Lan là nữ.",
+"en": "I'm Vietnamese."
+},
+{
+"fr": "J'habite à Hanoï.",
+"zh": "我住在河内。",
+"py": "Wǒ zhù zài Hénèi.",
+"en": "I live in Hanoi."
+},
+{
+"fr": "Je suis comptable.",
+"zh": "我是会计。",
+"py": "Wǒ shì kuàijì.",
+"en": "I'm an accountant."
+},
+{
+"fr": "J'apprends le français et le chinois.",
+"zh": "我学法语和中文。",
+"py": "Wǒ xué Fǎyǔ hé Zhōngwén.",
+"en": "I'm learning French and Chinese."
+},
+{
+"fr": "Le français est beau.",
+"zh": "法语很美。",
+"py": "Fǎyǔ hěn měi.",
+"g": "Trung: 很 + tính từ làm vị ngữ, không dùng 是.",
+"en": "French is beautiful."
+},
+{
+"fr": "Le chinois n'est pas difficile !",
+"zh": "中文不难！",
+"py": "Zhōngwén bù nán!",
+"g": "ne … pas kẹp động từ est; ne rút thành n' trước nguyên âm.",
+"en": "Chinese is not difficult!"
+},
+{
+"fr": "Au revoir !",
+"zh": "再见！",
+"py": "Zàijiàn!",
+"en": "Goodbye!"
+}
+],
+"qs": [
+{
+"fr": "Où habite Lan ?",
+"zh": "兰住在哪儿？",
+"py": "Lán zhù zài nǎr?",
+"en": "Where does Lan live?",
+"o": [
+[
+"à Hanoï",
+"河内",
+"Hénèi"
+],
+[
+"à Paris",
+"巴黎",
+"Bālí"
+],
+[
+"à Pékin",
+"北京",
+"Běijīng"
+],
+[
+"à Shanghai",
+"上海",
+"Shànghǎi"
+]
+],
+"a": 0
+},
+{
+"fr": "Quel est son métier ?",
+"zh": "她做什么工作？",
+"py": "Tā zuò shénme gōngzuò?",
+"en": "What is her job?",
+"o": [
+[
+"comptable",
+"会计",
+"kuàijì"
+],
+[
+"professeure",
+"老师",
+"lǎoshī"
+],
+[
+"médecin",
+"医生",
+"yīshēng"
+],
+[
+"cuisinière",
+"厨师",
+"chúshī"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "s2",
+"after": "u5",
+"t": "Au café · 在咖啡馆",
+"e": "☕",
+"lines": [
+{
+"fr": "Lan va au café.",
+"zh": "兰去咖啡馆。",
+"py": "Lán qù kāfēiguǎn.",
+"g": "Pháp: le café vừa là đồ uống vừa là quán; au = à + le.",
+"en": "Lan goes to the café."
+},
+{
+"fr": "Le serveur dit : « Bonjour ! Qu'est-ce que vous voulez boire ? »",
+"zh": "服务员说：“你好！你想喝什么？”",
+"py": "Fúwùyuán shuō: “Nǐ hǎo! Nǐ xiǎng hē shénme?”",
+"g": "Pháp dùng ngoặc « » cho lời nói, có dấu cách bên trong.",
+"en": "The waiter says: “Hello! What would you like to drink?”"
+},
+{
+"fr": "Lan dit : « Un café, s'il vous plaît. »",
+"zh": "兰说：“我要一杯咖啡。”",
+"py": "Lán shuō: “Wǒ yào yì bēi kāfēi.”",
+"en": "Lan says: “A coffee, please.”"
+},
+{
+"fr": "« Et un croissant ? »",
+"zh": "“要一个面包吗？”",
+"py": "“Yào yí ge miànbāo ma?”",
+"g": "个 là lượng từ phổ biến nhất; 一 đọc yí trước âm thanh 4.",
+"en": "“And a croissant?” (Chinese: “Some bread?”)"
+},
+{
+"fr": "« Oui, merci ! »",
+"zh": "“好的，谢谢！”",
+"py": "“Hǎo de, xièxie!”",
+"en": "“Yes, thank you!”"
+},
+{
+"fr": "Le café est très bon.",
+"zh": "咖啡很好喝。",
+"py": "Kāfēi hěn hǎohē.",
+"g": "très = rất. 好喝 dành cho đồ uống.",
+"en": "The coffee is very good."
+},
+{
+"fr": "« L'addition, s'il vous plaît. C'est combien ? »",
+"zh": "“买单。多少钱？”",
+"py": "“Mǎidān. Duōshao qián?”",
+"en": "“The bill, please. How much is it?”"
+},
+{
+"fr": "« Six euros. »",
+"zh": "“三十块。”",
+"py": "“Sānshí kuài.”",
+"g": "块 là cách nói “đồng” trong văn nói khi trả tiền Nhân dân tệ.",
+"en": "“Six euros.” (Chinese: “Thirty yuan.”)"
+}
+],
+"qs": [
+{
+"fr": "Qu'est-ce que Lan boit ?",
+"zh": "兰喝什么？",
+"py": "Lán hē shénme?",
+"en": "What does Lan drink?",
+"o": [
+[
+"un café",
+"咖啡",
+"kāfēi"
+],
+[
+"un thé",
+"茶",
+"chá"
+],
+[
+"de l'eau",
+"水",
+"shuǐ"
+],
+[
+"du lait",
+"牛奶",
+"niúnǎi"
+]
+],
+"a": 0
+},
+{
+"fr": "Le café est comment ?",
+"zh": "咖啡怎么样？",
+"py": "Kāfēi zěnmeyàng?",
+"en": "How is the coffee?",
+"o": [
+[
+"très bon",
+"很好喝",
+"hěn hǎohē"
+],
+[
+"pas bon",
+"不好喝",
+"bù hǎohē"
+],
+[
+"trop cher",
+"太贵了",
+"tài guì le"
+],
+[
+"trop sucré",
+"太甜了",
+"tài tián le"
+]
+],
+"a": 0
+}
+]
+},
+{
+"id": "s3",
+"after": "u9",
+"t": "La journée de Lan · 兰的一天",
+"e": "🌤️",
+"lines": [
+{
+"fr": "Lan se lève à six heures.",
+"zh": "兰六点起床。",
+"py": "Lán liù diǎn qǐchuáng.",
+"en": "Lan gets up at six."
+},
+{
+"fr": "Elle prend le petit-déjeuner avec sa mère.",
+"zh": "她和妈妈一起吃早饭。",
+"py": "Tā hé māma yìqǐ chī zǎofàn.",
+"g": "elle = cô ấy; 她 = cô ấy (có bộ 女). 一起 = cùng nhau, đứng trước động từ.",
+"en": "She has breakfast with her mother."
+},
+{
+"fr": "À sept heures, elle va au travail.",
+"zh": "七点，她去上班。",
+"py": "Qī diǎn, tā qù shàngbān.",
+"en": "At seven, she goes to work."
+},
+{
+"fr": "Le soir, elle fait la cuisine.",
+"zh": "晚上，她做饭。",
+"py": "Wǎnshang, tā zuò fàn.",
+"en": "In the evening, she cooks."
+},
+{
+"fr": "Après le dîner, elle lit un livre.",
+"zh": "吃完晚饭，她看书。",
+"py": "Chī wán wǎnfàn, tā kàn shū.",
+"g": "完 sau động từ = làm xong: 吃完 = ăn xong.",
+"en": "After dinner, she reads a book."
+},
+{
+"fr": "Elle aime la musique.",
+"zh": "她喜欢音乐。",
+"py": "Tā xǐhuan yīnyuè.",
+"en": "She likes music."
+},
+{
+"fr": "Elle ne regarde pas la télé.",
+"zh": "她不看电视。",
+"py": "Tā bú kàn diànshì.",
+"en": "She doesn't watch TV."
+},
+{
+"fr": "Elle se couche à onze heures.",
+"zh": "她十一点睡觉。",
+"py": "Tā shíyī diǎn shuìjiào.",
+"en": "She goes to bed at eleven."
+}
+],
+"qs": [
+{
+"fr": "Lan se lève à quelle heure ?",
+"zh": "兰几点起床？",
+"py": "Lán jǐ diǎn qǐchuáng?",
+"en": "What time does Lan get up?",
+"o": [
+[
+"à six heures",
+"六点",
+"liù diǎn"
+],
+[
+"à sept heures",
+"七点",
+"qī diǎn"
+],
+[
+"à huit heures",
+"八点",
+"bā diǎn"
+],
+[
+"à onze heures",
+"十一点",
+"shíyī diǎn"
+]
+],
+"a": 0
+},
+{
+"fr": "Le soir, que fait Lan ?",
+"zh": "兰晚上做什么？",
+"py": "Lán wǎnshang zuò shénme?",
+"en": "What does Lan do in the evening?",
+"o": [
+[
+"Elle fait la cuisine.",
+"她做饭。",
+"Tā zuò fàn."
+],
+[
+"Elle regarde la télé.",
+"她看电视。",
+"Tā kàn diànshì."
+],
+[
+"Elle va au travail.",
+"她去上班。",
+"Tā qù shàngbān."
+],
+[
+"Elle dort.",
+"她睡觉。",
+"Tā shuìjiào."
+]
+],
+"a": 0
+}
+]
+}
+],
+"roadmap": [
+{
+"lv": "A2",
+"t": "Phần 2 · Sơ cấp",
+"units": [
+"Kể chuyện đã xảy ra (quá khứ)",
+"Kế hoạch & tương lai",
+"Sức khoẻ, đi khám",
+"Du lịch, đặt phòng",
+"Nhà cửa, thuê nhà",
+"Công việc & email đơn giản",
+"So sánh, mô tả người",
+"Truyện ngắn A2"
+]
+},
+{
+"lv": "B1",
+"t": "Phần 3 · Trung cấp",
+"units": [
+"Kể lại một câu chuyện dài",
+"Ý kiến: đồng ý / phản đối",
+"Giả định (nếu… thì…)",
+"Tin tức đơn giản",
+"Văn hoá Pháp & Trung",
+"Truyện phân cấp B1 (đọc dài)"
+]
+}
+]
+}
