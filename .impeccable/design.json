@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T13:05:00+00:00",
+  "title": "Design System: lama",
+  "extensions": {
+    "colorMeta": {
+      "paper-pearl": {
+        "role": "neutral",
+        "displayName": "Pearl paper",
+        "canonical": "#e2e5e1",
+        "dark": "#191714",
+        "purpose": "Page ground with the shell fleck in light mode; duel stage ground.",
+        "tonalRamp": [
+          "#262725",
+          "#41453f",
+          "#5c6459",
+          "#768272",
+          "#939d90",
+          "#b0b7ae",
+          "#d0d3cf",
+          "#f2f3f2"
+        ]
+      },
+      "paper-shade": {
+        "role": "neutral",
+        "displayName": "Paper shade",
+        "canonical": "#d6dad4",
+        "dark": "#211e1a",
+        "purpose": "Secondary buttons, chips, segmented and meter tracks, icon wells, hover fills, roadmap, empty states, grammar notes.",
+        "tonalRamp": [
+          "#262825",
+          "#41453f",
+          "#5d6459",
+          "#788372",
+          "#949e8f",
+          "#b1b7ae",
+          "#d0d3cf",
+          "#f2f3f2"
+        ]
+      },
+      "card-shell": {
+        "role": "neutral",
+        "displayName": "Shell card",
+        "canonical": "#f6f7f4",
+        "dark": "#25221d",
+        "purpose": "Borderless surfaces (panels, units, options, review bar, duel card, lesson footer) and the print frame ground.",
+        "tonalRamp": [
+          "#272924",
+          "#44493c",
+          "#626a53",
+          "#808c69",
+          "#9ca687",
+          "#b6bca9",
+          "#d3d6cd",
+          "#f3f3f1"
+        ]
+      },
+      "ink-lampblack": {
+        "role": "neutral",
+        "displayName": "Lampblack ink",
+        "canonical": "#1d1b18",
+        "dark": "#efe9dc",
+        "purpose": "Text, the print frame and its rules, tab bar and rail, pressed segment, toast, name plates.",
+        "tonalRamp": [
+          "#282725",
+          "#46433f",
+          "#656058",
+          "#857d70",
+          "#a0988d",
+          "#b8b4ad",
+          "#d4d2ce",
+          "#f3f2f2"
+        ]
+      },
+      "ink-faded": {
+        "role": "neutral",
+        "displayName": "Faded ink",
+        "canonical": "#5b5446",
+        "dark": "#b3aa95",
+        "purpose": "Secondary text and the resting English hint.",
+        "tonalRamp": [
+          "#282724",
+          "#48443d",
+          "#686155",
+          "#897f6c",
+          "#a39b8a",
+          "#bab5ab",
+          "#d5d2cd",
+          "#f3f2f2"
+        ]
+      },
+      "rule-sand": {
+        "role": "neutral",
+        "displayName": "Sand rule",
+        "canonical": "#cdc6b5",
+        "dark": "#3e3930",
+        "purpose": "The only line outside a print: 1.5px dividers inside a surface, 1px lesson-footer rule.",
+        "tonalRamp": [
+          "#2a2823",
+          "#4a463b",
+          "#6c6450",
+          "#908365",
+          "#a99e84",
+          "#beb7a7",
+          "#d6d3cc",
+          "#f3f3f1"
+        ]
+      },
+      "son": {
+        "role": "primary",
+        "displayName": "Son vermilion",
+        "canonical": "#b3322a",
+        "dark": "#d4493d",
+        "purpose": "Header, primary action, focus, second colour pass, thuộc stamp, header seal.",
+        "tonalRamp": [
+          "#311d1c",
+          "#5b2c29",
+          "#8b3732",
+          "#c03d34",
+          "#d2625b",
+          "#d7928e",
+          "#e2c2c0",
+          "#f6efef"
+        ]
+      },
+      "son-deep": {
+        "role": "primary",
+        "displayName": "Son deep",
+        "canonical": "#8f2620",
+        "dark": "#b13a2f",
+        "purpose": "Primary hover.",
+        "tonalRamp": [
+          "#311d1b",
+          "#5c2c29",
+          "#8c3631",
+          "#c23b33",
+          "#d46059",
+          "#d8918d",
+          "#e3c1bf",
+          "#f6efef"
+        ]
+      },
+      "header-well": {
+        "role": "primary",
+        "displayName": "Header well",
+        "canonical": "rgba(0, 0, 0, 0.2)",
+        "dark": "rgba(0, 0, 0, 0.2)",
+        "purpose": "Pair-switch track inside the son header (20% black over son).",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#969696",
+          "#b2b2b2",
+          "#d1d1d1",
+          "#f2f2f2"
+        ]
+      },
+      "hoe": {
+        "role": "secondary",
+        "displayName": "Hoè yellow",
+        "canonical": "#e2b33c",
+        "dark": "#e8bb46",
+        "purpose": "Highlight, selection ring, active tab block, timer, first colour pass.",
+        "tonalRamp": [
+          "#332c19",
+          "#604f24",
+          "#947629",
+          "#ce9f27",
+          "#deb54f",
+          "#dec587",
+          "#e6dabc",
+          "#f7f4ee"
+        ]
+      },
+      "hoe-pale": {
+        "role": "secondary",
+        "displayName": "Hoè pale",
+        "canonical": "#f4e2a8",
+        "dark": "#4d3e16",
+        "purpose": "Full-print fill, selected answer, opened English hint, warnings.",
+        "tonalRamp": [
+          "#342d19",
+          "#625323",
+          "#967c26",
+          "#d2a823",
+          "#e1be4c",
+          "#e0ca85",
+          "#e7dcbb",
+          "#f7f5ee"
+        ]
+      },
+      "cham": {
+        "role": "tertiary",
+        "displayName": "Chàm green",
+        "canonical": "#2f5d50",
+        "dark": "#5f9f89",
+        "purpose": "Review action, completion, third colour pass ring.",
+        "tonalRamp": [
+          "#212c29",
+          "#355048",
+          "#477669",
+          "#559f8b",
+          "#77b6a4",
+          "#9fc6bb",
+          "#c8dad5",
+          "#f0f4f3"
+        ]
+      },
+      "ok-green": {
+        "role": "feedback",
+        "displayName": "Right",
+        "canonical": "#2b6b4f",
+        "dark": "#7cc4a3",
+        "purpose": "Correct-answer ring, badge and heading.",
+        "tonalRamp": [
+          "#1f2e27",
+          "#315344",
+          "#407d62",
+          "#4aab80",
+          "#6dc09c",
+          "#9acbb6",
+          "#c5ddd3",
+          "#f0f5f3"
+        ]
+      },
+      "ok-wash": {
+        "role": "feedback",
+        "displayName": "Right wash",
+        "canonical": "#dcebe1",
+        "dark": "#1d3a2d",
+        "purpose": "Correct-answer fill and footer.",
+        "tonalRamp": [
+          "#222b25",
+          "#374d3f",
+          "#4b7258",
+          "#5c9970",
+          "#7cb18e",
+          "#a3c2ad",
+          "#c9d9cf",
+          "#f1f4f2"
+        ]
+      },
+      "no-red": {
+        "role": "feedback",
+        "displayName": "Wrong",
+        "canonical": "#a52e26",
+        "dark": "#f08a7e",
+        "purpose": "Wrong-answer ring, badge and heading.",
+        "tonalRamp": [
+          "#311d1b",
+          "#5b2c29",
+          "#8b3731",
+          "#c13d34",
+          "#d3625a",
+          "#d7938e",
+          "#e3c2c0",
+          "#f6efef"
+        ]
+      },
+      "no-wash": {
+        "role": "feedback",
+        "displayName": "Wrong wash",
+        "canonical": "#f6ddd7",
+        "dark": "#47201b",
+        "purpose": "Wrong-answer fill and footer.",
+        "tonalRamp": [
+          "#31201b",
+          "#5c3329",
+          "#8c4231",
+          "#c24f33",
+          "#d3715a",
+          "#d79c8e",
+          "#e3c6bf",
+          "#f6f0ef"
+        ]
+      },
+      "rail-text": {
+        "role": "neutral",
+        "displayName": "Rail text",
+        "canonical": "#e7e0cf",
+        "dark": "#e7e0cf",
+        "purpose": "Active labels on the black rail.",
+        "tonalRamp": [
+          "#2c2921",
+          "#504835",
+          "#766846",
+          "#a08a55",
+          "#b7a476",
+          "#c6bb9f",
+          "#dad5c8",
+          "#f4f3f0"
+        ]
+      },
+      "rail-faded": {
+        "role": "neutral",
+        "displayName": "Rail faded",
+        "canonical": "#a69d88",
+        "dark": "#9a917c",
+        "purpose": "Resting labels on the black rail.",
+        "tonalRamp": [
+          "#292724",
+          "#48453c",
+          "#696354",
+          "#8b816a",
+          "#a49c89",
+          "#bbb6aa",
+          "#d5d3cd",
+          "#f3f3f1"
+        ]
+      },
+      "paper-lampblack": {
+        "role": "neutral",
+        "displayName": "Lampblack paper",
+        "canonical": "#191714",
+        "dark": "#191714",
+        "purpose": "Dark-mode page ground.",
+        "tonalRamp": [
+          "#282724",
+          "#47433e",
+          "#666056",
+          "#877d6e",
+          "#a1998c",
+          "#b9b4ac",
+          "#d4d2ce",
+          "#f3f2f2"
+        ]
+      },
+      "on-son": {
+        "role": "neutral",
+        "displayName": "On son",
+        "canonical": "#ffffff",
+        "dark": "#ffffff",
+        "purpose": "Text on son and chàm fills.",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#969696",
+          "#b2b2b2",
+          "#d1d1d1",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline-hero": {
+        "displayName": "Headline hero",
+        "purpose": "\"Bài tiếp theo\" block beside the today print."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Lesson-end heading; duel hit numeral size."
+      },
+      "headline-fluid": {
+        "displayName": "Headline fluid",
+        "purpose": "Onboarding heading; intro-lane words at 5.5vw."
+      },
+      "headline-lg": {
+        "displayName": "Headline lg",
+        "purpose": "Review and duel summary heading."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section and panel headings."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Feedback heading, duel clock and recap figures, sentence tiles (800)."
+      },
+      "title-lg": {
+        "displayName": "Title lg",
+        "purpose": "Review bar and phonetics section headings, sentence lines, progress-fact figures."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Question line in the lesson player; level headings; Latin words in options."
+      },
+      "title-sm": {
+        "displayName": "Title sm",
+        "purpose": "Answer option text, roadmap heading, word tiles, duel pairs."
+      },
+      "body-lg": {
+        "displayName": "Body lg",
+        "purpose": "Progress facts sentence, continue lines, big button label."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running interface text."
+      },
+      "body-sm": {
+        "displayName": "Body sm",
+        "purpose": "Button labels (600), grammar notes, feedback detail, readings."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Secondary lines, subtitles, warnings, toast, grid print captions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Counts, chips, status, hint toggle; 13px is the caption floor (13.5px in the header)."
+      },
+      "label-sm": {
+        "displayName": "Label sm",
+        "purpose": "Phone tab labels, small-print readings, flags; the only step below the floor (12.5px tags)."
+      },
+      "word": {
+        "displayName": "Word",
+        "purpose": "Target word in a lesson prompt."
+      },
+      "word-duel": {
+        "displayName": "Word duel",
+        "purpose": "Target word on the duel card."
+      },
+      "numeral-crit": {
+        "displayName": "Numeral crit",
+        "purpose": "Critical-hit numeral in the 3D duel, hoè with ink stroke."
+      },
+      "caption-latin": {
+        "displayName": "Caption latin",
+        "purpose": "Latin caption under a print; 0.56 x inscription size."
+      },
+      "logograph": {
+        "displayName": "Logograph",
+        "purpose": "Logographic words outside a print (Noto Sans SC/JP 600)."
+      },
+      "inscription": {
+        "displayName": "Inscription",
+        "purpose": "Carved vertical logograph on a print only; 34 / 46 / 16 / 13px by print size; horizontal row with 13px floor for sentences."
+      }
+    },
+    "shadows": [
+      {
+        "name": "cham-ring",
+        "value": "0 0 0 4px var(--cham), 0 0 0 6px var(--line)",
+        "purpose": "Third colour pass ring on md/lg prints (sm/xs: 0 0 0 3px var(--cham))."
+      },
+      {
+        "name": "seal-double-rule",
+        "value": "inset 0 0 0 3px var(--son), inset 0 0 0 4.5px #fff",
+        "purpose": "Carved double rule inside the header seal."
+      },
+      {
+        "name": "state-ring",
+        "value": "inset 0 0 0 2px <state colour>",
+        "purpose": "Selected (hoè), right and wrong rings on answer options; replaces borders."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-stamp",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "All print and duel motion."
+      },
+      {
+        "name": "stamp",
+        "value": "0.55s: scale(2.2) rotate(-14deg) opacity 0 -> scale(.88) -> none",
+        "purpose": "A newly earned pip stamps in."
+      },
+      {
+        "name": "press",
+        "value": "0.6s: translateY(-6px) -> 2px -> 0",
+        "purpose": "Print frame presses when a pass is gained."
+      },
+      {
+        "name": "pass-transition",
+        "value": "0.3s colour/border/box-shadow, 0.5s picture filter",
+        "purpose": "Colour landing on a print."
+      },
+      {
+        "name": "control",
+        "value": "background .15s, transform .1s",
+        "purpose": "Button hover and press."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition none",
+        "purpose": "All motion becomes instant; the arena drops shake, slow-motion and petals and shortens attacks."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "pair-labels",
+        "value": "480px"
+      },
+      {
+        "name": "onboarding-2col",
+        "value": "640px"
+      },
+      {
+        "name": "today-grid",
+        "value": "720px"
+      },
+      {
+        "name": "rail",
+        "value": "1024px"
+      }
+    ],
+    "darkMode": {
+      "trigger": "prefers-color-scheme: dark",
+      "fleck": "none",
+      "note": "Same ink roles; values in colorMeta[*].dark. Rail deepens to #0e0d0b. The arena stage and HUD keep light hard-coded values."
+    },
+    "radiusMeta": {
+      "none": "Print frame, inner frame, pips, stamps, small solid marks.",
+      "tick": "12px legend and onboarding-step swatches.",
+      "segment": "Segments inside a track, lesson status squares, duel speech bubbles.",
+      "control": "Buttons, tracks, icon wells, close/speak buttons, tiles, phonetics cards, warnings, toast.",
+      "surface": "Panels, units, options, sentence lines, review bar, onboarding, roadmap, empty states, duel stage and card.",
+      "pill": "English hint, chips, every meter."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one son action per view; carries a time budget on the continue action.",
+      "html": "<button class=\"ds-btn ds-btn-pri\">Học tiếp · ~4 phút <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 22px;border:0;border-radius:10px;font:600 17px/1 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer;transition:background .15s,transform .1s}.ds-btn-pri{background:#b3322a;color:#fff}.ds-btn-pri:hover{background:#8f2620}.ds-btn-pri:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:3px solid #b3322a;outline-offset:2px}"
+    },
+    {
+      "name": "Review Button",
+      "kind": "button",
+      "refersTo": "button-review",
+      "description": "Chàm action that starts a review.",
+      "html": "<button class=\"ds-btn-go\">Ôn 5 thẻ</button>",
+      "css": ".ds-btn-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:0;border-radius:10px;background:#2f5d50;color:#fff;font:600 15px/1 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer;transition:transform .1s}.ds-btn-go:active{transform:translateY(1px)}.ds-btn-go:focus-visible{outline:3px solid #b3322a;outline-offset:2px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Borderless paper-shade button for every non-primary action.",
+      "html": "<button class=\"ds-btn-sec\">Học phát âm trước (~30 phút)</button> <button class=\"ds-btn-sec\" disabled>Chưa mở</button>",
+      "css": ".ds-btn-sec{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:0;border-radius:10px;background:#d6dad4;color:#1d1b18;font:600 15px/1 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer;transition:transform .1s}.ds-btn-sec:active{transform:translateY(1px)}.ds-btn-sec:focus-visible{outline:3px solid #b3322a;outline-offset:2px}.ds-btn-sec:disabled{color:#5b5446;cursor:not-allowed}"
+    },
+    {
+      "name": "English Hint Toggle",
+      "kind": "chip",
+      "refersTo": "hint-toggle",
+      "description": "Quiet paper-shade pill; hoè pale once opened.",
+      "html": "<button class=\"ds-en\" aria-pressed=\"false\">EN</button> <button class=\"ds-en\" aria-pressed=\"true\">EN · hello</button>",
+      "css": ".ds-en{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:0;border-radius:99px;background:#d6dad4;color:#5b5446;font:600 13px/1 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer}.ds-en[aria-pressed=true]{background:#f4e2a8;color:#1d1b18}.ds-en:focus-visible{outline:3px solid #b3322a;outline-offset:2px}"
+    },
+    {
+      "name": "Header and Pair Switch",
+      "kind": "nav",
+      "refersTo": "header-bar",
+      "description": "Son header with carved seal, pair switch in a header well, and streak.",
+      "html": "<div class=\"ds-hd\"><span class=\"ds-seal\">la<br>ma</span><div class=\"ds-pairsw\"><button aria-pressed=\"true\">Français ⇄ <span lang=\"zh\" class=\"ds-zh\">中文</span></button><button aria-pressed=\"false\">Deutsch ⇄ <span lang=\"ja\" class=\"ds-zh\">日本語</span></button></div><span class=\"ds-stk\">6 ngày</span></div>",
+      "css": ".ds-hd{display:flex;align-items:center;gap:10px;padding:8px 12px;background:#b3322a;color:#fff;font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif}.ds-seal{flex:none;width:40px;height:40px;display:grid;place-items:center;text-align:center;border:2px solid #fff;box-shadow:inset 0 0 0 3px #b3322a,inset 0 0 0 4.5px #fff;font:800 13px/1 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif}.ds-pairsw{flex:1;display:flex;gap:3px;padding:3px;border-radius:10px;background:rgba(0,0,0,.2)}.ds-pairsw button{flex:1;min-height:38px;border:0;border-radius:8px;background:none;color:#fff;font:600 13.5px/1.15 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer}.ds-zh{font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}.ds-pairsw button[aria-pressed=true]{background:#fff;color:#b3322a}.ds-pairsw button:focus-visible{outline:3px solid #fff;outline-offset:2px}.ds-stk{font-size:13.5px;font-weight:600;white-space:nowrap}"
+    },
+    {
+      "name": "Bottom Tabs",
+      "kind": "nav",
+      "refersTo": "nav-rail",
+      "description": "Black labelled tab bar on phones, no edge line; square hoè block behind the active icon.",
+      "html": "<nav class=\"ds-nav\"><button aria-current=\"page\"><span class=\"ds-ib\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h7z\"/></svg></span>Học</button><button><span class=\"ds-ib\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 11a8 8 0 0 0-14-5L4 8M4 13a8 8 0 0 0 14 5l2-2M4 4v4h4M20 20v-4h-4\"/></svg></span>Ôn tập</button><button><span class=\"ds-ib\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 20V10M10 20V4M16 20v-8M22 20H2\"/></svg></span>Tiến độ</button></nav>",
+      "css": ".ds-nav{display:grid;grid-template-columns:repeat(3,1fr);background:#1d1b18}.ds-nav button{display:grid;justify-items:center;align-content:center;gap:3px;min-height:64px;border:0;background:none;color:#a69d88;font:500 12px/1.2 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer}.ds-nav button:focus-visible{outline:3px solid #b3322a;outline-offset:-3px}.ds-ib{display:grid;place-items:center;width:40px;height:28px}.ds-nav button[aria-current=page]{color:#e7e0cf}.ds-nav button[aria-current=page] .ds-ib{background:#e2b33c;color:#1d1b18}"
+    },
+    {
+      "name": "Print (colour passes)",
+      "kind": "custom",
+      "refersTo": "print-frame",
+      "description": "The only framed object: picture, carved vertical inscription, Latin caption, pips; unseen, pass 2 and pass 4.",
+      "html": "<div class=\"ds-row\"><figure class=\"ds-print ds-p0 ds-unseen\"><div class=\"ds-pf\"><div class=\"ds-pin\"><div class=\"ds-pic\">🐱</div><div class=\"ds-ins\" lang=\"zh\">猫</div></div></div><figcaption lang=\"fr\">le chat</figcaption><span class=\"ds-pips\"><i></i><i></i><i></i><i></i></span></figure><figure class=\"ds-print ds-p2\"><div class=\"ds-pf\"><div class=\"ds-pin\"><div class=\"ds-pic\">🐱</div><div class=\"ds-ins\" lang=\"zh\">猫</div></div></div><figcaption lang=\"fr\">le chat</figcaption><span class=\"ds-pips\"><i class=\"on\"></i><i class=\"on\"></i><i></i><i></i></span></figure><figure class=\"ds-print ds-p4\"><div class=\"ds-pf\"><div class=\"ds-pin\"><div class=\"ds-pic\">🐱</div><div class=\"ds-ins\" lang=\"zh\">猫</div></div><span class=\"ds-mk\">thuộc</span></div><figcaption lang=\"fr\">le chat</figcaption><span class=\"ds-pips\"><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i></span></figure></div>",
+      "css": ".ds-row{display:flex;gap:28px;flex-wrap:wrap;padding:16px;background:#e2e5e1}.ds-print{margin:0;display:grid;gap:8px;justify-items:center}.ds-pf{position:relative;border:3px solid #1d1b18;background:#f6f7f4;padding:5px;transition:box-shadow .3s}.ds-pin{display:grid;grid-template-columns:auto auto;border:1.5px solid #1d1b18}.ds-pic{position:relative;isolation:isolate;display:grid;place-items:center;width:96px;height:96px;font-size:56px;line-height:1}.ds-ins{writing-mode:vertical-rl;text-orientation:upright;display:flex;align-items:center;justify-content:center;border-left:1.5px solid #1d1b18;padding:6px 7px;font:900 34px/1.05 'Noto Serif SC','Songti SC',serif;letter-spacing:.06em;color:#1d1b18}.ds-print figcaption{font:600 19px/1.25 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;color:#1d1b18}.ds-pips{display:flex;gap:4px}.ds-pips i{width:11px;height:11px;border:1.5px solid #1d1b18}.ds-pips i.on:nth-child(1){background:#e2b33c}.ds-pips i.on:nth-child(2){background:#b3322a}.ds-pips i.on:nth-child(3){background:#2f5d50}.ds-pips i.on:nth-child(4){background:#1d1b18}.ds-unseen .ds-pf{border-style:dashed}.ds-p0 .ds-pic{filter:grayscale(1) contrast(1.6) brightness(1.06)}.ds-p2 .ds-pic::before,.ds-p4 .ds-pic::before{content:'';position:absolute;left:50%;top:54%;width:74%;aspect-ratio:1;border-radius:50%;background:#e2b33c;transform:translate(-50%,-50%);z-index:-1}.ds-p2 .ds-pic{filter:grayscale(.4) contrast(1.1)}.ds-p2 .ds-ins,.ds-p4 .ds-ins{color:#b3322a;border-color:#b3322a}.ds-p2 .ds-pin,.ds-p4 .ds-pin{border-color:#b3322a}.ds-p4 .ds-pf{background:#f4e2a8;box-shadow:0 0 0 4px #2f5d50,0 0 0 6px #1d1b18}.ds-mk{position:absolute;right:-9px;bottom:-9px;background:#b3322a;color:#fff;font:700 11px/1 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;padding:4px 5px;border:2px solid #1d1b18;writing-mode:vertical-rl;letter-spacing:.1em}"
+    },
+    {
+      "name": "Answer Option",
+      "kind": "card",
+      "refersTo": "answer-option",
+      "description": "Borderless lesson choice surface; selected, right and wrong shown as fill plus 2px inset ring.",
+      "html": "<div class=\"ds-opts\"><button class=\"ds-opt\"><span class=\"ds-kn\">1</span><span class=\"ds-lat\" lang=\"fr\">le chien</span></button><button class=\"ds-opt sel\"><span class=\"ds-kn\">2</span><span class=\"ds-lat\" lang=\"fr\">le chat</span></button><button class=\"ds-opt ok\"><span class=\"ds-kn\">3</span><span class=\"ds-zh\" lang=\"zh\">猫</span></button><button class=\"ds-opt no\"><span class=\"ds-kn\">4</span><span class=\"ds-zh\" lang=\"zh\">狗</span></button></div>",
+      "css": ".ds-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px;background:#e2e5e1}.ds-opt{position:relative;min-height:76px;padding:14px 12px 12px;display:grid;place-items:center;border:0;border-radius:14px;background:#f6f7f4;color:#1d1b18;font:600 18px/1.3 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer;transition:transform .1s}.ds-opt:hover{background:#d6dad4}.ds-opt:active{transform:translateY(1px)}.ds-opt:focus-visible{outline:3px solid #b3322a;outline-offset:2px}.ds-lat{font:700 20px/1.3 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif}.ds-zh{font:600 24px/1.3 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}.ds-kn{position:absolute;top:4px;left:7px;font-size:11px;color:#5b5446}.ds-opt.sel{background:#f4e2a8;box-shadow:inset 0 0 0 2px #e2b33c}.ds-opt.ok{background:#dcebe1;box-shadow:inset 0 0 0 2px #2b6b4f}.ds-opt.no{background:#f6ddd7;box-shadow:inset 0 0 0 2px #a52e26}"
+    },
+    {
+      "name": "Progress Panel and Meter",
+      "kind": "custom",
+      "refersTo": "meter",
+      "description": "Borderless surface with a pill meter (son known, hoè seen) and the sentence-form facts line.",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-meter\" role=\"img\" aria-label=\"4 thuộc, 17 đã gặp trên 102\"><i class=\"k\" style=\"width:4%\"></i><i class=\"s\" style=\"width:13%\"></i></div><p class=\"ds-facts\">Chuỗi <b>6</b> ngày liền. Bạn đã thuộc <b>4</b> từ và gặp <b>17</b>/102 thẻ.</p></div>",
+      "css": ".ds-panel{border-radius:14px;background:#f6f7f4;padding:18px 18px 20px;font:400 16px/1.55 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;color:#1d1b18}.ds-meter{height:16px;border-radius:99px;overflow:hidden;background:#d6dad4;display:flex}.ds-meter i{display:block;height:100%}.ds-meter .k{background:#b3322a}.ds-meter .s{background:#e2b33c}.ds-facts{margin:16px 0 0;padding-top:14px;border-top:1.5px solid #cdc6b5;font-size:17px;line-height:1.6}.ds-facts b{font:800 21px/1 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "chip",
+      "refersTo": "segmented-active",
+      "description": "Paper-shade track with 8px segments; pressed segment is solid ink.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Sáng</button><button aria-pressed=\"false\">Tối</button><button aria-pressed=\"false\">Tự động</button></div>",
+      "css": ".ds-seg{display:inline-flex;gap:3px;padding:3px;border-radius:10px;background:#d6dad4}.ds-seg button{min-height:40px;padding:0 14px;border:0;border-radius:8px;background:none;color:#1d1b18;font:600 14px/1 'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;cursor:pointer}.ds-seg button:focus-visible{outline:3px solid #b3322a;outline-offset:2px}.ds-seg button[aria-pressed=true]{background:#1d1b18;color:#e2e5e1}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Tranh Đông Hồ",
+    "overview": "lama is a print shop for words. Every vocabulary card is a Vietnamese woodblock print: a picture in a carved square frame, the logographic word inscribed vertically beside it, the Latin word as its caption. The screen is điệp paper (cool pearl with a faint shell fleck, lampblack at night), and colour is never decoration: four mineral inks each carry a job, and the same inks are what a word earns as the learner recalls it. A new word is black line only; each correct recall prints one more pass until the sheet is full colour and stamped \"thuộc\".\n\nThe print is the only carved object on the page. Everything around it is quiet: borderless filled surfaces (shell card on pearl paper, paper shade for secondary controls) with soft rounded corners, one sans family, and no outlines. That contrast is the point: a black square frame means a woodblock print, so the eye finds the words first. The interface itself is plain Operate furniture (a son header, labelled tabs, a fixed rail on desktop). The world refuses the category's gamified path of bubbles, the gem and flame HUD, hearts and energy, and XP counters: progress is told as printed words and as sentences.",
+    "keyCharacteristics": [
+      "Pearl paper ground with mineral inks used as roles: son acts, hoè marks, chàm reviews and completes, black ink carves the print and sets the text.",
+      "Colour passes as the progress system: line, hoè disc, son inscription, chàm ring, full print.",
+      "Only the word print is framed, square and carved; every other surface is a borderless rounded fill.",
+      "One interface voice, Be Vietnam Pro, with Noto Sans SC/JP for logographs; Noto Serif SC/JP 900 appears only as the carved inscription on a print.",
+      "Flat: no blurred shadows; state is a fill plus a 2px inset ring.",
+      "Motion is a stamp and a press, and it is instant under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Ink Has a Job Rule",
+        "body": "Son acts, hoè marks, chàm reviews or completes, black carves the print and sets the text. A colour that appears without its job is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Earned Colour Rule",
+        "body": "On a print, colour is only ever earned by recall: an unseen or pass-0 print is line only, with its picture in greyscale and its frame dashed.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Scripts Rule",
+        "body": "Every script keeps its own face inside one sans voice: Be Vietnam Pro for Vietnamese and Latin, Noto Sans SC/JP for logographs, and the Noto Serif 900 only where a word is carved on a print. A serif anywhere else, or a logograph in Be Vietnam Pro, is wrong.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Blur Rule",
+        "body": "Every shadow has zero blur and zero offset; it is a printed ring or an inset state ring, never a light source.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Only the Print Is Framed Rule",
+        "body": "A black frame and a square corner mean a woodblock print. The word print and its stamps are the only framed, square, carved objects; every other element is a borderless filled shape on the 10px / 14px / 8px / 99px radius scale, and state is shown with a fill or a 2px inset ring, never a border. If a new element seems to need a frame to read, it is either a print (build it with `printHtml`) or it needs a fill.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do give every colour a job: son (#b3322a) for the one primary action and header, hoè (#e2b33c) for highlight and the first pass, chàm (#2f5d50) for review and completion, lampblack (#1d1b18) for print lines and text.",
+      "Do build any new word surface from `printHtml` so the colour passes stay the single progress language and the print stays the only framed object.",
+      "Do make every non-print surface a borderless fill: shell card (#f6f7f4) at 14px for surfaces, paper shade (#d6dad4) at 10px for secondary controls, 8px for segments, 99px for pills and meters.",
+      "Do show selected, right and wrong as a fill plus a 2px inset ring.",
+      "Do set all interface text, headings and Latin words in Be Vietnam Pro (headings 700, -0.015em), logographs in Noto Sans SC/JP, with `lang` on each.",
+      "Do run inscriptions vertically beside the picture in Noto Serif 900 and fall back to a horizontal row (13px floor) for sentences.",
+      "Do put a time budget on the continue action and write progress as sentences.",
+      "Do keep 44px minimum targets, the 3px son focus outline, and instant states under reduced motion."
+    ],
+    "donts": [
+      "Don't put a border on anything but the print: no outlined panels, cards, buttons, options, chips, header, rail or stage.",
+      "Don't round the print, its pips or its stamps; the hoè disc inside the picture is its only circle.",
+      "Don't use blurred or offset shadows; depth is a fill or a zero-blur ring.",
+      "Don't use a serif outside a print's inscription, or bring back a second display family.",
+      "Don't colour a print the learner has not earned; unseen means greyscale picture and dashed frame.",
+      "Don't add XP, gems, flames, hearts or energy, or a bubble path; progress is printed words.",
+      "Don't reuse son or chàm for answer feedback; right and wrong have their own tokens (#2b6b4f, #a52e26).",
+      "Don't show Vietnamese glosses for vocabulary or make the English hint louder than its quiet pill."
+    ]
+  }
+}
