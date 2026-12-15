@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "apple color emoji",
+        "createdAt": "2026-12-15T11:43:05.015Z",
+        "reason": "System emoji fallback for the picture cues on each print; not a brand typeface. DESIGN.md records emoji pictures as a known gap."
+      }
+    ]
+  }
+}
