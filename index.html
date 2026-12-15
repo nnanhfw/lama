@@ -684,7 +684,7 @@ function renderPhon(){
 $('phBox').addEventListener('click',e=>{
  const b=e.target.closest('.phc');if(!b||!PH)return;
  const sec=PH[phL].find(x=>x.id===b.dataset.sec),it=sec.items[+b.dataset.i];
- const txt=it.say||(sec.id==='alpha'?it.s:it.x.replace(/ · /g,', '));
+ const txt=it.say||(sec.id==='alpha'?it.x:it.x.replace(/ · /g,', '));
  say(txt,phL,phSlow());
 });
 const TP=['M4 6H36','M4 22L36 5','M4 12L16 24L36 4','M6 4L34 24'];const TN=TP.map(d=>`<svg width="44" height="30" viewBox="0 0 40 28" aria-hidden="true"><path d="${d}" fill="none" stroke="#ff7a59" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`),TD=['cao, đều','đi lên','xuống rồi lên','rơi mạnh'];
